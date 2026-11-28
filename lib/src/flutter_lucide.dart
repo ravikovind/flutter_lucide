@@ -2361,6 +2361,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [balcony] icon from the Lucide icon set.
+  ///
+  /// ![balcony](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgOHYxNCIgLz4KICA8cGF0aCBkPSJNMTYgMTV2NyIgLz4KICA8cGF0aCBkPSJNMTggMTVWOEE2IDYgMCAwMDYgOGgxMiIgLz4KICA8cGF0aCBkPSJNMjAgMTV2NWEyIDIgMCAwMS0yIDJINmEyIDIgMCAwMS0yLTJ2LTUiIC8+CiAgPHBhdGggZD0iTTMgMTVoMTgiIC8+CiAgPHBhdGggZD0iTTYgOHY3IiAvPgogIDxwYXRoIGQ9Ik04IDE1djciIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [balcony] icon is a graphical symbol that conveys a specific idea or functionality related to accommodation, architecture, balustrade, booking, building, building management, home, home design, hotel, outdoor, patio, property, railing, real estate, terrace, veranda.
+  /// - It belongs to the categories: buildings, home, travel
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/AJAyanbisi](https://github.com/AJAyanbisi), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData balcony = IconData(
+    0xe89c,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [ball_wave] icon from the Lucide icon set.
   ///
   /// ![ball_wave](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMGMuNi41IDEuMiAxIDIuNSAxIDIuNSAwIDIuNS0yIDUtMiAyLjYgMCAyLjQgMiA1IDIgMi41IDAgMi41LTIgNS0yIDEuMyAwIDEuOS41IDIuNSAxIiAvPgogIDxwYXRoIGQ9Ik03Ljc1NyAxMy4yNDNhMiA2IDQ1IDEgMCA4LjQ4Ni04LjQ4NiAyIDYgNDUgMSAwLTguNDg2IDguNDg2IiAvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iOSIgcj0iNiIgLz4KPC9zdmc+Cg==)
@@ -3678,7 +3694,7 @@ abstract final class LucideIcons {
   /// ![book_open_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgNXYxNiIgLz4KICA8cGF0aCBkPSJNMTYgMTNoMiIgLz4KICA8cGF0aCBkPSJNMTYgOWgyIiAvPgogIDxwYXRoIGQ9Ik0yMC4wMDEgMTlBMiAyIDAgMDAyMiAxN1Y1YTIgMiAwIDAwLTEuOTk5LTJMMTYgMy4wMDJBNSA1IDAgMDAxMiA1YTUgNSAwIDAwLTQtMkg0YTIgMiAwIDAwLTIgMnYxMmEyIDIgMCAwMDEuOTk5IDJIOGE1IDUgMCAwMTQgMiA1IDUgMCAwMTQtMnoiIC8+CiAgPHBhdGggZD0iTTYgMTNoMiIgLz4KICA8cGF0aCBkPSJNNiA5aDIiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [book_open_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:book-open, docs, wiki, knowledge base.
+  /// - The [book_open_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:book-open, $group:text, docs, wiki, knowledge base.
   /// - It belongs to the categories: text, development, education
   ///
   /// Acknowledgements:
@@ -3726,7 +3742,7 @@ abstract final class LucideIcons {
   /// ![book_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNCAxOS41di0xNUEyLjUgMi41IDAgMCAxIDYuNSAySDE5YTEgMSAwIDAgMSAxIDF2MThhMSAxIDAgMCAxLTEgMUg2LjVhMSAxIDAgMCAxIDAtNUgyMCIgLz4KICA8cGF0aCBkPSJNOCAxMWg4IiAvPgogIDxwYXRoIGQ9Ik04IDdoNiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [book_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:book, docs, wiki, knowledge base.
+  /// - The [book_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:book, $group:text, docs, wiki, knowledge base.
   /// - It belongs to the categories: text, gaming
   ///
   /// Acknowledgements:
@@ -4149,6 +4165,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis)
   static const IconData boxes_linked = IconData(
     0xe7c4,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [boxing_glove] icon from the Lucide icon set.
+  ///
+  /// ![boxing_glove](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMTdoMyIgLz4KICA8cGF0aCBkPSJNNSA3YTIgMiAwIDAwLTIgMnYyLjVhNS41IDUuNSAwIDAwNC4xIDUuMzJjLjUwMS4xMzIuOS41NTQuOSAxLjA3MlYyMGEyIDIgMCAwMDIgMmg3YTIgMiAwIDAwMi0ydi0yYTEgMSAwIDAxLjI5My0uNzA3QzIwLjI5MyAxNi4yOTMgMjEgMTQgMjEgMTJWN2E1IDUgMCAwMC01LTVoLTRhNSA1IDAgMDAtNSA1eiIgLz4KICA8cGF0aCBkPSJNNyA3djQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [boxing_glove] icon is a graphical symbol that conveys a specific idea or functionality related to sports, mma, fight, combat, martial arts, training, equipment, athlete, competition, ultimate, fighting, championship, punch, hand, fist, jab, protection, padding.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/rrod497](https://github.com/rrod497)
+  static const IconData boxing_glove = IconData(
+    0xe89d,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -5310,7 +5342,7 @@ abstract final class LucideIcons {
   /// ![captions](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjUiIHJ4PSIyIiByeT0iMiIgLz4KICA8cGF0aCBkPSJNNyAxNWg0TTE1IDE1aDJNNyAxMWgyTTEzIDExaDQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [captions] icon is a graphical symbol that conveys a specific idea or functionality related to closed captions, subtitles, subhead, transcription, transcribe, dialogue, accessibility.
+  /// - The [captions] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, closed captions, subtitles, subhead, transcription, transcribe, dialogue, accessibility.
   /// - It belongs to the categories: multimedia, accessibility
   ///
   /// Acknowledgements:
@@ -6505,6 +6537,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [chevrons_down_up_offset] icon from the Lucide icon set.
+  ///
+  /// ![chevrons_down_up_offset](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTEgMTcgNS01IDUgNSIgLz4KICA8cGF0aCBkPSJtMyA3IDUgNSA1LTUiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [chevrons_down_up_offset] icon is a graphical symbol that conveys a specific idea or functionality related to $group:direction-down, $group:direction-up, bidirectional, two-way, 2-way, swap, switch, offset, stream, streaming, remote, io, input, output, transfer, balance, ups and downs, fluctuations.
+  /// - It belongs to the categories: arrows, development
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/PeterlitsZo](https://github.com/PeterlitsZo), [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/ericfennis](https://github.com/ericfennis)
+  static const IconData chevrons_down_up_offset = IconData(
+    0xe89e,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [chevrons_from_axis_dashed_horizontal] icon from the Lucide icon set.
   ///
   /// ![chevrons_from_axis_dashed_horizontal](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMTJIOCIgLz4KICA8cGF0aCBkPSJNMTYgMTJoLTIiIC8+CiAgPHBhdGggZD0iTTIyIDEyaC0yIiAvPgogIDxwYXRoIGQ9Ik00IDEySDIiIC8+CiAgPHBhdGggZD0ibTggMTcgNCA0IDQtNCIgLz4KICA8cGF0aCBkPSJtOCA3IDQtNCA0IDQiIC8+Cjwvc3ZnPgo=)
@@ -6645,6 +6693,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData chevrons_right_left = IconData(
     0xe294,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [chevrons_right_left_offset] icon from the Lucide icon set.
+  ///
+  /// ![chevrons_right_left_offset](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTcgMTMtNS01IDUtNSIgLz4KICA8cGF0aCBkPSJtNyAyMSA1LTUtNS01IiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [chevrons_right_left_offset] icon is a graphical symbol that conveys a specific idea or functionality related to $group:direction-right, $group:direction-left, bidirectional, two-way, 2-way, swap, switch, offset, remote, connection, session, ssh, terminal, code editor, programming.
+  /// - It belongs to the categories: arrows, development, connectivity
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData chevrons_right_left_offset = IconData(
+    0xe89f,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -8302,7 +8366,7 @@ abstract final class LucideIcons {
   /// ![clipboard_list](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjgiIHk9IjIiIHJ4PSIxIiByeT0iMSIgLz4KICA8cGF0aCBkPSJNMTYgNGgyYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg2YTIgMiAwIDAgMS0yLTJWNmEyIDIgMCAwIDEgMi0yaDIiIC8+CiAgPHBhdGggZD0iTTEyIDExaDQiIC8+CiAgPHBhdGggZD0iTTEyIDE2aDQiIC8+CiAgPHBhdGggZD0iTTggMTFoLjAxIiAvPgogIDxwYXRoIGQ9Ik04IDE2aC4wMSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [clipboard_list] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:clipboard, tasks, checklist.
+  /// - The [clipboard_list] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:clipboard, $group:text, tasks, checklist.
   /// - It belongs to the categories: $extends:clipboard
   ///
   /// Acknowledgements:
@@ -9838,7 +9902,7 @@ abstract final class LucideIcons {
   /// ![credit_card](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjIiIHk9IjUiIHJ4PSIyIiAvPgogIDxsaW5lIHgxPSIyIiB4Mj0iMjIiIHkxPSIxMCIgeTI9IjEwIiAvPgogIDxwYXRoIGQ9Ik02IDE0aDIiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [credit_card] icon is a graphical symbol that conveys a specific idea or functionality related to bank, purchase, payment, cc, cashier, merchant.
+  /// - The [credit_card] icon is a graphical symbol that conveys a specific idea or functionality related to bank, purchase, payment, cc, cashier, merchant, banking, wallet, checkout, billing, account, cardholder, debit, atm, cash machine, cash point, withdrawal, finance, financial, transaction, spending, budget, shopping, retail, store, mall, consumer, loyalty, points, cashback, contactless, chip, swipe, tap.
   /// - It belongs to the categories: account, finance
   ///
   /// Acknowledgements:
@@ -9854,7 +9918,7 @@ abstract final class LucideIcons {
   /// ![credit_card_check](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIuNSAxOUg0YTIgMiAwIDAxLTItMlY3YTIgMiAwIDAxMi0yaDE2YTIgMiAwIDAxMiAydjQiIC8+CiAgPHBhdGggZD0iTTIgMTBoMjAiIC8+CiAgPHBhdGggZD0iTTYgMTRoMiIgLz4KICA8cGF0aCBkPSJtMTYgMTcgMiAyIDQtNCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [credit_card_check] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:check, debit, banking, finance, transaction, wallet, checkout, billing, account, cardholder, authorized.
+  /// - The [credit_card_check] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:check, authorized.
   /// - It belongs to the categories: $extends:credit-card, shopping
   ///
   /// Acknowledgements:
@@ -9870,7 +9934,7 @@ abstract final class LucideIcons {
   /// ![credit_card_minus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjIgMTNWN2EyIDIgMCAwMC0yLTJINGEyIDIgMCAwMC0yIDJ2MTBhMiAyIDAgMDAyIDJoOC41MzYiIC8+CiAgPHBhdGggZD0iTTIyIDEwSDIiIC8+CiAgPHBhdGggZD0iTTYgMTRoMiIgLz4KICA8cGF0aCBkPSJNMTYgMTdoNiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [credit_card_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:minus, debit, unlink, revoke, decline, canceled, banking, finance, wallet, transaction, billing, account, checkout.
+  /// - The [credit_card_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:minus, unlink, revoke, decline, canceled.
   /// - It belongs to the categories: $extends:credit-card, shopping
   ///
   /// Acknowledgements:
@@ -9886,7 +9950,7 @@ abstract final class LucideIcons {
   /// ![credit_card_plus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjIgMTEuMzU0VjdhMiAyIDAgMDAtMi0ySDRhMiAyIDAgMDAtMiAydjEwYTIgMiAwIDAwMiAyaDguNTM2IiAvPgogIDxwYXRoIGQ9Ik0yMiAxMEgyIiAvPgogIDxwYXRoIGQ9Ik02IDE0aDIiIC8+CiAgPHBhdGggZD0iTTE2IDE3aDYiIC8+CiAgPHBhdGggZD0iTTE5IDE0djYiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [credit_card_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:plus, debit, banking, finance, transaction, wallet, checkout, billing, account, cardholder, link, save, method, plastic.
+  /// - The [credit_card_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:plus, link, save, method, plastic.
   /// - It belongs to the categories: $extends:credit-card, shopping
   ///
   /// Acknowledgements:
@@ -9902,7 +9966,7 @@ abstract final class LucideIcons {
   /// ![credit_card_reader](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTZ2MSIgLz4KICA8cGF0aCBkPSJNMTYuOTYzIDcuNzM0QTEgMSAwIDAwMTUuOTk5IDdIOC4wMDNhMSAxIDAgMDAtLjk2NC43MzRMNC4wNzMgMTguNDY3QTIgMiAwIDAwNiAyMWgxMmEyIDIgMCAwMDEuOTI3LTIuNTMyeiIgLz4KICA8cGF0aCBkPSJNMi42NzggOC41QTIgMiAwIDAxMiA3VjVhMiAyIDAgMDEyLTJoMTZhMiAyIDAgMDEyIDJ2MmEyIDIgMCAwMS0uNjc2IDEuNDk5IiAvPgogIDxwYXRoIGQ9Im05IDIxIDItMTQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [credit_card_reader] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, atm, terminal, checkout, kiosk, pos, point of sale, transaction, contactless, chip, swipe, tap, banking, finance, retail.
+  /// - The [credit_card_reader] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, terminal, kiosk, pos, point of sale.
   /// - It belongs to the categories: finance, navigation, shopping
   ///
   /// Acknowledgements:
@@ -9918,7 +9982,7 @@ abstract final class LucideIcons {
   /// ![credit_card_x](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIuNSAxOUg0YTIgMiAwIDAxLTItMlY3YTIgMiAwIDAxMi0yaDE2YTIgMiAwIDAxMiAydjMuNSIgLz4KICA8cGF0aCBkPSJNMiAxMGgyMCIgLz4KICA8cGF0aCBkPSJNNiAxNGgyIiAvPgogIDxwYXRoIGQ9Im0xNi41IDE0LjUgNSA1IiAvPgogIDxwYXRoIGQ9Im0yMS41IDE0LjUtNSA1IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [credit_card_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:x, debit, banking, finance, transaction, wallet, checkout, billing, account, cardholder, declined, rejected, invalid.
+  /// - The [credit_card_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:credit-card, $group:x, declined, rejected, invalid.
   /// - It belongs to the categories: $extends:credit-card, shopping
   ///
   /// Acknowledgements:
@@ -12622,7 +12686,7 @@ abstract final class LucideIcons {
   /// ![file_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIgLz4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJNMTAgOUg4IiAvPgogIDxwYXRoIGQ9Ik0xNiAxM0g4IiAvPgogIDxwYXRoIGQ9Ik0xNiAxN0g4IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [file_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, data, txt, pdf, doc, docx, word, docs.
+  /// - The [file_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:text, data, txt, pdf, doc, docx, word, docs.
   /// - It belongs to the categories: $extends:file, text
   ///
   /// Acknowledgements:
@@ -12638,7 +12702,7 @@ abstract final class LucideIcons {
   /// ![file_text_sparkles](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgOUg4IiAvPgogIDxwYXRoIGQ9Ik0xMi41MzYgMjJINmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4IiAvPgogIDxwYXRoIGQ9Ik0xMy41IDE3SDgiIC8+CiAgPHBhdGggZD0iTTE1IDhhMSAxIDAgMCAxLTEtMVYyYTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHoiIC8+CiAgPHBhdGggZD0iTTE2IDEzSDgiIC8+CiAgPHBhdGggZD0iTTE4IDIydi00IiAvPgogIDxwYXRoIGQ9Ik0yMCAyMGgtNCIgLz4KICA8cGF0aCBkPSJNMjAgOHYxLjEyNyIgLz4KICA8cGF0aCBkPSJNMjEgMTN2MiIgLz4KICA8cGF0aCBkPSJNMjIgMTRoLTIiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [file_text_sparkles] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-text, $group:sparkles, summarize, writing, enhance.
+  /// - The [file_text_sparkles] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-text, $group:sparkles, summarize, enhance.
   /// - It belongs to the categories: $extends:file-text, ai
   ///
   /// Acknowledgements:
@@ -14158,7 +14222,7 @@ abstract final class LucideIcons {
   /// ![ghost](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTB2MSIgLz4KICA8cGF0aCBkPSJNNy41MjggMjAuNDcyYTEuNiAxLjYgMCAwMTIuMjc3IDBsMS4wNTcgMS4wNTZhMS42IDEuNiAwIDAwMi4yNzYgMGwxLjA1Ny0xLjA1NmExLjYgMS42IDAgMDEyLjI3NyAwbDEuMTE0IDEuMTE0YTEuNCAxLjQgMCAwMDIuNDE0LTFWMTBhOCA4IDAgMDAtMTYgMHYxMC41ODZhMS40IDEuNCAwIDAwMi40MTQgMXoiIC8+CiAgPHBhdGggZD0iTTkgMTB2MSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [ghost] icon is a graphical symbol that conveys a specific idea or functionality related to spirit, haunt, specter, apparition, wraith, shade, phantom, entity, shadow, silhouette, pac-man, spooky, halloween, haunted, invisible, hidden, empty, dead, obsolete, outdated.
+  /// - The [ghost] icon is a graphical symbol that conveys a specific idea or functionality related to spirit, haunt, specter, apparition, wraith, shade, phantom, entity, shadow, silhouette, pac-man, spooky, halloween, haunted, invisible, hidden, empty, dead, obsolete, outdated, arcade, classic, retro, costume, sheet.
   /// - It belongs to the categories: gaming
   ///
   /// Acknowledgements:
@@ -17102,7 +17166,7 @@ abstract final class LucideIcons {
   /// ![layout_list](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIxIiAvPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgeD0iMyIgeT0iMTQiIHJ4PSIxIiAvPgogIDxwYXRoIGQ9Ik0xNCA0aDciIC8+CiAgPHBhdGggZD0iTTE0IDloNyIgLz4KICA8cGF0aCBkPSJNMTQgMTVoNyIgLz4KICA8cGF0aCBkPSJNMTQgMjBoNyIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [layout_list] icon is a graphical symbol that conveys a specific idea or functionality related to todo, tasks, items, pending, image, photo.
+  /// - The [layout_list] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, todo, tasks, items, pending, image, photo.
   /// - It belongs to the categories: design, layout, text
   ///
   /// Acknowledgements:
@@ -17982,7 +18046,7 @@ abstract final class LucideIcons {
   /// ![list](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aC4wMSIgLz4KICA8cGF0aCBkPSJNMyAxMmguMDEiIC8+CiAgPHBhdGggZD0iTTMgMTloLjAxIiAvPgogIDxwYXRoIGQ9Ik04IDVoMTMiIC8+CiAgPHBhdGggZD0iTTggMTJoMTMiIC8+CiAgPHBhdGggZD0iTTggMTloMTMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [list] icon is a graphical symbol that conveys a specific idea or functionality related to options.
+  /// - The [list] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, options.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -17998,7 +18062,7 @@ abstract final class LucideIcons {
   /// ![list_check](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xMSAxOUgzIiAvPgogIDxwYXRoIGQ9Im0xNSAxOCAyIDIgNC00IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [list_check] icon is a graphical symbol that conveys a specific idea or functionality related to $group:check, list, bom, checklist.
+  /// - The [list_check] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:check, list, bom, checklist.
   /// - It belongs to the categories: $extends:list
   ///
   /// Acknowledgements:
@@ -18014,7 +18078,7 @@ abstract final class LucideIcons {
   /// ![list_checks](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMgNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxMmg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg4IiAvPgogIDxwYXRoIGQ9Im0zIDE3IDIgMiA0LTQiIC8+CiAgPHBhdGggZD0ibTMgNyAyIDIgNC00IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [list_checks] icon is a graphical symbol that conveys a specific idea or functionality related to $group:check, items, pending, checklist.
+  /// - The [list_checks] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:check, items, pending, checklist.
   /// - It belongs to the categories: $extends:list
   ///
   /// Acknowledgements:
@@ -18059,10 +18123,10 @@ abstract final class LucideIcons {
 
   /// Represents the [list_clock] icon from the Lucide icon set.
   ///
-  /// ![list_clock](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgMTN2Mi4ybDEuNiAxIiAvPgogIDxwYXRoIGQ9Ik0zIDEyaDMuNDU4IiAvPgogIDxwYXRoIGQ9Ik0zIDE5aDMuODMyIiAvPgogIDxwYXRoIGQ9Ik0zIDVoMTgiIC8+CiAgPGNpcmNsZSBjeD0iMTYiIGN5PSIxNSIgcj0iNiIgLz4KPC9zdmc+Cg==)
+  /// ![list_clock](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTcgMTMuNXYxLjdsMSAuNjI1IiAvPgogIDxwYXRoIGQ9Ik0zIDEyaDUuMzQxIiAvPgogIDxwYXRoIGQ9Ik0zIDE5aDUuNDYyIiAvPgogIDxwYXRoIGQ9Ik0zIDVoMTgiIC8+CiAgPGNpcmNsZSBjeD0iMTciIGN5PSIxNSIgcj0iNSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_clock] icon is a graphical symbol that conveys a specific idea or functionality related to $group:clock, log, recent, updated, revision, activity, audit, list.
+  /// - The [list_clock] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:clock, log, recent, updated, revision, activity, audit, list.
   /// - It belongs to the categories: $extends:list, time
   ///
   /// Acknowledgements:
@@ -18078,7 +18142,7 @@ abstract final class LucideIcons {
   /// ![list_collapse](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgNWgxMSIgLz4KICA8cGF0aCBkPSJNMTAgMTJoMTEiIC8+CiAgPHBhdGggZD0iTTEwIDE5aDExIiAvPgogIDxwYXRoIGQ9Im0zIDEwIDMtMy0zLTMiIC8+CiAgPHBhdGggZD0ibTMgMjAgMy0zLTMtMyIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_collapse] icon is a graphical symbol that conveys a specific idea or functionality related to items, $group:collapse, $group:expand, details, disclosure, show, hide, toggle, accordion, more, less.
+  /// - The [list_collapse] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, items, $group:collapse, $group:expand, details, disclosure, show, hide, toggle, accordion, more, less.
   /// - It belongs to the categories: $extends:list
   ///
   /// Acknowledgements:
@@ -18094,7 +18158,7 @@ abstract final class LucideIcons {
   /// ![list_end](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxMkgzIiAvPgogIDxwYXRoIGQ9Ik05IDE5SDMiIC8+CiAgPHBhdGggZD0ibTE2IDE2LTMgMyAzIDMiIC8+CiAgPHBhdGggZD0iTTIxIDV2MTJhMiAyIDAgMCAxLTIgMmgtNiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_end] icon is a graphical symbol that conveys a specific idea or functionality related to queue, bottom, end, playlist.
+  /// - The [list_end] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, queue, bottom, end, playlist.
   /// - It belongs to the categories: $extends:list, multimedia
   ///
   /// Acknowledgements:
@@ -18142,7 +18206,7 @@ abstract final class LucideIcons {
   /// ![list_indent_decrease](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgxMSIgLz4KICA8cGF0aCBkPSJNMjEgMTJIMTEiIC8+CiAgPHBhdGggZD0iTTIxIDE5SDExIiAvPgogIDxwYXRoIGQ9Im03IDgtNCA0IDQgNCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_indent_decrease] icon is a graphical symbol that conveys a specific idea or functionality related to text, tab.
+  /// - The [list_indent_decrease] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, tab.
   /// - It belongs to the categories: $extends:list, development
   ///
   /// Acknowledgements:
@@ -18158,7 +18222,7 @@ abstract final class LucideIcons {
   /// ![list_indent_increase](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgxMSIgLz4KICA8cGF0aCBkPSJNMjEgMTJIMTEiIC8+CiAgPHBhdGggZD0iTTIxIDE5SDExIiAvPgogIDxwYXRoIGQ9Im0zIDggNCA0LTQgNCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_indent_increase] icon is a graphical symbol that conveys a specific idea or functionality related to text, tab.
+  /// - The [list_indent_increase] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, tab.
   /// - It belongs to the categories: $extends:list, development
   ///
   /// Acknowledgements:
@@ -18174,7 +18238,7 @@ abstract final class LucideIcons {
   /// ![list_minus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xMSAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxOUgzIiAvPgogIDxwYXRoIGQ9Ik0yMSAxMmgtNiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $group:minus, playlist, song, unqueue.
+  /// - The [list_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:minus, playlist, song, unqueue.
   /// - It belongs to the categories: $extends:list, multimedia
   ///
   /// Acknowledgements:
@@ -18190,7 +18254,7 @@ abstract final class LucideIcons {
   /// ![list_music](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xMSAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xMSAxOUgzIiAvPgogIDxwYXRoIGQ9Ik0yMSAxNlY1IiAvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTYiIHI9IjMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [list_music] icon is a graphical symbol that conveys a specific idea or functionality related to playlist, queue, music, audio, playback.
+  /// - The [list_music] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, playlist, queue, music, audio, playback.
   /// - It belongs to the categories: multimedia
   ///
   /// Acknowledgements:
@@ -18206,7 +18270,7 @@ abstract final class LucideIcons {
   /// ![list_ordered](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEgNWgxMCIgLz4KICA8cGF0aCBkPSJNMTEgMTJoMTAiIC8+CiAgPHBhdGggZD0iTTExIDE5aDEwIiAvPgogIDxwYXRoIGQ9Ik00IDRoMXY1IiAvPgogIDxwYXRoIGQ9Ik00IDloMiIgLz4KICA8cGF0aCBkPSJNNi41IDIwSDMuNGMwLTEgMi42LTEuOTI1IDIuNi0zLjVhMS41IDEuNSAwIDAgMC0yLjYtMS4wMiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_ordered] icon is a graphical symbol that conveys a specific idea or functionality related to $group:digit, order, queue.
+  /// - The [list_ordered] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:digit, order, queue.
   /// - It belongs to the categories: $extends:list
   ///
   /// Acknowledgements:
@@ -18222,7 +18286,7 @@ abstract final class LucideIcons {
   /// ![list_plus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xMSAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxOUgzIiAvPgogIDxwYXRoIGQ9Ik0xOCA5djYiIC8+CiAgPHBhdGggZD0iTTIxIDEyaC02IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [list_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $group:plus, playlist, song, track.
+  /// - The [list_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:plus, playlist, song, track.
   /// - It belongs to the categories: $extends:list, multimedia
   ///
   /// Acknowledgements:
@@ -18238,7 +18302,7 @@ abstract final class LucideIcons {
   /// ![list_restart](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik03IDEySDMiIC8+CiAgPHBhdGggZD0iTTcgMTlIMyIgLz4KICA8cGF0aCBkPSJNMTIgMThhNSA1IDAgMCAwIDktMyA0LjUgNC41IDAgMCAwLTQuNS00LjVjLTEuMzMgMC0yLjU0LjU0LTMuNDEgMS40MUwxMSAxNCIgLz4KICA8cGF0aCBkPSJNMTEgMTB2NGg0IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [list_restart] icon is a graphical symbol that conveys a specific idea or functionality related to reset, refresh, reload, playlist, replay.
+  /// - The [list_restart] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, reset, refresh, reload, playlist, replay.
   /// - It belongs to the categories: $extends:list, multimedia
   ///
   /// Acknowledgements:
@@ -18254,7 +18318,7 @@ abstract final class LucideIcons {
   /// ![list_sort_ascending](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyAxOWgxOCIgLz4KICA8cGF0aCBkPSJNMTUgMTJIMyIgLz4KICA8cGF0aCBkPSJNOSA1SDMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [list_sort_ascending] icon is a graphical symbol that conveys a specific idea or functionality related to $group:sort, list, organization, categories, presentation.
+  /// - The [list_sort_ascending] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:sort, list, organization, categories, presentation.
   /// - It belongs to the categories: $extends:list, layout
   ///
   /// Acknowledgements:
@@ -18270,7 +18334,7 @@ abstract final class LucideIcons {
   /// ![list_sort_descending](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTJIMyIgLz4KICA8cGF0aCBkPSJNMyA1aDE4IiAvPgogIDxwYXRoIGQ9Ik05IDE5SDMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [list_sort_descending] icon is a graphical symbol that conveys a specific idea or functionality related to $group:sort, list, organization, categories, presentation.
+  /// - The [list_sort_descending] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:sort, list, organization, categories, presentation.
   /// - It belongs to the categories: $extends:list, layout
   ///
   /// Acknowledgements:
@@ -18286,7 +18350,7 @@ abstract final class LucideIcons {
   /// ![list_start](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aDYiIC8+CiAgPHBhdGggZD0iTTMgMTJoMTMiIC8+CiAgPHBhdGggZD0iTTMgMTloMTMiIC8+CiAgPHBhdGggZD0ibTE2IDgtMy0zIDMtMyIgLz4KICA8cGF0aCBkPSJNMjEgMTlWN2EyIDIgMCAwIDAtMi0yaC02IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [list_start] icon is a graphical symbol that conveys a specific idea or functionality related to queue, top, start, next, playlist.
+  /// - The [list_start] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, queue, top, start, next, playlist.
   /// - It belongs to the categories: $extends:list, multimedia
   ///
   /// Acknowledgements:
@@ -18302,7 +18366,7 @@ abstract final class LucideIcons {
   /// ![list_todo](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMgNWg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxMmg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg4IiAvPgogIDxwYXRoIGQ9Im0zIDE3IDIgMiA0LTQiIC8+CiAgPHJlY3QgeD0iMyIgeT0iNCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_todo] icon is a graphical symbol that conveys a specific idea or functionality related to todo, done, check, tick, complete, tasks, items, pending, checklist.
+  /// - The [list_todo] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, todo, done, check, tick, complete, tasks, items, pending, checklist.
   /// - It belongs to the categories: $extends:list
   ///
   /// Acknowledgements:
@@ -18318,7 +18382,7 @@ abstract final class LucideIcons {
   /// ![list_tree](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOCA1aDEzIiAvPgogIDxwYXRoIGQ9Ik0xMyAxMmg4IiAvPgogIDxwYXRoIGQ9Ik0xMyAxOWg4IiAvPgogIDxwYXRoIGQ9Ik0zIDEwYTIgMiAwIDAgMCAyIDJoMyIgLz4KICA8cGF0aCBkPSJNMyA1djEyYTIgMiAwIDAgMCAyIDJoMyIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_tree] icon is a graphical symbol that conveys a specific idea or functionality related to tree, browser.
+  /// - The [list_tree] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, tree, browser.
   /// - It belongs to the categories: $extends:list, files, layout
   ///
   /// Acknowledgements:
@@ -18334,7 +18398,7 @@ abstract final class LucideIcons {
   /// ![list_video](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xMCAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xMCAxOUgzIiAvPgogIDxwYXRoIGQ9Ik0xNSAxMi4wMDNhMSAxIDAgMCAxIDEuNTE3LS44NTlsNC45OTcgMi45OTdhMSAxIDAgMCAxIDAgMS43MThsLTQuOTk3IDIuOTk3YTEgMSAwIDAgMS0xLjUxNy0uODZ6IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [list_video] icon is a graphical symbol that conveys a specific idea or functionality related to playlist, video, playback.
+  /// - The [list_video] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, playlist, video, playback.
   /// - It belongs to the categories: multimedia
   ///
   /// Acknowledgements:
@@ -18350,7 +18414,7 @@ abstract final class LucideIcons {
   /// ![list_x](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xMSAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxOUgzIiAvPgogIDxwYXRoIGQ9Im0xNS41IDkuNSA1IDUiIC8+CiAgPHBhdGggZD0ibTIwLjUgOS41LTUgNSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [list_x] icon is a graphical symbol that conveys a specific idea or functionality related to $group:x, playlist, subtract, unqueue.
+  /// - The [list_x] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:x, playlist, subtract, unqueue.
   /// - It belongs to the categories: $extends:list, multimedia
   ///
   /// Acknowledgements:
@@ -18574,7 +18638,7 @@ abstract final class LucideIcons {
   /// ![logs](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aDEiIC8+CiAgPHBhdGggZD0iTTMgMTJoMSIgLz4KICA8cGF0aCBkPSJNMyAxOWgxIiAvPgogIDxwYXRoIGQ9Ik04IDVoMSIgLz4KICA8cGF0aCBkPSJNOCAxMmgxIiAvPgogIDxwYXRoIGQ9Ik04IDE5aDEiIC8+CiAgPHBhdGggZD0iTTEzIDVoOCIgLz4KICA8cGF0aCBkPSJNMTMgMTJoOCIgLz4KICA8cGF0aCBkPSJNMTMgMTloOCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [logs] icon is a graphical symbol that conveys a specific idea or functionality related to options, list, menu, order, queue, tasks, logs.
+  /// - The [logs] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, options, list, menu, order, queue, tasks, logs.
   /// - It belongs to the categories: text, development
   ///
   /// Acknowledgements:
@@ -18821,6 +18885,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData mail_search = IconData(
     0xe366,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [mail_send] icon from the Lucide icon set.
+  ///
+  /// ![mail_send](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEuMzE3IDE0LjAzNWEuNS41IDAgMDEuNjQ5LjY0N2wtMi43NSA3YS41LjUgMCAwMS0uOTI4LjAxbC0xLjAxMi0yLjQyOGExIDEgMCAwMC0uNTQtLjU0bC0yLjQyNy0xLjAwOGEuNS41IDAgMDEuMDA4LS45Mjd6IiAvPgogIDxwYXRoIGQ9Ik0yMiAxMFY2YTIgMiAwIDAwLTItMkg0YTIgMiAwIDAwLTIgMnYxMmEyIDIgMCAwMDIgMmg2LjkzIiAvPgogIDxwYXRoIGQ9Im0yMiA3LTguOTcgNS43YTIgMiAwIDAxLTIuMDYgMEwyIDciIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [mail_send] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, send, resend, retry, invite, invitation, outgoing, outbox, submit, delivery, dispatch.
+  /// - It belongs to the categories: mail, communication
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:mail](https://github.com/$extends:mail)
+  static const IconData mail_send = IconData(
+    0xe8a0,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -19646,7 +19726,7 @@ abstract final class LucideIcons {
   /// ![message_circle_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMy4wODYgMTcuNTA5YTIgMiAwIDAwLS4wOTQtMS4xNjcgMTAgMTAgMCAxMTQuNzc3IDQuNzE5IDIgMiAwIDAwLTEuMDk5LS4wOTJsLTMuNDEzLjk5OGExIDEgMCAwMS0xLjIzNi0xLjE2OHoiIC8+CiAgPHBhdGggZD0iTTggMTJoOSIgLz4KICA8cGF0aCBkPSJNOCAxNmg1IiAvPgogIDxwYXRoIGQ9Ik04IDhoNyIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [message_circle_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:message-circle, speech, bubble, sms, texting, messaging, dm, discussion, thread, transcript, written, writing, lines, support, chatbot.
+  /// - The [message_circle_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:message-circle, $group:text, speech, bubble, sms, texting, messaging, dm, discussion, thread, transcript, written, support, chatbot.
   /// - It belongs to the categories: $extends:message-circle
   ///
   /// Acknowledgements:
@@ -19918,7 +19998,7 @@ abstract final class LucideIcons {
   /// ![message_square_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjIgMTdhMiAyIDAgMCAxLTIgMkg2LjgyOGEyIDIgMCAwIDAtMS40MTQuNTg2bC0yLjIwMiAyLjIwMkEuNzEuNzEgMCAwIDEgMiAyMS4yODZWNWEyIDIgMCAwIDEgMi0yaDE2YTIgMiAwIDAgMSAyIDJ6IiAvPgogIDxwYXRoIGQ9Ik03IDExaDEwIiAvPgogIDxwYXRoIGQ9Ik03IDE1aDYiIC8+CiAgPHBhdGggZD0iTTcgN2g4IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [message_square_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:message-square.
+  /// - The [message_square_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:message-square, $group:text.
   /// - It belongs to the categories: $extends:message-square
   ///
   /// Acknowledgements:
@@ -21182,7 +21262,7 @@ abstract final class LucideIcons {
   /// ![newspaper](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMThoLTUiIC8+CiAgPHBhdGggZD0iTTE4IDE0aC04IiAvPgogIDxwYXRoIGQ9Ik00IDIyaDE2YTIgMiAwIDAgMCAyLTJWNGEyIDIgMCAwIDAtMi0ySDhhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDEtNCAwdi05YTIgMiAwIDAgMSAyLTJoMiIgLz4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjEwIiB5PSI2IiByeD0iMSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [newspaper] icon is a graphical symbol that conveys a specific idea or functionality related to news, feed, home, magazine, article, headline.
+  /// - The [newspaper] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, news, feed, home, magazine, article, headline.
   /// - It belongs to the categories: multimedia, communication
   ///
   /// Acknowledgements:
@@ -21310,7 +21390,7 @@ abstract final class LucideIcons {
   /// ![notebook_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiA2aDQiIC8+CiAgPHBhdGggZD0iTTIgMTBoNCIgLz4KICA8cGF0aCBkPSJNMiAxNGg0IiAvPgogIDxwYXRoIGQ9Ik0yIDE4aDQiIC8+CiAgPHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiB4PSI0IiB5PSIyIiByeD0iMiIgLz4KICA8cGF0aCBkPSJNOS41IDhoNSIgLz4KICA8cGF0aCBkPSJNOS41IDEySDE2IiAvPgogIDxwYXRoIGQ9Ik05LjUgMTZIMTQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [notebook_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:notebook, pages, paper, write, lines, opened, docs, wiki, knowledge base.
+  /// - The [notebook_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:notebook, $group:text, pages, paper, write, opened, docs, wiki, knowledge base.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -21326,7 +21406,7 @@ abstract final class LucideIcons {
   /// ![notepad_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOCAydjQiIC8+CiAgPHBhdGggZD0iTTEyIDJ2NCIgLz4KICA8cGF0aCBkPSJNMTYgMnY0IiAvPgogIDxyZWN0IHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgeD0iNCIgeT0iNCIgcng9IjIiIC8+CiAgPHBhdGggZD0iTTggMTBoNiIgLz4KICA8cGF0aCBkPSJNOCAxNGg4IiAvPgogIDxwYXRoIGQ9Ik04IDE4aDUiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [notepad_text] icon is a graphical symbol that conveys a specific idea or functionality related to notebook, notes, pages, paper, stationery, sketchbook, organizer, organiser, planner, diary, journal, writing, write, written, reading, high school, university, college, academy, student, study, homework, research, lines, opened.
+  /// - The [notepad_text] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, notebook, notes, pages, paper, stationery, sketchbook, organizer, organiser, planner, diary, journal, write, written, reading, high school, university, college, academy, student, study, homework, research, opened.
   /// - It belongs to the categories: text, education
   ///
   /// Acknowledgements:
@@ -22283,7 +22363,7 @@ abstract final class LucideIcons {
 
   /// Represents the [party_popper] icon from the Lucide icon set.
   ///
-  /// ![party_popper](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNS44IDExLjMgMiAyMmwxMC43LTMuNzkiIC8+CiAgPHBhdGggZD0iTTQgM2guMDEiIC8+CiAgPHBhdGggZD0iTTIyIDhoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xNSAyaC4wMSIgLz4KICA8cGF0aCBkPSJNMjIgMjBoLjAxIiAvPgogIDxwYXRoIGQ9Im0yMiAyLTIuMjQuNzVhMi45IDIuOSAwIDAgMC0xLjk2IDMuMTJjLjEuODYtLjU3IDEuNjMtMS40NSAxLjYzaC0uMzhjLS44NiAwLTEuNi42LTEuNzYgMS40NEwxNCAxMCIgLz4KICA8cGF0aCBkPSJtMjIgMTMtLjgyLS4zM2MtLjg2LS4zNC0xLjgyLjItMS45OCAxLjExYy0uMTEuNy0uNzIgMS4yMi0xLjQzIDEuMjJIMTciIC8+CiAgPHBhdGggZD0ibTExIDIgLjMzLjgyYy4zNC44Ni0uMiAxLjgyLTEuMTEgMS45OEM5LjUyIDQuOSA5IDUuNTIgOSA2LjIzVjciIC8+CiAgPHBhdGggZD0iTTExIDEzYzEuOTMgMS45MyAyLjgzIDQuMTcgMiA1LS44My44My0zLjA3LS4wNy01LTItMS45My0xLjkzLTIuODMtNC4xNy0yLTUgLjgzLS44MyAzLjA3LjA3IDUgMloiIC8+Cjwvc3ZnPgo=)
+  /// ![party_popper](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMi4wMTVhMyAzIDAgMDEuODM2IDMuMjE2IiAvPgogIDxwYXRoIGQ9Ik0xNC41MyA4Ljg0OWMwLS43OTguMzctMS41OTYgMS43NTUtMS41OTYgMS4xMjYgMCAxLjg1NS0uNTE1IDEuODU1LTEuNjg0QzE4LjE1MyAyLjk0OCAyMC42IDIgMjIgMiIgLz4KICA8cGF0aCBkPSJNMTUgMmguMDEiIC8+CiAgPHBhdGggZD0iTTIxIDE2aC4wMSIgLz4KICA8cGF0aCBkPSJNMjIgMTEuNzY0YTMgMyAwIDAwLTQuMjQ2LjI0NyIgLz4KICA8cGF0aCBkPSJNMjIgN2guMDEiIC8+CiAgPHBhdGggZD0iTTMuODI4IDE1LjgyOCA4LjEzIDIwLjEzIiAvPgogIDxwYXRoIGQ9Im01LjQ2IDExLjQ2MiA3LjAwMSA3IiAvPgogIDxwYXRoIGQ9Ik02IDNoLjAxIiAvPgogIDxwYXRoIGQ9Ik02LjU5MSA4LjQ2NWExIDEgMCAwMTEuNTg1LS4yNDlsNy41OTUgNy40NTRhMSAxIDAgMDEtLjM0MSAxLjY0NmwtMTIuMTM0IDQuNjhBMSAxIDAgMDEyIDIwLjcxM0w2LjU0IDguNTc5eiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
   /// - The [party_popper] icon is a graphical symbol that conveys a specific idea or functionality related to emoji, congratulations, celebration, party, tada, 🎉, 🎊, excitement, exciting, excites, confetti, welcome.
@@ -23838,7 +23918,7 @@ abstract final class LucideIcons {
   /// ![receipt_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMgMTZIOCIgLz4KICA8cGF0aCBkPSJNMTQgOEg4IiAvPgogIDxwYXRoIGQ9Ik0xNiAxMkg4IiAvPgogIDxwYXRoIGQ9Ik00IDNhMSAxIDAgMCAxIDEtMSAxLjMgMS4zIDAgMCAxIC43LjJsLjkzMy42YTEuMyAxLjMgMCAwIDAgMS40IDBsLjkzNC0uNmExLjMgMS4zIDAgMCAxIDEuNCAwbC45MzMuNmExLjMgMS4zIDAgMCAwIDEuNCAwbC45MzMtLjZhMS4zIDEuMyAwIDAgMSAxLjQgMGwuOTM0LjZhMS4zIDEuMyAwIDAgMCAxLjQgMGwuOTMzLS42QTEuMyAxLjMgMCAwIDEgMTkgMmExIDEgMCAwIDEgMSAxdjE4YTEgMSAwIDAgMS0xIDEgMS4zIDEuMyAwIDAgMS0uNy0uMmwtLjkzMy0uNmExLjMgMS4zIDAgMCAwLTEuNCAwbC0uOTM0LjZhMS4zIDEuMyAwIDAgMS0xLjQgMGwtLjkzMy0uNmExLjMgMS4zIDAgMCAwLTEuNCAwbC0uOTMzLjZhMS4zIDEuMyAwIDAgMS0xLjQgMGwtLjkzNC0uNmExLjMgMS4zIDAgMCAwLTEuNCAwbC0uOTMzLjZhMS4zIDEuMyAwIDAgMS0uNy4yIDEgMSAwIDAgMS0xLTF6IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [receipt_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:receipt, details, small print, terms, conditions, contract.
+  /// - The [receipt_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:receipt, $group:text, details, small print, terms, conditions, contract.
   /// - It belongs to the categories: $extends:receipt
   ///
   /// Acknowledgements:
@@ -24734,7 +24814,7 @@ abstract final class LucideIcons {
   /// ![rugby_ball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTAgMTAgNCA0IiAvPgogIDxwYXRoIGQ9Im0xMyA3IDQgNCIgLz4KICA8cGF0aCBkPSJNMTUuMzQgMi4xMzhBMTUgMTUgMCAwMDIuMTM4IDE1LjM0Yy0uMzU3IDIuOTQuMDA0IDQuOTE5LjgwNSA1LjcxNy43OTguOCAyLjc3OCAxLjE2MiA1LjcxOC44MDVBMTUgMTUgMCAwMDIxLjg2MiA4LjY2MWMuMzU3LTIuOTQtLjAwNC00LjkyLS44MDUtNS43MTgtLjc5OC0uOC0yLjc3OC0xLjE2Mi01LjcxNy0uODA1IiAvPgogIDxwYXRoIGQ9Ik0xNyA3IDcgMTciIC8+CiAgPHBhdGggZD0ibTcgMTMgNCA0IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [rugby_ball] icon is a graphical symbol that conveys a specific idea or functionality related to rugby, football, ball, goal, sport.
+  /// - The [rugby_ball] icon is a graphical symbol that conveys a specific idea or functionality related to rugby, football, ball, goal, sport, american football, touchdown, kick, pitch, team, score, bounce.
   /// - It belongs to the categories: sports
   ///
   /// Acknowledgements:
@@ -25198,7 +25278,7 @@ abstract final class LucideIcons {
   /// ![scan_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA3VjVhMiAyIDAgMCAxIDItMmgyIiAvPgogIDxwYXRoIGQ9Ik0xNyAzaDJhMiAyIDAgMCAxIDIgMnYyIiAvPgogIDxwYXRoIGQ9Ik0yMSAxN3YyYTIgMiAwIDAgMS0yIDJoLTIiIC8+CiAgPHBhdGggZD0iTTcgMjFINWEyIDIgMCAwIDEtMi0ydi0yIiAvPgogIDxwYXRoIGQ9Ik03IDhoOCIgLz4KICA8cGF0aCBkPSJNNyAxMmgxMCIgLz4KICA8cGF0aCBkPSJNNyAxNmg2IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [scan_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:scan, recognition, read, translate, copy, lines.
+  /// - The [scan_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:scan, $group:text, recognition, read, translate, copy.
   /// - It belongs to the categories: text, devices
   ///
   /// Acknowledgements:
@@ -25374,7 +25454,7 @@ abstract final class LucideIcons {
   /// ![scroll_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTJoLTUiIC8+CiAgPHBhdGggZD0iTTE1IDhoLTUiIC8+CiAgPHBhdGggZD0iTTE5IDE3VjVhMiAyIDAgMCAwLTItMkg0IiAvPgogIDxwYXRoIGQ9Ik04IDIxaDEyYTIgMiAwIDAgMCAyLTJ2LTFhMSAxIDAgMCAwLTEtMUgxMWExIDEgMCAwIDAtMSAxdjFhMiAyIDAgMSAxLTQgMFY1YTIgMiAwIDEgMC00IDB2MmExIDEgMCAwIDAgMSAxaDMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [scroll_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:scroll, changelog, release notes.
+  /// - The [scroll_text] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:scroll, $group:text, changelog, release notes.
   /// - It belongs to the categories: $extends:scroll
   ///
   /// Acknowledgements:
@@ -27902,7 +27982,7 @@ abstract final class LucideIcons {
   /// ![square_dashed_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMjFoMSIgLz4KICA8cGF0aCBkPSJNMTQgM2gxIiAvPgogIDxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDIiIC8+CiAgPHBhdGggZD0iTTIxIDE0djEiIC8+CiAgPHBhdGggZD0iTTIxIDE5YTIgMiAwIDAgMS0yIDIiIC8+CiAgPHBhdGggZD0iTTIxIDl2MSIgLz4KICA8cGF0aCBkPSJNMyAxNHYxIiAvPgogIDxwYXRoIGQ9Ik0zIDl2MSIgLz4KICA8cGF0aCBkPSJNNSAyMWEyIDIgMCAwIDEtMi0yIiAvPgogIDxwYXRoIGQ9Ik01IDNhMiAyIDAgMCAwLTIgMiIgLz4KICA8cGF0aCBkPSJNNyAxMmgxMCIgLz4KICA8cGF0aCBkPSJNNyAxNmg2IiAvPgogIDxwYXRoIGQ9Ik03IDhoOCIgLz4KICA8cGF0aCBkPSJNOSAyMWgxIiAvPgogIDxwYXRoIGQ9Ik05IDNoMSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [square_dashed_text] icon is a graphical symbol that conveys a specific idea or functionality related to $group:dashed, find, search, selection.
+  /// - The [square_dashed_text] icon is a graphical symbol that conveys a specific idea or functionality related to $group:dashed, $group:text, find, search, selection.
   /// - It belongs to the categories: text, cursors
   ///
   /// Acknowledgements:
@@ -29070,13 +29150,157 @@ abstract final class LucideIcons {
   /// ![square_text](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik03IDhoOCIgLz4KICA8cGF0aCBkPSJNNyAxMmgxMCIgLz4KICA8cGF0aCBkPSJNNyAxNmg2IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [square_text] icon is a graphical symbol that conveys a specific idea or functionality related to text, paragraph, content, note, document, body, copy, article, square, container, block, card, placeholder, log, page, paper, sheet, list, script, code, editor.
+  /// - The [square_text] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, content, note, document, body, copy, article, square, container, block, card, placeholder, log, page, paper, sheet, list, script, code, editor.
   /// - It belongs to the categories: text, layout
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/samuelalake](https://github.com/samuelalake)
   static const IconData square_text = IconData(
     0xe736,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_bottom_center] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_bottom_center](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik04IDEzaDgiIC8+CiAgPHBhdGggZD0iTTEwIDE3aDQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [square_text_align_bottom_center] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-bottom, $group:position-center, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_bottom_center = IconData(
+    0xe8a1,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_bottom_left] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_bottom_left](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik03IDEzaDgiIC8+CiAgPHBhdGggZD0iTTcgMTdoMyIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [square_text_align_bottom_left] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-bottom, $group:position-left, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_bottom_left = IconData(
+    0xe8a2,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_bottom_right] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_bottom_right](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik05IDEzaDgiIC8+CiAgPHBhdGggZD0iTTEzIDE3aDQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [square_text_align_bottom_right] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-bottom, $group:position-right, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_bottom_right = IconData(
+    0xe8a3,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_middle_center] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_middle_center](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik04IDEwaDgiIC8+CiAgPHBhdGggZD0iTTEwIDE0aDQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [square_text_align_middle_center] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-center, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_middle_center = IconData(
+    0xe8a4,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_middle_left] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_middle_left](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik03IDEwaDgiIC8+CiAgPHBhdGggZD0iTTcgMTRoMyIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [square_text_align_middle_left] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-center, $group:position-left, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_middle_left = IconData(
+    0xe8a5,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_middle_right] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_middle_right](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik05IDEwaDgiIC8+CiAgPHBhdGggZD0iTTEzIDE0aDQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [square_text_align_middle_right] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-center, $group:position-right, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_middle_right = IconData(
+    0xe8a6,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_top_center] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_top_center](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik04IDdoOCIgLz4KICA8cGF0aCBkPSJNMTAgMTFoNCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [square_text_align_top_center] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-top, $group:position-center, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_top_center = IconData(
+    0xe8a7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_top_left] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_top_left](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik03IDdoOCIgLz4KICA8cGF0aCBkPSJNNyAxMWgzIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [square_text_align_top_left] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-top, $group:position-left, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_top_left = IconData(
+    0xe8a8,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [square_text_align_top_right] icon from the Lucide icon set.
+  ///
+  /// ![square_text_align_top_right](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjMiIHk9IjMiIHJ4PSIyIiAvPgogIDxwYXRoIGQ9Ik05IDdoOCIgLz4KICA8cGF0aCBkPSJNMTMgMTFoNCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [square_text_align_top_right] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-top, $group:position-right, alignment, text box, table cell.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData square_text_align_top_right = IconData(
+    0xe8a9,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -29237,6 +29461,38 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData squirrel = IconData(
     0xe49f,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [stairs_arrow_down_left] icon from the Lucide icon set.
+  ///
+  /// ![stairs_arrow_down_left](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWg0YTEgMSAwIDAgMCAxLTF2LTNhMSAxIDAgMCAxIDEtMWgzYTEgMSAwIDAgMCAxLTF2LTNhMSAxIDAgMCAxIDEtMWgzYTEgMSAwIDAgMCAxLTFWN2ExIDEgMCAwIDEgMS0xaDQiIC8+CiAgPHBhdGggZD0ibTMgOSA2LTYiIC8+CiAgPHBhdGggZD0iTTcgOUgzVjUiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [stairs_arrow_down_left] icon is a graphical symbol that conveys a specific idea or functionality related to steps, stairwell, staircase, descending, downstairs, floor, level, wayfinding, signage, direction, diagonal, descent, egress, emergency exit, route.
+  /// - It belongs to the categories: buildings, navigation, arrows
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/darrel1925](https://github.com/darrel1925), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsamistmere](https://github.com/karsamistmere)
+  static const IconData stairs_arrow_down_left = IconData(
+    0xe8aa,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [stairs_arrow_up_right] icon from the Lucide icon set.
+  ///
+  /// ![stairs_arrow_up_right](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWg0YTEgMSAwIDAgMCAxLTF2LTNhMSAxIDAgMCAxIDEtMWgzYTEgMSAwIDAgMCAxLTF2LTNhMSAxIDAgMCAxIDEtMWgzYTEgMSAwIDAgMCAxLTFWN2ExIDEgMCAwIDEgMS0xaDQiIC8+CiAgPHBhdGggZD0iTTUgM2g0djQiIC8+CiAgPHBhdGggZD0iTTkgMyAzIDkiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [stairs_arrow_up_right] icon is a graphical symbol that conveys a specific idea or functionality related to steps, stairwell, staircase, ascending, upstairs, floor, level, wayfinding, signage, direction, diagonal, access, transition, route, vertical.
+  /// - It belongs to the categories: buildings, navigation, arrows
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/darrel1925](https://github.com/darrel1925), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsamistmere](https://github.com/karsamistmere)
+  static const IconData stairs_arrow_up_right = IconData(
+    0xe8ab,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -29774,7 +30030,7 @@ abstract final class LucideIcons {
   /// ![summary](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgNEg3IiAvPgogIDxwYXRoIGQ9Im0xOCAxNiAzIDMtMyAzIiAvPgogIDxwYXRoIGQ9Ik0zIDR2MTNhMiAyIDAgMCAwIDIgMmgxNiIgLz4KICA8cGF0aCBkPSJNNyAxNGg3IiAvPgogIDxwYXRoIGQ9Ik03IDloMTIiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [summary] icon is a graphical symbol that conveys a specific idea or functionality related to brief, abstract, synopsis, report, digest, outline, recap, condensation, summary, ai, text, overview.
+  /// - The [summary] icon is a graphical symbol that conveys a specific idea or functionality related to brief, abstract, synopsis, report, digest, outline, recap, condensation, summary, ai, $group:text, overview.
   /// - It belongs to the categories: text, ai
   ///
   /// Acknowledgements:
@@ -30094,7 +30350,7 @@ abstract final class LucideIcons {
   /// ![table_of_contents](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxOUgzIiAvPgogIDxwYXRoIGQ9Ik0yMSA1aC4wMSIgLz4KICA8cGF0aCBkPSJNMjEgMTJoLjAxIiAvPgogIDxwYXRoIGQ9Ik0yMSAxOWguMDEiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [table_of_contents] icon is a graphical symbol that conveys a specific idea or functionality related to toc, outline, navigation, document structure, index, overview, sections, chapters, content, documentation, manual, knowledge base, faq.
+  /// - The [table_of_contents] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, toc, outline, navigation, document structure, index, overview, sections, chapters, content, documentation, manual, knowledge base, faq.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30478,7 +30734,7 @@ abstract final class LucideIcons {
   /// ![text_align_center](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xNyAxMkg3IiAvPgogIDxwYXRoIGQ9Ik0xOSAxOUg1IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_align_center] icon is a graphical symbol that conveys a specific idea or functionality related to text, alignment, $group:position-center.
+  /// - The [text_align_center] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, alignment, $group:position-center.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30494,7 +30750,7 @@ abstract final class LucideIcons {
   /// ![text_align_end](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik0yMSAxMkg5IiAvPgogIDxwYXRoIGQ9Ik0yMSAxOUg3IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_align_end] icon is a graphical symbol that conveys a specific idea or functionality related to $group:position-right, text, alignment.
+  /// - The [text_align_end] icon is a graphical symbol that conveys a specific idea or functionality related to $group:position-right, $group:text, alignment.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30510,7 +30766,7 @@ abstract final class LucideIcons {
   /// ![text_align_justify](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aDE4IiAvPgogIDxwYXRoIGQ9Ik0zIDEyaDE4IiAvPgogIDxwYXRoIGQ9Ik0zIDE5aDE4IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_align_justify] icon is a graphical symbol that conveys a specific idea or functionality related to text, alignment, justified, menu, list.
+  /// - The [text_align_justify] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, alignment, justified, menu, list.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30526,7 +30782,7 @@ abstract final class LucideIcons {
   /// ![text_align_justify_center](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aDE4IiAvPgogIDxwYXRoIGQ9Ik0zIDEyaDE4IiAvPgogIDxwYXRoIGQ9Ik03IDE5aDEwIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_align_justify_center] icon is a graphical symbol that conveys a specific idea or functionality related to paragraph, alignment, justified, $group:position-center, typography, editor, document.
+  /// - The [text_align_justify_center] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, alignment, justified, $group:position-center, editor, document.
   /// - It belongs to the categories: $extends:text-align-justify
   ///
   /// Acknowledgements:
@@ -30542,7 +30798,7 @@ abstract final class LucideIcons {
   /// ![text_align_justify_end](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aDE4IiAvPgogIDxwYXRoIGQ9Ik0zIDEyaDE4IiAvPgogIDxwYXRoIGQ9Ik0xMSAxOWgxMCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [text_align_justify_end] icon is a graphical symbol that conveys a specific idea or functionality related to $group:position-right, paragraph, alignment, justified, end, typography, editor, document.
+  /// - The [text_align_justify_end] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-right, alignment, justified, end, editor, document.
   /// - It belongs to the categories: $extends:text-align-justify
   ///
   /// Acknowledgements:
@@ -30558,7 +30814,7 @@ abstract final class LucideIcons {
   /// ![text_align_justify_start](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyA1aDE4IiAvPgogIDxwYXRoIGQ9Ik0zIDEyaDE4IiAvPgogIDxwYXRoIGQ9Ik0zIDE5aDEwIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_align_justify_start] icon is a graphical symbol that conveys a specific idea or functionality related to $group:position-left, paragraph, alignment, justified, start, typography, editor, document.
+  /// - The [text_align_justify_start] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, $group:position-left, alignment, justified, start, editor, document.
   /// - It belongs to the categories: $extends:text-align-justify
   ///
   /// Acknowledgements:
@@ -30574,7 +30830,7 @@ abstract final class LucideIcons {
   /// ![text_align_start](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xNSAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xNyAxOUgzIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_align_start] icon is a graphical symbol that conveys a specific idea or functionality related to $group:position-left, text, alignment, list.
+  /// - The [text_align_start] icon is a graphical symbol that conveys a specific idea or functionality related to $group:position-left, $group:text, alignment, list.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30622,7 +30878,7 @@ abstract final class LucideIcons {
   /// ![text_initial](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgNWg2IiAvPgogIDxwYXRoIGQ9Ik0xNSAxMmg2IiAvPgogIDxwYXRoIGQ9Ik0zIDE5aDE4IiAvPgogIDxwYXRoIGQ9Im0zIDEyIDMuNTUzLTcuNzI0YS41LjUgMCAwIDEgLjg5NCAwTDExIDEyIiAvPgogIDxwYXRoIGQ9Ik0zLjkyIDEwaDYuMTYiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [text_initial] icon is a graphical symbol that conveys a specific idea or functionality related to $group:letter, drop cap, format, letter, font size.
+  /// - The [text_initial] icon is a graphical symbol that conveys a specific idea or functionality related to $group:letter, $group:text, drop cap, format, letter, font size.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30638,7 +30894,7 @@ abstract final class LucideIcons {
   /// ![text_pen](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMTJIMyIgLz4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik0yMS4zNzcgMTQuNjI2YTEgMSAwIDEwLTMuMDA0LTMuMDA0bC01LjAxIDUuMDEyYTIgMiAwIDAwLS41MDYuODU0bC0uODM3IDIuODdhLjUuNSAwIDAwLjYyLjYybDIuODctLjgzN2EyIDIgMCAwMC44NTQtLjUwNnoiIC8+CiAgPHBhdGggZD0iTTggMTlIMyIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [text_pen] icon is a graphical symbol that conveys a specific idea or functionality related to $group:pen, quick, autosave, prompt, scratch, authoring.
+  /// - The [text_pen] icon is a graphical symbol that conveys a specific idea or functionality related to $group:pen, $group:text, quick, autosave, prompt, scratch, authoring.
   /// - It belongs to the categories: text, development
   ///
   /// Acknowledgements:
@@ -30654,7 +30910,7 @@ abstract final class LucideIcons {
   /// ![text_quote](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTcgNUgzIiAvPgogIDxwYXRoIGQ9Ik0yMSAxMkg4IiAvPgogIDxwYXRoIGQ9Ik0yMSAxOUg4IiAvPgogIDxwYXRoIGQ9Ik0zIDEydjciIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [text_quote] icon is a graphical symbol that conveys a specific idea or functionality related to blockquote, quotation, indent, reply, response.
+  /// - The [text_quote] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, blockquote, quotation, indent, reply, response.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
@@ -30686,7 +30942,7 @@ abstract final class LucideIcons {
   /// ![text_wrap](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTYgMTYtMyAzIDMgMyIgLz4KICA8cGF0aCBkPSJNMyAxMmgxNC41YTEgMSAwIDAgMSAwIDdIMTMiIC8+CiAgPHBhdGggZD0iTTMgMTloNiIgLz4KICA8cGF0aCBkPSJNMyA1aDE4IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [text_wrap] icon is a graphical symbol that conveys a specific idea or functionality related to words, lines, break, paragraph.
+  /// - The [text_wrap] icon is a graphical symbol that conveys a specific idea or functionality related to $group:text, words, break.
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
