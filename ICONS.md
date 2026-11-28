@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2124** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2140** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -155,6 +155,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `badge-turkish-lira` | discount, offer, sale, voucher, tag, monetization, marketing, finance, financial, exchange, transaction, payment, try, ₺ | shopping, finance |
 | `badge-x` | $extends:badge, $group:x, lost | social |
 | `baggage-claim` | baggage, luggage, travel, cart, trolley, suitcase | transportation, travel |
+| `balcony` | accommodation, architecture, balustrade, booking, building, building management, home, home design, hotel, outdoor, patio, property, railing, real estate, terrace, veranda | buildings, home, travel |
 | `ball-wave` | polo, watercraft, athlete, feature, sport, ball, aquatic, swimming, pool, team, game, competition, olympic, water, match, aquatic sports, water polo, aquatics, water sports, pool sport, team sport, tournament, league | sports |
 | `balloon` | party, festival, congratulations, celebration, decoration, colorful, floating, fun, birthday, event, entertainment | emoji |
 | `ban` | cancel, no, stop, forbidden, prohibited, error, incorrect, mistake, wrong, failure, circle, slash, null, void | account |
@@ -237,10 +238,10 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `book-minus` | $extends:book, $group:minus, code, coding, version control, git, repository, censor, forbid, prohibit, ban, uneducated, re-educate, unlearn, downgrade | $extends:book |
 | `book-open` | $extends:book, pages, screenplay, revealed, blank, plain | $extends:book |
 | `book-open-check` | $extends:book-open, $group:check, read, authored, published, informed, knowledgeable, educated, schooled, examined, tested, marked, passed, graduated, studied, learned, lesson, researched, documented, plain language, true, truth, corrected | $extends:book-open |
-| `book-open-text` | $extends:book-open, docs, wiki, knowledge base | text, development, education |
+| `book-open-text` | $extends:book-open, $group:text, docs, wiki, knowledge base | text, development, education |
 | `book-plus` | $extends:book, $group:plus, code, coding, version control, git, repository, read, write, publish, inform, graduate, re-educate, learn, improve, upgrade, level up | $extends:book |
 | `book-search` | $extends:book, $group:search | $extends:book |
-| `book-text` | $extends:book, docs, wiki, knowledge base | text, gaming |
+| `book-text` | $extends:book, $group:text, docs, wiki, knowledge base | text, gaming |
 | `book-type` | $extends:book, $group:letter, thesaurus, synonym, language, translate, fonts, collection | text, design, gaming |
 | `book-up` | $extends:book, $group:direction-up, code, coding, version control, git, repository, push | development |
 | `book-up-2` | $extends:book-up, $group:direction-up, force | $extends:book-up |
@@ -267,6 +268,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `box-dashed` | $extends:box, $group:dashed, augmented reality, ar, bounding box, bounds, spatial boundary, selection volume, placeholder, volume, wireframe, mesh, unrendered, 3d scanning, spatial mapping, collision, hitbox, bounding volume, collision detection, selection boundary | $extends:box, design |
 | `boxes` | cubes, packages, parts, group, units, collection, cluster, geometry | shapes, gaming, development, logistics |
 | `boxes-linked` | $group:graph, cubes, package, module, dependencies, link, chain, blockchain, supply chain, integration, component, logistics, distributed, interconnected, relationship, coupling, system architecture, distributed systems, inventory | development, logistics |
+| `boxing-glove` | sports, mma, fight, combat, martial arts, training, equipment, athlete, competition, ultimate, fighting, championship, punch, hand, fist, jab, protection, padding | sports, gaming |
 | `braces` | json, code, token, curly brackets, curly braces, data, {, } | development, files |
 | `braces-sigma` | $group:letter, latex, math, formula, sum, expression, structure, curly braces, parse tree, syntax tree, summation notation, equation editor | math, development, text, science |
 | `brackets` | code, token, array, list, square, [, ] | development, files |
@@ -339,7 +341,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `cannabis` | cannabis, weed, leaf | nature |
 | `cannabis-off` | $extends:cannabis, $group:off | $extends:cannabis |
 | `cap` | hat, baseball, baseball cap, snapback, trucker hat, visor, peak, brim, headwear, headgear, sports, merchandise, apparel, fashion, accessory, casual, shopping, store, clothing, clothes | shopping, sports |
-| `captions` | closed captions, subtitles, subhead, transcription, transcribe, dialogue, accessibility | multimedia, accessibility |
+| `captions` | $group:text, closed captions, subtitles, subhead, transcription, transcribe, dialogue, accessibility | multimedia, accessibility |
 | `captions-off` | $extends:captions, $group:off | $extends:captions |
 | `car` | vehicle, drive, trip, journey | transportation |
 | `car-battery` | battery, automobile, power cell, electric, power, electricity, energy, accumulator, charge, transport, vehicle, car | $extends:car, devices |
@@ -414,6 +416,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `chevron-up` | $group:direction-up, $group:navigation-previous, caret, keyboard, mac, control, ctrl, superscript, exponential, power, ahead, fast, ^, dropdown | arrows, math |
 | `chevrons-down` | $group:direction-down, $group:navigation-last, backwards, reverse, slower | arrows |
 | `chevrons-down-up` | $group:direction-down, $group:direction-up, $group:collapse | arrows |
+| `chevrons-down-up-offset` | $group:direction-down, $group:direction-up, bidirectional, two-way, 2-way, swap, switch, offset, stream, streaming, remote, io, input, output, transfer, balance, ups and downs, fluctuations | arrows, development |
 | `chevrons-from-axis-dashed-horizontal` | $group:dashed, $group:expand | arrows, layout |
 | `chevrons-from-axis-dashed-vertical` | $group:dashed, $group:expand | arrows, layout |
 | `chevrons-from-axis-horizontal` | $group:expand | arrows, layout |
@@ -423,6 +426,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `chevrons-left-right-ellipsis` | $group:direction-left, $group:direction-right, internet, network, connection, cable, lan, port, router, switch, hub, modem, web, online, networking, communication, socket, plug, slot, controller, connector, interface, console, signal, data, input, output | devices, connectivity |
 | `chevrons-right` | $group:direction-right, $group:navigation-last, turn, corner | arrows |
 | `chevrons-right-left` | $group:direction-right, $group:direction-left, $group:collapse | arrows |
+| `chevrons-right-left-offset` | $group:direction-right, $group:direction-left, bidirectional, two-way, 2-way, swap, switch, offset, remote, connection, session, ssh, terminal, code editor, programming | arrows, development, connectivity |
 | `chevrons-to-axis-dashed-horizontal` | $group:dashed, $group:collapse | arrows, layout |
 | `chevrons-to-axis-dashed-vertical` | $group:dashed, $group:collapse | arrows, layout |
 | `chevrons-to-axis-horizontal` | $group:collapse | arrows, layout |
@@ -526,7 +530,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `clipboard-check` | $extends:clipboard, $group:check, copied, pasted, result, checklist | $extends:clipboard |
 | `clipboard-clock` | $extends:clipboard, $group:clock, log, alarm, reminder, scheduled, time tracking, timesheets, appointment, logbook | $extends:clipboard, time |
 | `clipboard-copy` | $extends:clipboard | $extends:clipboard |
-| `clipboard-list` | $extends:clipboard, tasks, checklist | $extends:clipboard |
+| `clipboard-list` | $extends:clipboard, $group:text, tasks, checklist | $extends:clipboard |
 | `clipboard-minus` | $extends:clipboard, $group:minus, document, medical, report, doctor | $extends:clipboard |
 | `clipboard-paste` | $extends:clipboard | $extends:clipboard |
 | `clipboard-pen` | $extends:clipboard, $group:pen, signature | $extends:clipboard |
@@ -622,12 +626,12 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `cpu` | processor, cores, technology, computer, chip, circuit, memory, ram, specs, gigahertz, ghz | devices |
 | `cpu-ai` | $group:letter, ai, artificial intelligence, machine learning, neural network, automation, intelligence, generative, assistant, chatbot, llm, deep learning, inference, training, mlops, model, predictive, on-device, edge, api, service, cognitive, processor, chip | $extends:cpu, development, ai |
 | `creative-commons` | $group:letter, licence, license | text |
-| `credit-card` | bank, purchase, payment, cc, cashier, merchant | account, finance |
-| `credit-card-check` | $extends:credit-card, $group:check, debit, banking, finance, transaction, wallet, checkout, billing, account, cardholder, authorized | $extends:credit-card, shopping |
-| `credit-card-minus` | $extends:credit-card, $group:minus, debit, unlink, revoke, decline, canceled, banking, finance, wallet, transaction, billing, account, checkout | $extends:credit-card, shopping |
-| `credit-card-plus` | $extends:credit-card, $group:plus, debit, banking, finance, transaction, wallet, checkout, billing, account, cardholder, link, save, method, plastic | $extends:credit-card, shopping |
-| `credit-card-reader` | $extends:credit-card, atm, terminal, checkout, kiosk, pos, point of sale, transaction, contactless, chip, swipe, tap, banking, finance, retail | finance, navigation, shopping |
-| `credit-card-x` | $extends:credit-card, $group:x, debit, banking, finance, transaction, wallet, checkout, billing, account, cardholder, declined, rejected, invalid | $extends:credit-card, shopping |
+| `credit-card` | bank, purchase, payment, cc, cashier, merchant, banking, wallet, checkout, billing, account, cardholder, debit, atm, cash machine, cash point, withdrawal, finance, financial, transaction, spending, budget, shopping, retail, store, mall, consumer, loyalty, points, cashback, contactless, chip, swipe, tap | account, finance |
+| `credit-card-check` | $extends:credit-card, $group:check, authorized | $extends:credit-card, shopping |
+| `credit-card-minus` | $extends:credit-card, $group:minus, unlink, revoke, decline, canceled | $extends:credit-card, shopping |
+| `credit-card-plus` | $extends:credit-card, $group:plus, link, save, method, plastic | $extends:credit-card, shopping |
+| `credit-card-reader` | $extends:credit-card, terminal, kiosk, pos, point of sale | finance, navigation, shopping |
+| `credit-card-x` | $extends:credit-card, $group:x, declined, rejected, invalid | $extends:credit-card, shopping |
 | `croissant` | bakery, cooking, food, pastry | food-beverage |
 | `crop` | photo, image | photography, design |
 | `cross` | healthcare, first aid | shapes, medical |
@@ -796,8 +800,8 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `file-stack` | $extends:file, $extends:files, versions, revisions, version control, history | $extends:file, development |
 | `file-symlink` | $extends:file, symlink, symbolic, link | $extends:file |
 | `file-terminal` | $extends:file, terminal, bash, script, executable | $extends:file, development |
-| `file-text` | $extends:file, data, txt, pdf, doc, docx, word, docs | $extends:file, text |
-| `file-text-sparkles` | $extends:file-text, $group:sparkles, summarize, writing, enhance | $extends:file-text, ai |
+| `file-text` | $extends:file, $group:text, data, txt, pdf, doc, docx, word, docs | $extends:file, text |
+| `file-text-sparkles` | $extends:file-text, $group:sparkles, summarize, enhance | $extends:file-text, ai |
 | `file-type` | $extends:file, $group:letter, type | $extends:file, text |
 | `file-type-corner` | $extends:file-type | $extends:file-type |
 | `file-up` | $extends:file, $group:direction-up, upload, import, export | $extends:file |
@@ -892,7 +896,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `georgian-lari` | $group:currency | finance |
 | `germ` | virus, microbe, bacterium, bacteria, germ, organism, cilia, pathogen, infection, disease, contagion, contamination, microbiology, health, medicine, biology, science, microorganism, pandemic, epidemic, outbreak, amoeba, flu, security, single cell, unicellular, vaccine, immunity, quarantine | medical, science |
 | `germ-off` | $extends:germ, $group:off | $extends:germ |
-| `ghost` | spirit, haunt, specter, apparition, wraith, shade, phantom, entity, shadow, silhouette, pac-man, spooky, halloween, haunted, invisible, hidden, empty, dead, obsolete, outdated | gaming |
+| `ghost` | spirit, haunt, specter, apparition, wraith, shade, phantom, entity, shadow, silhouette, pac-man, spooky, halloween, haunted, invisible, hidden, empty, dead, obsolete, outdated, arcade, classic, retro, costume, sheet | gaming |
 | `gift` | present, box, birthday, party | gaming, shopping |
 | `git-branch` | code, version control, vcs, repository | development |
 | `git-branch-minus` | $extends:git-branch, $group:minus | $extends:git-branch |
@@ -1076,7 +1080,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `layout-grid` | app, home, start, apps, menu, block, applications, collection, dashboard, overview, tiles, grid, matrix, launcher, widgets, ui, circles, shortcuts | design, layout |
 | `layout-grid-circles` | $extends:layout-grid, dot matrix, dots | $extends:layout-grid |
 | `layout-grid-plus` | $extends:layout-grid, $group:plus, structure, rows, columns, expand, interface, design, section, widget, tile | $extends:layout-grid |
-| `layout-list` | todo, tasks, items, pending, image, photo | design, layout, text |
+| `layout-list` | $group:text, todo, tasks, items, pending, image, photo | design, layout, text |
 | `layout-panel-left` | $group:position-left, app, home, start, grid | design, layout |
 | `layout-panel-top` | $group:position-top, window, webpage, section, grid, template, structure | layout |
 | `layout-template` | window, webpage, block, section | layout |
@@ -1131,30 +1135,30 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `link` | chain, url, www, http, https, website | text |
 | `link-2` | $extends:link | $extends:link |
 | `link-2-off` | $extends:link-2, $group:off, unchain | $extends:link-2 |
-| `list` | options | text |
-| `list-check` | $group:check, list, bom, checklist | $extends:list |
-| `list-checks` | $group:check, items, pending, checklist | $extends:list |
+| `list` | $group:text, options | text |
+| `list-check` | $group:text, $group:check, list, bom, checklist | $extends:list |
+| `list-checks` | $group:text, $group:check, items, pending, checklist | $extends:list |
 | `list-chevrons-down-up` | $extends:list, $group:direction-down, $group:direction-up, items, $group:collapse, $group:expand, details, disclosure, show, hide, toggle, accordion, more, less | $extends:list |
 | `list-chevrons-up-down` | $extends:list, $group:direction-up, $group:direction-down, items, $group:collapse, $group:expand, details, disclosure, show, hide, toggle, accordion, more, less | $extends:list |
-| `list-clock` | $group:clock, log, recent, updated, revision, activity, audit, list | $extends:list, time |
-| `list-collapse` | items, $group:collapse, $group:expand, details, disclosure, show, hide, toggle, accordion, more, less | $extends:list |
-| `list-end` | queue, bottom, end, playlist | $extends:list, multimedia |
+| `list-clock` | $group:text, $group:clock, log, recent, updated, revision, activity, audit, list | $extends:list, time |
+| `list-collapse` | $group:text, items, $group:collapse, $group:expand, details, disclosure, show, hide, toggle, accordion, more, less | $extends:list |
+| `list-end` | $group:text, queue, bottom, end, playlist | $extends:list, multimedia |
 | `list-filter` | $extends:list | $extends:list, layout |
 | `list-filter-plus` | $extends:list-filter, $group:plus, filter | $extends:list-filter |
-| `list-indent-decrease` | text, tab | $extends:list, development |
-| `list-indent-increase` | text, tab | $extends:list, development |
-| `list-minus` | $group:minus, playlist, song, unqueue | $extends:list, multimedia |
-| `list-music` | playlist, queue, music, audio, playback | multimedia |
-| `list-ordered` | $group:digit, order, queue | $extends:list |
-| `list-plus` | $group:plus, playlist, song, track | $extends:list, multimedia |
-| `list-restart` | reset, refresh, reload, playlist, replay | $extends:list, multimedia |
-| `list-sort-ascending` | $group:sort, list, organization, categories, presentation | $extends:list, layout |
-| `list-sort-descending` | $group:sort, list, organization, categories, presentation | $extends:list, layout |
-| `list-start` | queue, top, start, next, playlist | $extends:list, multimedia |
-| `list-todo` | todo, done, check, tick, complete, tasks, items, pending, checklist | $extends:list |
-| `list-tree` | tree, browser | $extends:list, files, layout |
-| `list-video` | playlist, video, playback | multimedia |
-| `list-x` | $group:x, playlist, subtract, unqueue | $extends:list, multimedia |
+| `list-indent-decrease` | $group:text, tab | $extends:list, development |
+| `list-indent-increase` | $group:text, tab | $extends:list, development |
+| `list-minus` | $group:text, $group:minus, playlist, song, unqueue | $extends:list, multimedia |
+| `list-music` | $group:text, playlist, queue, music, audio, playback | multimedia |
+| `list-ordered` | $group:text, $group:digit, order, queue | $extends:list |
+| `list-plus` | $group:text, $group:plus, playlist, song, track | $extends:list, multimedia |
+| `list-restart` | $group:text, reset, refresh, reload, playlist, replay | $extends:list, multimedia |
+| `list-sort-ascending` | $group:text, $group:sort, list, organization, categories, presentation | $extends:list, layout |
+| `list-sort-descending` | $group:text, $group:sort, list, organization, categories, presentation | $extends:list, layout |
+| `list-start` | $group:text, queue, top, start, next, playlist | $extends:list, multimedia |
+| `list-todo` | $group:text, todo, done, check, tick, complete, tasks, items, pending, checklist | $extends:list |
+| `list-tree` | $group:text, tree, browser | $extends:list, files, layout |
+| `list-video` | $group:text, playlist, video, playback | multimedia |
+| `list-x` | $group:text, $group:x, playlist, subtract, unqueue | $extends:list, multimedia |
 | `list-x-corner` | $extends:list-x, $group:x, mark, sharp, options, bottom, to-do, checklist, item, task, entry, queue | text, multimedia |
 | `loader` | loading, wait, busy, progress, spinner, spinning, throbber | cursors |
 | `loader-circle` | $extends:loader, circle | cursors |
@@ -1168,7 +1172,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `lock-open` | $extends:lock | $extends:lock |
 | `log-in` | sign in, arrow, enter, auth | arrows, account |
 | `log-out` | sign out, arrow, exit, auth, quit | arrows, account |
-| `logs` | options, list, menu, order, queue, tasks, logs | text, development |
+| `logs` | $group:text, options, list, menu, order, queue, tasks, logs | text, development |
 | `lollipop` | lolly, candy, sugar, food, sweet, dessert, spiral | food-beverage |
 | `luggage` | baggage, luggage, travel, suitcase | travel, transportation |
 | `magnet` | horseshoe, lock, science, snap | design, science |
@@ -1184,6 +1188,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `mail-plus` | $extends:mail, $group:plus, compose, invite, invitation | mail |
 | `mail-question-mark` | $extends:mail, $group:question-mark, delivery, undelivered | mail |
 | `mail-search` | $extends:mail, $group:search | mail |
+| `mail-send` | $extends:mail, send, resend, retry, invite, invitation, outgoing, outbox, submit, delivery, dispatch | mail, communication |
 | `mail-x` | $extends:mail, $group:x | mail |
 | `mailbox` | emails, messages, letters, mailing list, newsletter | mail |
 | `mails` | emails, messages, letters, multiple, mailing list, newsletter, copy | mail |
@@ -1235,7 +1240,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `message-circle-plus` | $extends:message-circle, $group:plus | $extends:message-circle |
 | `message-circle-question-mark` | $extends:message-circle, $group:question-mark | $extends:message-circle |
 | `message-circle-reply` | $extends:message-circle, reply, response | $extends:message-circle |
-| `message-circle-text` | $extends:message-circle, speech, bubble, sms, texting, messaging, dm, discussion, thread, transcript, written, writing, lines, support, chatbot | $extends:message-circle |
+| `message-circle-text` | $extends:message-circle, $group:text, speech, bubble, sms, texting, messaging, dm, discussion, thread, transcript, written, support, chatbot | $extends:message-circle |
 | `message-circle-x` | $extends:message-circle, $group:x, silence, mute, moderate | $extends:message-circle |
 | `message-square` | comment, chat, conversation, dialog, feedback, speech bubble | social, communication |
 | `message-square-check` | $extends:message-square, $group:check, moderate | $extends:message-square |
@@ -1252,7 +1257,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `message-square-quote` | $extends:message-square, blockquote, quotation, indent, reply, response | $extends:message-square, text |
 | `message-square-reply` | $extends:message-square, reply, response | $extends:message-square |
 | `message-square-share` | $extends:message-square, network, forward | $extends:message-square |
-| `message-square-text` | $extends:message-square | $extends:message-square |
+| `message-square-text` | $extends:message-square, $group:text | $extends:message-square |
 | `message-square-x` | $extends:message-square, $group:x, silence, mute, moderate | $extends:message-square |
 | `messages-circle` | comment, chat, conversation, dialog, feedback, speech bubbles, copy, multiple, discussion, interview, debate, group, group chat, threads, unread, bubble, messaging | social, communication |
 | `messages-square` | comment, chat, conversation, dialog, feedback, speech bubbles, copy, multiple, discussion, interview, debate | social, communication |
@@ -1331,7 +1336,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `navigation-off` | $extends:navigation, $group:off | $extends:navigation |
 | `nepali-rupee` | $group:currency, nepal, rupee, npr | finance |
 | `network` | $group:graph, tree | development, connectivity |
-| `newspaper` | news, feed, home, magazine, article, headline | multimedia, communication |
+| `newspaper` | $group:text, news, feed, home, magazine, article, headline | multimedia, communication |
 | `nfc` | contactless, payment, near-field communication | finance, devices, connectivity |
 | `nigerian-naira` | $group:currency, nigeria, nigerian, ngn | finance |
 | `non-binary` | gender, nonbinary, enby | medical, people |
@@ -1339,8 +1344,8 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `notebook-dot` | $extends:notebook, $group:dot, document, file, page, paper, record, entry, notebook, note | text, notifications |
 | `notebook-pen` | $extends:notebook, $group:pen, noted, eraser, rubber | text, education |
 | `notebook-tabs` | $extends:notebook, people, family, friends, acquaintances, contacts, details, addresses, phone numbers, directory, listing, networking, alphabetical, a-z | account, communication, social |
-| `notebook-text` | $extends:notebook, pages, paper, write, lines, opened, docs, wiki, knowledge base | text |
-| `notepad-text` | notebook, notes, pages, paper, stationery, sketchbook, organizer, organiser, planner, diary, journal, writing, write, written, reading, high school, university, college, academy, student, study, homework, research, lines, opened | text, education |
+| `notebook-text` | $extends:notebook, $group:text, pages, paper, write, opened, docs, wiki, knowledge base | text |
+| `notepad-text` | $group:text, notebook, notes, pages, paper, stationery, sketchbook, organizer, organiser, planner, diary, journal, write, written, reading, high school, university, college, academy, student, study, homework, research, opened | text, education |
 | `notepad-text-dashed` | $extends:notepad-text, $group:dashed, draft, template | $extends:notepad-text |
 | `numbers` | $group:digit, 123, digits, counting, quantity, math, sequence, integer | letters-digits, text, math |
 | `nut` | hazelnut, acorn, food, diet | food-beverage |
@@ -1497,7 +1502,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `receipt-pound-sterling` | $extends:receipt, $group:currency, british, gbp, £ | $extends:receipt |
 | `receipt-russian-ruble` | $extends:receipt, rub, ₽ | $extends:receipt |
 | `receipt-swiss-franc` | $extends:receipt, chf, ₣ | $extends:receipt |
-| `receipt-text` | $extends:receipt, details, small print, terms, conditions, contract | $extends:receipt |
+| `receipt-text` | $extends:receipt, $group:text, details, small print, terms, conditions, contract | $extends:receipt |
 | `receipt-turkish-lira` | $extends:receipt, try, ₺ | $extends:receipt |
 | `rectangle-circle` | compose, keyboard, key, button | development, text |
 | `rectangle-ellipsis` | login, password, authenticate, 2fa, field, fill, ellipsis, et cetera, etc, loader, loading, progress, pending, throbber, menu, options, operator, code, spread, rest, more, further, extra, overflow, dots, …, ... | text, development |
@@ -1553,7 +1558,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `rows-3` | lines, list, queue, preview, paragraphs, parallel, series, split, vertical, horizontal, half, center, middle, even, drawers | layout, design, text |
 | `rows-4` | lines, list, queue, preview, paragraphs, parallel, series, split, vertical, horizontal, half, center, middle, even, drawers, grill | layout, design, text |
 | `rss` | feed, subscribe, news, updates, notifications, content, blog, articles, broadcast, syndication, reader, channels, posts, publishing, digest, alert, following, inbox, newsletter, weblog, podcast | development, social |
-| `rugby-ball` | rugby, football, ball, goal, sport | sports |
+| `rugby-ball` | rugby, football, ball, goal, sport, american football, touchdown, kick, pitch, team, score, bounce | sports |
 | `ruler` | measurements, centimeters, cm, millimeters, mm, metre, foot, feet, inches, units, size, length, width, height, dimensions, depth, breadth, extent, stationery | tools, design, layout, math, education |
 | `ruler-dimension-line` | $extends:ruler | $extends:ruler |
 | `russian-ruble` | $group:currency | finance |
@@ -1582,7 +1587,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `scan-qr-code` | $extends:scan, scan, qr code, url, information, digital, scanner | account, shopping, devices, security |
 | `scan-search` | $extends:scan, $group:search, preview, expand, fullscreen, gallery, image | photography, multimedia, accessibility |
 | `scan-square` | $extends:scan, scan, detect, recognition, object, viewfinder, capture, shape, scanner, overlay, crop, marker | photography, design |
-| `scan-text` | $extends:scan, recognition, read, translate, copy, lines | text, devices |
+| `scan-text` | $extends:scan, $group:text, recognition, read, translate, copy | text, devices |
 | `school` | building, education, childhood, university, learning, campus, scholar, student, lecture, degree, course, academia, study, knowledge, classroom, research, diploma, graduation, professor, tutorial, homework, assignment, exam | buildings, navigation, education |
 | `scissors` | cut, snip, chop, stationery, crafts | text, design, tools |
 | `scissors-line-dashed` | $extends:scissors, $group:dashed, cut here, along, instructions, diagram | design, tools |
@@ -1593,7 +1598,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `screw` | fastener, hardware, bolt, screwdriver, repair, assembly, diy, flathead | tools |
 | `screwdriver` | tool, hardware, repair, screw, flathead, phillips, diy, fix, maintenance, construction, fastener, fastening, assembly, workshop, mechanic, furniture | tools |
 | `scroll` | paper, log, scripture, document, notes, parchment, list, long, script, story, code, coding | gaming, development, text |
-| `scroll-text` | $extends:scroll, changelog, release notes | $extends:scroll |
+| `scroll-text` | $extends:scroll, $group:text, changelog, release notes | $extends:scroll |
 | `search` | $group:search, enlarge | text |
 | `search-check` | $extends:search, $group:check, found | $extends:search |
 | `search-code` | $extends:search, $group:code, grep, chevrons, <> | $extends:search, development |
@@ -1751,7 +1756,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `square-dashed-mouse-pointer` | $group:dashed, inspector, element, mouse, click, pointer, box, browser, selector, target, dom, node | cursors, development |
 | `square-dashed-plus` | $extends:square-dashed, $group:plus, select, placeholder, frame, empty | design, layout |
 | `square-dashed-search` | $extends:square-dashed, $group:search | $extends:square-dashed |
-| `square-dashed-text` | $group:dashed, find, search, selection | text, cursors |
+| `square-dashed-text` | $group:dashed, $group:text, find, search, selection | text, cursors |
 | `square-dashed-top-solid` | $extends:square-dashed, border, width, layout, style, design, rectangle, aspect ratio, 1:1 | design, development, layout |
 | `square-dashed-x` | $extends:square-dashed, $group:x, deselect, unselect, select, border, width, layout, style, design, rectangle, aspect ratio, 1:1 | design, development, layout |
 | `square-dashed-x-corner` | $extends:square-dashed-x | $extends:square-dashed-x |
@@ -1824,7 +1829,16 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `square-star` | $group:star, badge, medal, honour, decoration, order, pin, laurel, trophy, medallion, insignia, bronze, silver, gold | sports, gaming |
 | `square-stop` | $group:stop, media, music | multimedia |
 | `square-terminal` | $group:code, code, command line, prompt, shell | development |
-| `square-text` | text, paragraph, content, note, document, body, copy, article, square, container, block, card, placeholder, log, page, paper, sheet, list, script, code, editor | text, layout |
+| `square-text` | $group:text, content, note, document, body, copy, article, square, container, block, card, placeholder, log, page, paper, sheet, list, script, code, editor | text, layout |
+| `square-text-align-bottom-center` | $group:text, $group:position-bottom, $group:position-center, alignment, text box, table cell | text, layout |
+| `square-text-align-bottom-left` | $group:text, $group:position-bottom, $group:position-left, alignment, text box, table cell | text, layout |
+| `square-text-align-bottom-right` | $group:text, $group:position-bottom, $group:position-right, alignment, text box, table cell | text, layout |
+| `square-text-align-middle-center` | $group:text, $group:position-center, alignment, text box, table cell | text, layout |
+| `square-text-align-middle-left` | $group:text, $group:position-center, $group:position-left, alignment, text box, table cell | text, layout |
+| `square-text-align-middle-right` | $group:text, $group:position-center, $group:position-right, alignment, text box, table cell | text, layout |
+| `square-text-align-top-center` | $group:text, $group:position-top, $group:position-center, alignment, text box, table cell | text, layout |
+| `square-text-align-top-left` | $group:text, $group:position-top, $group:position-left, alignment, text box, table cell | text, layout |
+| `square-text-align-top-right` | $group:text, $group:position-top, $group:position-right, alignment, text box, table cell | text, layout |
 | `square-user` | $group:user | account |
 | `square-user-round` | $extends:square-user | $extends:square-user |
 | `square-x` | $group:x, math, multiply, multiplication | math, notifications |
@@ -1835,6 +1849,8 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `squircle` | shape | shapes |
 | `squircle-dashed` | $extends:squircle, $group:dashed, pending, progress, issue, draft, code, coding, version control | $extends:squircle, development, design |
 | `squirrel` | animal, rodent, pet, pest, nuts, retrieve, updates, storage, stash | animals |
+| `stairs-arrow-down-left` | steps, stairwell, staircase, descending, downstairs, floor, level, wayfinding, signage, direction, diagonal, descent, egress, emergency exit, route | buildings, navigation, arrows |
+| `stairs-arrow-up-right` | steps, stairwell, staircase, ascending, upstairs, floor, level, wayfinding, signage, direction, diagonal, access, transition, route, vertical | buildings, navigation, arrows |
 | `stamp` | mark, print, clone, loyalty, library | design, tools |
 | `star` | $group:star | social, shapes, emoji, gaming |
 | `star-check` | $extends:star, $group:check | $extends:star |
@@ -1868,7 +1884,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `stroke-line-join-round` | $group:line, edge, intersection, angle, arc, circular, smooth | design, shapes |
 | `stroke-width` | $group:line, line, thickness, weight, outline, brush size, pen size, drawing, editor, vector graphics | design |
 | `subscript` | $group:letter, $group:digit | text |
-| `summary` | brief, abstract, synopsis, report, digest, outline, recap, condensation, summary, ai, text, overview | text, ai |
+| `summary` | brief, abstract, synopsis, report, digest, outline, recap, condensation, summary, ai, $group:text, overview | text, ai |
 | `sun` | brightness, weather, light, summer | accessibility, weather, sustainability |
 | `sun-dim` | brightness, dim, low, brightness low | accessibility, weather |
 | `sun-medium` | brightness, medium | accessibility, weather |
@@ -1888,7 +1904,7 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `table-cells-merge` | $extends:table, row | $extends:table |
 | `table-cells-split` | $extends:table, row | $extends:table |
 | `table-columns-split` | $extends:table, cut, break, divide, separate, segment | $extends:table |
-| `table-of-contents` | toc, outline, navigation, document structure, index, overview, sections, chapters, content, documentation, manual, knowledge base, faq | text |
+| `table-of-contents` | $group:text, toc, outline, navigation, document structure, index, overview, sections, chapters, content, documentation, manual, knowledge base, faq | text |
 | `table-properties` | $extends:table, property list, plist, dictionary, object, hash | $extends:table, development |
 | `table-rows-split` | $extends:table, cut, break, divide, separate, segment | $extends:table |
 | `tablet` | device, mobile, screen, display, touchscreen, portable, responsive | devices |
@@ -1912,20 +1928,20 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `test-tube` | tube, vial, phial, flask, ampoule, ampule, lab, chemistry, experiment, test | science |
 | `test-tube-diagonal` | $extends:test-tube | $extends:test-tube |
 | `test-tubes` | tubes, vials, phials, flasks, ampoules, ampules, lab, chemistry, experiment, test | science |
-| `text-align-center` | text, alignment, $group:position-center | text |
-| `text-align-end` | $group:position-right, text, alignment | text |
-| `text-align-justify` | text, alignment, justified, menu, list | text |
-| `text-align-justify-center` | paragraph, alignment, justified, $group:position-center, typography, editor, document | $extends:text-align-justify |
-| `text-align-justify-end` | $group:position-right, paragraph, alignment, justified, end, typography, editor, document | $extends:text-align-justify |
-| `text-align-justify-start` | $group:position-left, paragraph, alignment, justified, start, typography, editor, document | $extends:text-align-justify |
-| `text-align-start` | $group:position-left, text, alignment, list | text |
+| `text-align-center` | $group:text, alignment, $group:position-center | text |
+| `text-align-end` | $group:position-right, $group:text, alignment | text |
+| `text-align-justify` | $group:text, alignment, justified, menu, list | text |
+| `text-align-justify-center` | $group:text, alignment, justified, $group:position-center, editor, document | $extends:text-align-justify |
+| `text-align-justify-end` | $group:text, $group:position-right, alignment, justified, end, editor, document | $extends:text-align-justify |
+| `text-align-justify-start` | $group:text, $group:position-left, alignment, justified, start, editor, document | $extends:text-align-justify |
+| `text-align-start` | $group:position-left, $group:text, alignment, list | text |
 | `text-cursor` | select, caret, type, typing, write, writing, edit, insert, input, textarea | text, cursors |
 | `text-cursor-input` | select | text, layout |
-| `text-initial` | $group:letter, drop cap, format, letter, font size | text |
-| `text-pen` | $group:pen, quick, autosave, prompt, scratch, authoring | text, development |
-| `text-quote` | blockquote, quotation, indent, reply, response | text |
+| `text-initial` | $group:letter, $group:text, drop cap, format, letter, font size | text |
+| `text-pen` | $group:pen, $group:text, quick, autosave, prompt, scratch, authoring | text, development |
+| `text-quote` | $group:text, blockquote, quotation, indent, reply, response | text |
 | `text-search` | $group:search, data, copy, txt, pdf, document | text |
-| `text-wrap` | words, lines, break, paragraph | text |
+| `text-wrap` | $group:text, words, break | text |
 | `theater` | theater, theatre, entertainment, podium, stage, musical | buildings, social |
 | `thermometer` | temperature, celsius, fahrenheit, weather | weather |
 | `thermometer-snowflake` | $extends:thermometer, cold, freeze, freezing | $extends:thermometer |
@@ -2135,4 +2151,4 @@ All **2124** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2124 icons*
+*Total: 2140 icons*

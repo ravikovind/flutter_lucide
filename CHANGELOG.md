@@ -1,3 +1,15 @@
+# 1.83.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.83.0
+- Total icon count increased from 2,124+ to 2,140+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- balcony, boxing-glove, chevrons-down-up-offset, chevrons-right-left-offset, mail-send, square-text-align-bottom-center, square-text-align-bottom-left, square-text-align-bottom-right, square-text-align-middle-center, square-text-align-middle-left, square-text-align-middle-right, square-text-align-top-center, square-text-align-top-left, square-text-align-top-right, stairs-arrow-down-left, stairs-arrow-up-right
+
+---
+
 # 1.82.0
 
 ## Improvements 🚀
