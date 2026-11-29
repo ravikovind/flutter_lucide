@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2140** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2151** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -169,7 +169,9 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `banknote-x` | $extends:banknote, $group:x, rejected, declined, lost | $extends:banknote |
 | `barcode` | scan, checkout, till, cart, transaction, purchase, buy, product, packaging, retail, consumer | shopping, logistics |
 | `barrel` | keg, drum, tank, wine, beer, oak, wood, firkin, hogshead, kilderkin, barrique, solera, aging, whiskey, brewery, distillery, winery, vineyard | food-beverage |
+| `baseball` | home run, pitcher, bat, innings, rounders, softball, diamond, catcher | sports, gaming |
 | `baseline` | $group:letter, format, color | text |
+| `basketball` | bounce, hoop, netball, court, dribble, slam dunk, alley-oop, team, score, nba | sports, gaming |
 | `bath` | amenities, services, bathroom, shower | travel, home |
 | `battery` | power, electricity, energy, accumulator, charge | devices |
 | `battery-charging` | $extends:battery | $extends:battery |
@@ -178,6 +180,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `battery-low` | $extends:battery | $extends:battery |
 | `battery-medium` | $extends:battery | $extends:battery |
 | `battery-plus` | $extends:battery, $group:plus, economy, health, maximum, upgrade | devices |
+| `beach-ball` | inflatable, summer, holiday, vacation, seaside, toys, kids, children, play, pool | travel, sports, gaming |
 | `beaker` | cup, lab, chemistry, experiment, test | science, gaming |
 | `bean` | legume, soy, food, seed | food-beverage |
 | `bean-off` | $extends:bean, $group:off, soy free, allergy, intolerance, diet | $extends:bean |
@@ -264,6 +267,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `bottle-wine` | alcohol, drink, glass, goblet, chalice, vineyard, winery, red, white, rose, dry, sparkling, bar, party, nightclub, nightlife, sommelier, restaurant, dinner, meal | food-beverage |
 | `bow-arrow` | archer, archery, game, war, weapon | gaming, sports |
 | `bowl-chopsticks` | $extends:soup, ramen, noodles, soup, cuisine, japanese, asian food, broth, udon, soba, pho, miso, noodle soup, noodle bowl, dining, poke, culinary, asian, chinese, oriental, eastern, brunch, lunch, dinner | food-beverage |
+| `bowling` | ten-pin, 10 pin, pins, ball, lane, alley, strike, spare, score, indoor | sports, gaming |
 | `box` | cube, package, container, storage, geometry, 3d, isometric | shapes, gaming, development, math |
 | `box-dashed` | $extends:box, $group:dashed, augmented reality, ar, bounding box, bounds, spatial boundary, selection volume, placeholder, volume, wireframe, mesh, unrendered, 3d scanning, spatial mapping, collision, hitbox, bounding volume, collision detection, selection boundary | $extends:box, design |
 | `boxes` | cubes, packages, parts, group, units, collection, cluster, geometry | shapes, gaming, development, logistics |
@@ -869,6 +873,8 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `folder-users` | $extends:folder, $group:user, shared, document, group, team, permission, access, collaboration, organization | $extends:folder, account, people |
 | `folder-x` | $extends:folder, $group:x | $extends:folder |
 | `folders` | multiple, copy, directories | files |
+| `football` | soccer, futbol, kick, pitch, goal, score, bounce | sports, gaming |
+| `football-helmet` | american, gridiron, team, protective equipment, protection, padding, headgear, safety, concussion, nfl | sports, gaming |
 | `footprints` | steps, walking, foot, feet, trail, shoe | navigation |
 | `forklift` | machinery, industrial, warehouse, lifting, storage, equipment, heavy-duty, moving, vehicle, transport, logistics | transportation, logistics |
 | `form` | document, page, file, layout, paper, stub, formality, structure, template, inputs, design, components | development |
@@ -927,6 +933,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `globe-plus` | $extends:globe, $group:plus | $extends:globe |
 | `globe-x` | $extends:globe, $group:x, offline, disconnected, no connection, network failure, signal off | $extends:globe |
 | `goal` | flag, bullseye, result, outcome, objective, okr | gaming |
+| `golf-ball` | score, club, course, tee, fairway, green, putting, putt, golfer, hole, tournament, recreation, leisure, outdoor | sports |
 | `gpu` | processor, cores, technology, computer, chip, circuit, specs, graphics processing unit, video card, display adapter, gddr, rendering, digital image processing, crypto mining | devices, gaming |
 | `graduation-cap` | school, university, learn, study, mortarboard, education, ceremony, academic, hat, diploma, bachelor's, master's, doctorate, skill, skills, expertise | buildings, education |
 | `grape` | fruit, wine, food | food-beverage |
@@ -1015,6 +1022,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `houses` | homes, housing, estate, living, buildings, development, residences, residential, village, neighbourhood, accommodation, community, dwellings, architecture | buildings, home |
 | `ice-cream-bowl` | gelato, food, dessert, dish, restaurant, course, meal | food-beverage |
 | `ice-cream-cone` | gelato, food | food-beverage |
+| `ice-skate` | skates, ice rink, figure skating, speed skating, boots, shoes, footwear, winter | sports |
 | `id-card` | card, badge, identity, authentication, secure | security, account |
 | `id-card-lanyard` | $extends:id-card, id-card, id-card-lanyard, employee, gate-pass, job, career, employment, hiring, experience | $extends:id-card |
 | `image` | picture, photo | photography, text, multimedia, files |
@@ -1558,7 +1566,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `rows-3` | lines, list, queue, preview, paragraphs, parallel, series, split, vertical, horizontal, half, center, middle, even, drawers | layout, design, text |
 | `rows-4` | lines, list, queue, preview, paragraphs, parallel, series, split, vertical, horizontal, half, center, middle, even, drawers, grill | layout, design, text |
 | `rss` | feed, subscribe, news, updates, notifications, content, blog, articles, broadcast, syndication, reader, channels, posts, publishing, digest, alert, following, inbox, newsletter, weblog, podcast | development, social |
-| `rugby-ball` | rugby, football, ball, goal, sport, american football, touchdown, kick, pitch, team, score, bounce | sports |
+| `rugby-ball` | rugby, american football, goal, sport, american, gridiron, pigskin, quarterback, touchdown, kick, team, score, super bowl, nfl, pitch, bounce | sports, gaming |
 | `ruler` | measurements, centimeters, cm, millimeters, mm, metre, foot, feet, inches, units, size, length, width, height, dimensions, depth, breadth, extent, stationery | tools, design, layout, math, education |
 | `ruler-dimension-line` | $extends:ruler | $extends:ruler |
 | `russian-ruble` | $group:currency | finance |
@@ -1659,6 +1667,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `shrink` | $group:collapse, scale, fullscreen | layout, arrows |
 | `shrub` | forest, undergrowth, park, nature | nature |
 | `shuffle` | music, random, reorder | multimedia, arrows |
+| `shuttlecock` | badminton, birdie, feather, racket, racquet, net, sports, equipment | sports, gaming |
 | `sigma` | $group:letter, sum, calculate, formula, math, enumeration, enumerate | letters-digits, text, math, science |
 | `signal` | connection, wireless, gsm, phone, 2g, 3g, 4g, 5g | connectivity |
 | `signal-high` | $extends:signal | $extends:signal |
@@ -1907,6 +1916,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `table-of-contents` | $group:text, toc, outline, navigation, document structure, index, overview, sections, chapters, content, documentation, manual, knowledge base, faq | text |
 | `table-properties` | $extends:table, property list, plist, dictionary, object, hash | $extends:table, development |
 | `table-rows-split` | $extends:table, cut, break, divide, separate, segment | $extends:table |
+| `table-tennis` | ping-pong, bat, paddle, racquet, racket, net, bounce, score | sports, gaming |
 | `tablet` | device, mobile, screen, display, touchscreen, portable, responsive | devices |
 | `tablet-smartphone` | $extends:tablet, phone, cellphone, screens, browser, testing | $extends:tablet, design, development |
 | `tablets` | medicine, medication, drug, prescription, pills, pharmacy | medical |
@@ -1922,6 +1932,7 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `tangent` | tangential, shape, circle, geometry, trigonometry, bezier curve | shapes, math, design |
 | `target` | logo, bullseye, deadline, projects, overview, work, productivity, result, outcome, objective, okr | gaming |
 | `telescope` | astronomy, space, discovery, exploration, explore, vision, perspective, focus, stargazing, observe, view | science, tools |
+| `tennis-ball` | court, racquet, racket, net, deuce, love, bounce | sports, gaming |
 | `tent` | tipi, teepee, wigwam, lodge, camping, campsite, holiday, retreat, nomadic, native american, indian, wilderness, outdoors | travel, nature |
 | `tent-tree` | $extends:tent | travel, nature |
 | `terminal` | $group:code, code, command line, prompt, shell | development |
@@ -2151,4 +2162,4 @@ All **2140** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2140 icons*
+*Total: 2151 icons*

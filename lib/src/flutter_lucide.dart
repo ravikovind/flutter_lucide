@@ -2585,6 +2585,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [baseball] icon from the Lucide icon set.
+  ///
+  /// ![baseball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICA8cGF0aCBkPSJNMiAxMkExMCAxMCAwIDAwMTIgMiIgLz4KICA8cGF0aCBkPSJNMjIgMTJhMTAgMTAgMCAwMC0xMCAxMCIgLz4KICA8cGF0aCBkPSJtMTEuNSA4LjUtMi0yIiAvPgogIDxwYXRoIGQ9Im0xNC41IDE3LjUtMi0yIiAvPgogIDxwYXRoIGQ9Im0xNy41IDE0LjUtMi0yIiAvPgogIDxwYXRoIGQ9Im04LjUgMTEuNS0yLTIiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [baseball] icon is a graphical symbol that conveys a specific idea or functionality related to home run, pitcher, bat, innings, rounders, softball, diamond, catcher.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData baseball = IconData(
+    0xe8ac,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [baseline] icon from the Lucide icon set.
   ///
   /// ![baseline](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNCAyMGgxNiIgLz4KICA8cGF0aCBkPSJtNiAxNiA2LTEyIDYgMTIiIC8+CiAgPHBhdGggZD0iTTggMTJoOCIgLz4KPC9zdmc+Cg==)
@@ -2597,6 +2613,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis)
   static const IconData baseline = IconData(
     0xe285,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [basketball] icon from the Lucide icon set.
+  ///
+  /// ![basketball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTkgNC45IDUgMTkuMSIgLz4KICA8cGF0aCBkPSJNMiAxMkExMCAxMCAwIDAwMTIgMiIgLz4KICA8cGF0aCBkPSJNMjIgMTJhMTAgMTAgMCAwMC0xMCAxMCIgLz4KICA8cGF0aCBkPSJtNSA0LjkgMTQgMTQuMiIgLz4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [basketball] icon is a graphical symbol that conveys a specific idea or functionality related to bounce, hoop, netball, court, dribble, slam dunk, alley-oop, team, score, nba.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData basketball = IconData(
+    0xe8ad,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -2725,6 +2757,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/johnletey](https://github.com/johnletey), [https://github.com/Footagesus](https://github.com/Footagesus)
   static const IconData battery_plus = IconData(
     0xe63e,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [beach_ball] icon from the Lucide icon set.
+  ///
+  /// ![beach_ball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICA8cGF0aCBkPSJNMTkuMDcgNC45M0ExMCA0IDEzNSAwMDQuOTMgMTkuMDcgMTAgNCAxMzUgMDAxOS4wNyA0LjkzIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [beach_ball] icon is a graphical symbol that conveys a specific idea or functionality related to inflatable, summer, holiday, vacation, seaside, toys, kids, children, play, pool.
+  /// - It belongs to the categories: travel, sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData beach_ball = IconData(
+    0xe8ae,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -4101,6 +4149,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/HACENE-IHAB](https://github.com/HACENE-IHAB), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/kemie](https://github.com/kemie)
   static const IconData bowl_chopsticks = IconData(
     0xe897,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [bowling] icon from the Lucide icon set.
+  ///
+  /// ![bowling](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMTRoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xMS4wOSA2LjA3YTggOCAwIDEwLjMyIDE1LjgxIiAvPgogIDxwYXRoIGQ9Ik0xNSA1YzAgMS41IDEgMiAxIDRzLTIgNC0yIDdjMCAzLjA1NyAxLjExIDQuOTQ1IDEuNjMzIDUuNjY2YS44NS44NSAwIDAwLjY5Ni4zMzRoMy4yNTdhLjg1Ljg1IDAgMDAuNjgtLjMxNUMyMC44MTIgMjAuOTggMjIgMTkuMDg0IDIyIDE2YzAtMy0yLTUtMi03czEtMi41IDEtNGEzIDMgMCAwMC02IDAiIC8+CiAgPHBhdGggZD0iTTE2IDloNCIgLz4KICA8cGF0aCBkPSJNNiAxM2guMDEiIC8+CiAgPHBhdGggZD0iTTkgMTBoLjAxIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [bowling] icon is a graphical symbol that conveys a specific idea or functionality related to ten-pin, 10 pin, pins, ball, lane, alley, strike, spare, score, indoor.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData bowling = IconData(
+    0xe8af,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -13785,6 +13849,38 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [football] icon from the Lucide icon set.
+  ///
+  /// ![football](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTIgNy4wNTUtNC43MDMgMy40MTctMi45MDUtLjk0NCIgLz4KICA8cGF0aCBkPSJtMTUuNjUxIDIxLjMxMiAxLjA1MS0yLjg0LTEuNzk1LTIuNDcxIDEuNzk3LTUuNTNMMTIgNy4wNTZWNCIgLz4KICA8cGF0aCBkPSJtMTYuNzAyIDE4LjQ3MiAzLjAyNi0uMTIyIiAvPgogIDxwYXRoIGQ9Im0xNi43MDQgMTAuNDcyIDIuOTA1LS45NDQuODE5LTIuOTE1IiAvPgogIDxwYXRoIGQ9Im0xOS42MDkgOS41MjggMi4zNzYgMS44NzciIC8+CiAgPHBhdGggZD0ibTMuNTczIDYuNjEyLjgxOSAyLjkxNi0yLjM3NiAxLjg3NyIgLz4KICA8cGF0aCBkPSJNNy4yOTcgMTAuNDcyIDkuMDk0IDE2aDUuODEzIiAvPgogIDxwYXRoIGQ9Im04LjM1IDIxLjMxMi0xLjA1Mi0yLjg0LTMuMDI2LS4xMjIiIC8+CiAgPHBhdGggZD0ibTkuMDk0IDE2LTEuNzk2IDIuNDcyIiAvPgogIDxwYXRoIGQ9Ik05LjQ4IDIuMzIgMTIgNGwyLjUyLTEuNjgiIC8+CiAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [football] icon is a graphical symbol that conveys a specific idea or functionality related to soccer, futbol, kick, pitch, goal, score, bounce.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData football = IconData(
+    0xe8b1,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [football_helmet] icon from the Lucide icon set.
+  ///
+  /// ![football_helmet](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEgMTNhMyAzIDAgMDEzLTNoNi41NzdjLjYzMiAwIDEuMTA3LS41ODIuOTA2LTEuMTgxQTEwIDEwIDAgMTA0Ljc5NyAxOC45MzYgMy42MyAzLjYzIDAgMDAxMSAxNi4zNjh6IiAvPgogIDxwYXRoIGQ9Ik0xMSAxNGg5YTIgMiAwIDAxMiAydjRhMiAyIDAgMDEtMiAyIDUgNSAwIDAxLTUtNXYtMyIgLz4KICA8cGF0aCBkPSJNMjIgMThIMTAuNyIgLz4KICA8cGF0aCBkPSJNNyAxNGguMDEiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [football_helmet] icon is a graphical symbol that conveys a specific idea or functionality related to american, gridiron, team, protective equipment, protection, padding, headgear, safety, concussion, nfl.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData football_helmet = IconData(
+    0xe8b0,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [footprints] icon from the Lucide icon set.
   ///
   /// ![footprints](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNCAxNnYtMi4zOEM0IDExLjUgMi45NyAxMC41IDMgOGMuMDMtMi43MiAxLjQ5LTYgNC41LTZDOS4zNyAyIDEwIDMuOCAxMCA1LjVjMCAzLjExLTIgNS42Ni0yIDguNjhWMTZhMiAyIDAgMSAxLTQgMFoiIC8+CiAgPHBhdGggZD0iTTIwIDIwdi0yLjM4YzAtMi4xMiAxLjAzLTMuMTIgMS01LjYyLS4wMy0yLjcyLTEuNDktNi00LjUtNkMxNC42MyA2IDE0IDcuOCAxNCA5LjVjMCAzLjExIDIgNS42NiAyIDguNjhWMjBhMiAyIDAgMSAwIDQgMFoiIC8+CiAgPHBhdGggZD0iTTE2IDE3aDQiIC8+CiAgPHBhdGggZD0iTTQgMTNoNCIgLz4KPC9zdmc+Cg==)
@@ -14709,6 +14805,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/guillermo-angeles](https://github.com/guillermo-angeles), [https://github.com/jguddas](https://github.com/jguddas)
   static const IconData goal = IconData(
     0xe4a5,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [golf_ball] icon from the Lucide icon set.
+  ///
+  /// ![golf_ball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICA8cGF0aCBkPSJNMTAgMTZoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xMyAxM2guMDEiIC8+CiAgPHBhdGggZD0iTTE0IDE3aC4wMSIgLz4KICA8cGF0aCBkPSJNMTYgMTBoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xNyAxNGguMDEiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [golf_ball] icon is a graphical symbol that conveys a specific idea or functionality related to score, club, course, tee, fairway, green, putting, putt, golfer, hole, tournament, recreation, leisure, outdoor.
+  /// - It belongs to the categories: sports
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/alexrefshauge](https://github.com/alexrefshauge), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData golf_ball = IconData(
+    0xe8b2,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -16117,6 +16229,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData ice_cream_cone = IconData(
     0xe353,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [ice_skate] icon from the Lucide icon set.
+  ///
+  /// ![ice_skate](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMyA2LjQ1IDQuNTg1QTIgMiAwIDAwNSA2LjUxVjE2YTIgMiAwIDAwMiAyaDEwYTIgMiAwIDAwMi0yIDMgMyAwIDAwLTEuOC0yLjhMMTIgMTFsLTMgMSIgLz4KICA8cGF0aCBkPSJNMTIgMnY5IiAvPgogIDxwYXRoIGQ9Ik0xMiA3IDkgOCIgLz4KICA8cGF0aCBkPSJNMTYgMTh2NCIgLz4KICA8cGF0aCBkPSJNMyAyMmgxNGMyLjEgMCAzLjktMS4xIDUtMi43IiAvPgogIDxwYXRoIGQ9Ik04IDE4djQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [ice_skate] icon is a graphical symbol that conveys a specific idea or functionality related to skates, ice rink, figure skating, speed skating, boots, shoes, footwear, winter.
+  /// - It belongs to the categories: sports
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData ice_skate = IconData(
+    0xe8b3,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -24811,14 +24939,14 @@ abstract final class LucideIcons {
 
   /// Represents the [rugby_ball] icon from the Lucide icon set.
   ///
-  /// ![rugby_ball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTAgMTAgNCA0IiAvPgogIDxwYXRoIGQ9Im0xMyA3IDQgNCIgLz4KICA8cGF0aCBkPSJNMTUuMzQgMi4xMzhBMTUgMTUgMCAwMDIuMTM4IDE1LjM0Yy0uMzU3IDIuOTQuMDA0IDQuOTE5LjgwNSA1LjcxNy43OTguOCAyLjc3OCAxLjE2MiA1LjcxOC44MDVBMTUgMTUgMCAwMDIxLjg2MiA4LjY2MWMuMzU3LTIuOTQtLjAwNC00LjkyLS44MDUtNS43MTgtLjc5OC0uOC0yLjc3OC0xLjE2Mi01LjcxNy0uODA1IiAvPgogIDxwYXRoIGQ9Ik0xNyA3IDcgMTciIC8+CiAgPHBhdGggZD0ibTcgMTMgNCA0IiAvPgo8L3N2Zz4K)
+  /// ![rugby_ball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUuMzQgMi4xMzhBMTUgMTUgMCAwMDIuMTM4IDE1LjM0Yy0uMzU3IDIuOTQuMDA0IDQuOTE5LjgwNSA1LjcxNy43OTguOCAyLjc3OCAxLjE2MiA1LjcxOC44MDVBMTUgMTUgMCAwMDIxLjg2MiA4LjY2MWMuMzU3LTIuOTQtLjAwNC00LjkyLS44MDUtNS43MTgtLjc5OC0uOC0yLjc3OC0xLjE2Mi01LjcxNy0uODA1IiAvPgogIDxwYXRoIGQ9Im0xMCAxMCA0IDQiIC8+CiAgPHBhdGggZD0ibTEzIDcgNCA0IiAvPgogIDxwYXRoIGQ9Ik0xNyA3IDcgMTciIC8+CiAgPHBhdGggZD0ibTcgMTMgNCA0IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [rugby_ball] icon is a graphical symbol that conveys a specific idea or functionality related to rugby, football, ball, goal, sport, american football, touchdown, kick, pitch, team, score, bounce.
-  /// - It belongs to the categories: sports
+  /// - The [rugby_ball] icon is a graphical symbol that conveys a specific idea or functionality related to rugby, american football, goal, sport, american, gridiron, pigskin, quarterback, touchdown, kick, team, score, super bowl, nfl, pitch, bounce.
+  /// - It belongs to the categories: sports, gaming
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/dev-mralph](https://github.com/dev-mralph), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  /// - Contributors: [https://github.com/dev-mralph](https://github.com/dev-mralph), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData rugby_ball = IconData(
     0xe794,
     fontFamily: _fontFamily,
@@ -26421,6 +26549,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jguddas](https://github.com/jguddas)
   static const IconData shuffle = IconData(
     0xe15e,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [shuttlecock] icon from the Lucide icon set.
+  ///
+  /// ![shuttlecock](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTIgMTgtNi02LTIuNzk2IDIuNzk2YTEgMSAwIDAwNiA2eiIgLz4KICA8cGF0aCBkPSJtMTkgMTAgMi4zMTYuNzcyYTEgMSAwIDAxLjY4NC45NDl2Mi41MzVhMSAxIDAgMDEtLjcxMy45NThMMTIgMTgiIC8+CiAgPHBhdGggZD0ibTMuMjA0IDE0Ljc5NiA2IDYiIC8+CiAgPHBhdGggZD0ibTYgMTIgMi43ODYtOS4yODdBMSAxIDAgMDE5Ljc0NCAyaDIuNTM1YTEgMSAwIDAxLjk0OS42ODRMMTQgNSIgLz4KICA8cGF0aCBkPSJtOCAxNCA2LTloNGExIDEgMCAwMTEgMXY0bC05IDYiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [shuttlecock] icon is a graphical symbol that conveys a specific idea or functionality related to badminton, birdie, feather, racket, racquet, net, sports, equipment.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/felipeajzanetti](https://github.com/felipeajzanetti)
+  static const IconData shuttlecock = IconData(
+    0xe8b4,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -30393,6 +30537,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [table_tennis] icon from the Lucide icon set.
+  ///
+  /// ![table_tennis](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjAuOTI1IDE1LjI3MUE5IDkgMCAwMDYuNjM2IDQuNjM2TDQuNzc1IDYuNDk3YTYgNiAwIDAwMCA4LjQ4NmwuMjY3LjI2N2EuNS41IDAgMDEwIC43MDdsLTIuNDE2IDIuNDE2YTEgMSAwIDEwMy4wMDEgM2wyLjQyLTIuNDIyYS41LjUgMCAwMS43MDggMGwuMjY3LjI2N2E2IDYgMCAwMDYuMDMgMS40ODciIC8+CiAgPHBhdGggZD0iTTMuNzkgNy43OSAxNCAxOCIgLz4KICA8Y2lyY2xlIGN4PSIxOCIgY3k9IjE4IiByPSI0IiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [table_tennis] icon is a graphical symbol that conveys a specific idea or functionality related to ping-pong, bat, paddle, racquet, racket, net, bounce, score.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData table_tennis = IconData(
+    0xe8b5,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [tablet] icon from the Lucide icon set.
   ///
   /// ![tablet](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHg9IjQiIHk9IjIiIHJ4PSIyIiByeT0iMiIgLz4KICA8bGluZSB4MT0iMTIiIHgyPSIxMi4wMSIgeTE9IjE4IiB5Mj0iMTgiIC8+Cjwvc3ZnPgo=)
@@ -30629,6 +30789,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData telescope = IconData(
     0xe5c5,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [tennis_ball] icon from the Lucide icon set.
+  ///
+  /// ![tennis_ball](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgLz4KICA8cGF0aCBkPSJNMiAxMkExMCAxMCAwIDAwMTIgMiIgLz4KICA8cGF0aCBkPSJNMjIgMTJhMTAgMTAgMCAwMC0xMCAxMCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [tennis_ball] icon is a graphical symbol that conveys a specific idea or functionality related to court, racquet, racket, net, deuce, love, bounce.
+  /// - It belongs to the categories: sports, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData tennis_ball = IconData(
+    0xe8b6,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
