@@ -1283,11 +1283,23 @@
     "className": "icon-barrel",
     "unicode": "&#58997;"
   },
+  "baseball": {
+    "encodedCode": "\\e8ac",
+    "prefix": "icon",
+    "className": "icon-baseball",
+    "unicode": "&#59564;"
+  },
   "baseline": {
     "encodedCode": "\\e285",
     "prefix": "icon",
     "className": "icon-baseline",
     "unicode": "&#57989;"
+  },
+  "basketball": {
+    "encodedCode": "\\e8ad",
+    "prefix": "icon",
+    "className": "icon-basketball",
+    "unicode": "&#59565;"
   },
   "bath": {
     "encodedCode": "\\e2ab",
@@ -1342,6 +1354,12 @@
     "prefix": "icon",
     "className": "icon-battery",
     "unicode": "&#57427;"
+  },
+  "beach-ball": {
+    "encodedCode": "\\e8ae",
+    "prefix": "icon",
+    "className": "icon-beach-ball",
+    "unicode": "&#59566;"
   },
   "beaker": {
     "encodedCode": "\\e058",
@@ -1894,6 +1912,12 @@
     "prefix": "icon",
     "className": "icon-bowl-chopsticks",
     "unicode": "&#59543;"
+  },
+  "bowling": {
+    "encodedCode": "\\e8af",
+    "prefix": "icon",
+    "className": "icon-bowling",
+    "unicode": "&#59567;"
   },
   "box-dashed": {
     "encodedCode": "\\e87b",
@@ -6011,6 +6035,18 @@
     "className": "icon-folders",
     "unicode": "&#58175;"
   },
+  "football-helmet": {
+    "encodedCode": "\\e8b0",
+    "prefix": "icon",
+    "className": "icon-football-helmet",
+    "unicode": "&#59568;"
+  },
+  "football": {
+    "encodedCode": "\\e8b1",
+    "prefix": "icon",
+    "className": "icon-football",
+    "unicode": "&#59569;"
+  },
   "footprints": {
     "encodedCode": "\\e3b9",
     "prefix": "icon",
@@ -6418,6 +6454,12 @@
     "prefix": "icon",
     "className": "icon-goal",
     "unicode": "&#58533;"
+  },
+  "golf-ball": {
+    "encodedCode": "\\e8b2",
+    "prefix": "icon",
+    "className": "icon-golf-ball",
+    "unicode": "&#59570;"
   },
   "gpu": {
     "encodedCode": "\\e66a",
@@ -7042,6 +7084,18 @@
     "prefix": "icon",
     "className": "icon-ice-cream",
     "unicode": "&#58195;"
+  },
+  "ice-hockey": {
+    "encodedCode": "\\e7c1",
+    "prefix": "icon",
+    "className": "icon-ice-hockey",
+    "unicode": "&#59329;"
+  },
+  "ice-skate": {
+    "encodedCode": "\\e8b3",
+    "prefix": "icon",
+    "className": "icon-ice-skate",
+    "unicode": "&#59571;"
   },
   "id-card-lanyard": {
     "encodedCode": "\\e670",
@@ -11405,6 +11459,12 @@
     "className": "icon-shuffle",
     "unicode": "&#57694;"
   },
+  "shuttlecock": {
+    "encodedCode": "\\e8b4",
+    "prefix": "icon",
+    "className": "icon-shuttlecock",
+    "unicode": "&#59572;"
+  },
   "sidebar-close": {
     "encodedCode": "\\e21c",
     "prefix": "icon",
@@ -13043,6 +13103,12 @@
     "className": "icon-table-rows-split",
     "unicode": "&#58826;"
   },
+  "table-tennis": {
+    "encodedCode": "\\e8b5",
+    "prefix": "icon",
+    "className": "icon-table-tennis",
+    "unicode": "&#59573;"
+  },
   "table": {
     "encodedCode": "\\e17d",
     "prefix": "icon",
@@ -13138,6 +13204,12 @@
     "prefix": "icon",
     "className": "icon-telescope",
     "unicode": "&#58821;"
+  },
+  "tennis-ball": {
+    "encodedCode": "\\e8b6",
+    "prefix": "icon",
+    "className": "icon-tennis-ball",
+    "unicode": "&#59574;"
   },
   "tent-tree": {
     "encodedCode": "\\e53b",
