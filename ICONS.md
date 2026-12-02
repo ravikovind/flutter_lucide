@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2151** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2170** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -13,7 +13,6 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `a-arrow-down` | $group:letter, $group:direction-down, letter, font size, formatting, smaller | text, design |
 | `a-arrow-up` | $group:letter, $group:direction-up, letter, font size, formatting, larger, bigger | text, design |
 | `a-large-small` | $group:letter, letter, font size, formatting | text, design |
-| `accessibility` | disability, disabled, dda, wheelchair | accessibility, medical |
 | `activity` | pulse, action, motion, movement, exercise, fitness, healthcare, heart rate monitor, vital signs, vitals, emergency room, er, intensive care, hospital, defibrillator, earthquake, seismic, magnitude, richter scale, aftershock, tremor, shockwave, audio, waveform, synthesizer, synthesiser, music | medical, account, social |
 | `ad` | $group:letter, advert, affiliate, brand, campaign, commercial, marketing, monetize, paid, partner, promo, sponsor, audio description, video description, described video, visual description | multimedia, accessibility |
 | `air-vent` | air conditioner, ac, central air, cooling, climate-control | home |
@@ -59,8 +58,10 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `app-window-mac` | $extends:app-window, preferences, macos, osx, desktop, title bar, traffic lights, close button, minimize, maximize, native app | $extends:app-window |
 | `app-window-mac-minus` | $extends:app-window-mac, $group:minus, close, uninstall, collapse | $extends:app-window-mac |
 | `app-window-mac-plus` | $extends:app-window-mac, $group:plus, open, install, tab, expand | $extends:app-window-mac |
+| `app-window-mac-x` | $extends:app-window-mac, $group:x, uninstall, crash, quit | $extends:app-window-mac |
 | `app-window-minus` | $extends:app-window, $group:minus, close, uninstall, collapse | layout, design, development, files |
 | `app-window-plus` | $extends:app-window, $group:plus, open, install, tab, expand | layout, design, development, files |
+| `app-window-x` | $extends:app-window, $group:x, uninstall, crash, terminate | layout, design, development, files |
 | `apple` | fruit, food, healthy, snack, nutrition, fresh, produce, grocery, organic, harvest, vitamin, red, green, juicy, sweet, tart, bite, orchard, plant, core, raw, diet | food-beverage |
 | `archive` | index, backup, box, storage, records | files, mail |
 | `archive-arrow-down` | $extends:archive, unarchive, email, download, save | $extends:archive |
@@ -205,7 +206,6 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `between-vertical-end` | $group:position-bottom, insert, add, top, slot, squeeze, space, grid, table, columns, cells, data, enter, entry, entries, blocks, rectangles, chevron | layout, design |
 | `between-vertical-start` | $group:position-top, insert, add, bottom, slot, squeeze, space, grid, table, columns, cells, data, enter, entry, entries, blocks, rectangles, chevron | layout, design |
 | `biceps-flexed` | arm, muscle, strong, working out, athletic, toned, muscular, forelimb, curled | emoji, sports |
-| `bike` | bicycle, transport, trip | transportation |
 | `binary` | $group:digit, code, digits, computer, zero, one, boolean | text, development |
 | `binoculars` | field glasses, lorgnette, pince-nez, observation, sightseeing, nature, wildlife, birdwatching, scouting, surveillance, search, discovery, monitoring, lookout, viewpoint, travel, tourism, research | navigation, nature, travel |
 | `biohazard` | fallout, waste, biology, chemistry, chemical, element | science |
@@ -504,6 +504,7 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `circle-letter-x` | $group:letter, uppercase, close, dismiss, multiply, math, unknown, variable, x-axis, axis, intersection, cross, chromosome | letters-digits |
 | `circle-letter-y` | $group:letter, uppercase, y-axis, axis, yes, confirm, year, time, chromosome | letters-digits |
 | `circle-letter-z` | $group:letter, uppercase, z-axis, axis, sleep, rest, impedance, electricity, atomic number, chemistry | letters-digits |
+| `circle-list` | $extends:list, bullets, unordered, items, menu, navigation, view, button | $extends:list, layout |
 | `circle-minus` | $group:minus, decrease, calculate, line, operator, code, coding, minimum, downgrade | math |
 | `circle-off` | $group:off, diameter, zero, Ø, nothing, null, void, no, stop, error, incorrect, mistake, wrong, failure | $extends:circle |
 | `circle-pause` | $group:pause, music, audio | multimedia |
@@ -682,6 +683,7 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `disc-2` | $extends:disc, record | $extends:disc |
 | `disc-3` | $extends:disc, record | $extends:disc |
 | `disc-album` | $extends:disc | $extends:disc |
+| `display-port` | $extends:hdmi-port, cable, monitor, screen, digital display, video interface, display interface, computer display, graphics, high resolution | devices, multimedia, connectivity |
 | `divide` | calculate, math, division, operator, code, ÷, / | math, development |
 | `dna` | gene, gmo, helix, heredity, chromosome, nucleic acid | medical, science |
 | `dna-off` | $extends:dna, $group:off, gmo free | $extends:dna, food-beverage |
@@ -1140,9 +1142,13 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `line-height` | $group:letter, leading, letters, characters, spacing, paragraph, formatting, editor, readability, typesetting | text |
 | `line-squiggle` | $group:line, snakes, annotate, doodle, pen, tool, gesture, draw, wave, art, road | shapes, math, design |
 | `line-style` | $group:line, style, dashed, border | design |
-| `link` | chain, url, www, http, https, website | text |
-| `link-2` | $extends:link | $extends:link |
-| `link-2-off` | $extends:link-2, $group:off, unchain | $extends:link-2 |
+| `link` | chain, url, www, http, https, website, hyperlink, web address | text |
+| `link-broken` | $extends:link, unlink, unchain | $extends:link |
+| `link-horizontal` | $extends:link | $extends:link |
+| `link-horizontal-broken` | $extends:link-broken | $extends:link-broken |
+| `link-horizontal-off` | $extends:link-off | $extends:link-off |
+| `link-interlocked` | $extends:link | $extends:link |
+| `link-off` | $extends:link, $group:off, unlink, unchain | $extends:link |
 | `list` | $group:text, options | text |
 | `list-check` | $group:text, $group:check, list, bom, checklist | $extends:list |
 | `list-checks` | $group:text, $group:check, items, pending, checklist | $extends:list |
@@ -1429,7 +1435,20 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `pentagon` | shape | shapes |
 | `percent` | $group:percent, modulo, modulus, remainder | math, development, finance, shopping |
 | `perfume-bottle` | eau de parfum, eau de toilette, essence, aftershave, cologne, aroma, fragrance, smell, scent, bouquet, gift, duty free, spray, puff, atomizer, mist, beauty, skincare, cosmetics | shopping |
-| `person-standing` | people, human, accessibility, stick figure | accessibility, people |
+| `person` | $group:person, upright, posture, stance, idle, activity, accessibility, passenger | accessibility, people, medical |
+| `person-arms-spread` | $group:person, accessibility, inclusion, universal, stretching, posture, balance, anatomy, measurements | accessibility, people |
+| `person-cycling` | $group:person, bicycle, bike, cyclist, ride, pedal, race, road race, track, velodrome, bmx, mountain bike, time trial, triathlon, olympics, athlete, commute, transport, trip, exercise, fitness, bicycling, bicyclist, biking, rider | transportation, people, sports |
+| `person-ellipse` | $group:person, street view, street, panorama, panoramic, 360, maps, location, navigation, viewpoint, virtual tour, street-level, 360-degree, immersive, exploration | people, navigation, travel |
+| `person-height` | $group:person, measurement, stature, tall, short, growth, ruler, scale, sizing, centimeters, cm, feet, inches, bmi, anthropometry, body measurements, body mass index | people, medical, shopping |
+| `person-running` | $group:person, run, jogging, jog, sprint, marathon, athletics, track, relay, triathlon, olympics, race, pace, exercise, fitness, cardio, athlete, runner, cross-country, endurance, road running, treadmill | people, sports |
+| `person-sitting` | $group:person, seated, seat, chair, rest, sedentary, posture, ergonomics, passenger, waiting, sit, sitter, occupant | people, transportation, medical |
+| `person-swimming` | $group:person, swim, swimmer, pool, water, aquatic, freestyle, backstroke, breaststroke, butterfly, medley, open water, triathlon, olympics, laps, exercise, fitness | people, sports |
+| `person-walking` | $group:person, walk, pedestrian, steps, stroll, hike, hiking, footpath, fitness, exercise, ambulation, trekking, trail, outdoors | people, transportation, sports, navigation |
+| `person-walking-cane` | $group:person, white cane, blind, blindness, low vision, visual impairment, accessibility, orientation, mobility, independence, pedestrian, tactile, guidance, mobility aid, wayfinding, vision loss, visually impaired | people, accessibility, transportation |
+| `person-walking-stick` | $group:person, cane, support, balance, assistance, assisted, rehabilitation, physiotherapy, accessibility, disability, mobility, mobility aid, walking aid, limited mobility | people, travel, accessibility, medical |
+| `person-wheelchair` | $group:person, accessibility, accessible, disability, disabled, seating, parking, ramp, assistance | people, accessibility, medical, transportation |
+| `person-wheelchair-mobility` | $group:person, accessibility, accessible, disability, disabled, dda, independence, active, adaptive, adaptive sports, propulsion | people, accessibility, medical, transportation |
+| `persons-holding-hands` | $group:person, together, pair, couple, relationship, friendship, companionship, partnership, family, community, support, unity, connection, solidarity, togetherness, bond, cooperation | people, social |
 | `phi` | $group:letter, math, golden-ratio, symbol, greek, letter, constant, flux, magnetic-flux | letters-digits, math, science |
 | `philippine-peso` | $group:currency, peso, php | finance |
 | `phone` | call | connectivity, devices, communication |
@@ -1612,6 +1631,7 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `search-code` | $extends:search, $group:code, grep, chevrons, <> | $extends:search, development |
 | `search-exclamation-point` | $extends:search, $group:exclamation-mark, stop, anomaly | $extends:search |
 | `search-slash` | $extends:search, stop, clear, cancel, abort, / | $extends:search |
+| `search-sparkles` | $extends:search, $group:sparkles, semantic | $extends:search, ai |
 | `search-x` | $extends:search, $group:x, stop, 404, not found, page not found | $extends:search |
 | `section` | mark, typography, punctuation, legal, type, text, prose, symbol | text |
 | `send` | email, message, mail, paper airplane, paper aeroplane, submit, invite, invitation | mail, communication |
@@ -1805,6 +1825,7 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `square-letter-y` | $group:letter, uppercase, y-axis, axis, yes, confirm, year, time, chromosome | letters-digits |
 | `square-letter-z` | $group:letter, uppercase, z-axis, axis, sleep, rest, impedance, electricity, atomic number, chemistry | letters-digits |
 | `square-library` | books, reading, written, authors, stories, fiction, novels, information, knowledge, education, high school, university, college, academy, learning, study, research, collection, vinyl, records, albums, music, package | $extends:library |
+| `square-list` | $extends:list, bullets, unordered, items, menu, navigation, view, toolbar, button | $extends:list, layout |
 | `square-menu` | bars, navigation, hamburger, options, menu bar, panel | layout |
 | `square-minus` | $group:minus, decrease, calculator, button, keyboard, line, divider, separator, horizontal rule, hr, html, markup, markdown, ---, toolbar, operator, code, coding, minimum, downgrade | math, development, text |
 | `square-mouse-pointer` | inspector, element, mouse, click, pointer, box, browser, selector, target, dom, node | cursors, development |
@@ -2031,8 +2052,6 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `undo-dot` | $extends:undo, step, back | $extends:undo |
 | `ungroup` | cubes, packages, parts, units, collection, cluster, separate | files, layout |
 | `university` | building, education, childhood, school, college, academy, institute | buildings, navigation, education |
-| `unlink` | url, unchain | text |
-| `unlink-2` | $extends:unlink | $extends:unlink |
 | `unplug` | electricity, energy, electronics, socket, outlet, disconnect | devices, development, connectivity |
 | `upload` | file | arrows, files |
 | `usb` | universal, serial, bus, controller, connector, interface | devices, connectivity |
@@ -2162,4 +2181,4 @@ All **2151** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2151 icons*
+*Total: 2170 icons*

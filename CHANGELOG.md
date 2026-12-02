@@ -1,3 +1,24 @@
+# 1.86.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.86.0
+- Total icon count increased from 2,151+ to 2,170+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- app-window-mac-x, app-window-x, circle-list, display-port, link-interlocked, link-off, person, person-ellipse, person-height, person-running, person-sitting, person-swimming, person-walking, person-walking-cane, person-walking-stick, person-wheelchair, persons-holding-hands, search-sparkles, square-list
+
+## Renamed Icons ✏️
+- `accessibility` renamed to `person-wheelchair-mobility`
+- `bike` renamed to `person-cycling`
+- `link-2` renamed to `link-horizontal`
+- `link-2-off` renamed to `link-horizontal-off`
+- `person-standing` renamed to `person-arms-spread`
+- `unlink` renamed to `link-broken`
+- `unlink-2` renamed to `link-horizontal-broken`
+
+---
+
 # 1.84.0
 
 ## Improvements 🚀
