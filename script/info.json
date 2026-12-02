@@ -365,6 +365,12 @@
     "className": "icon-app-window-mac-plus",
     "unicode": "&#59527;"
   },
+  "app-window-mac-x": {
+    "encodedCode": "\\e8b7",
+    "prefix": "icon",
+    "className": "icon-app-window-mac-x",
+    "unicode": "&#59575;"
+  },
   "app-window-mac": {
     "encodedCode": "\\e5d2",
     "prefix": "icon",
@@ -382,6 +388,12 @@
     "prefix": "icon",
     "className": "icon-app-window-plus",
     "unicode": "&#59529;"
+  },
+  "app-window-x": {
+    "encodedCode": "\\e8b8",
+    "prefix": "icon",
+    "className": "icon-app-window-x",
+    "unicode": "&#59576;"
   },
   "app-window": {
     "encodedCode": "\\e426",
@@ -3455,6 +3467,12 @@
     "className": "icon-circle-letter-z",
     "unicode": "&#59371;"
   },
+  "circle-list": {
+    "encodedCode": "\\e8b9",
+    "prefix": "icon",
+    "className": "icon-circle-list",
+    "unicode": "&#59577;"
+  },
   "circle-minus": {
     "encodedCode": "\\e07e",
     "prefix": "icon",
@@ -4612,6 +4630,12 @@
     "prefix": "icon",
     "className": "icon-disc",
     "unicode": "&#57519;"
+  },
+  "display-port": {
+    "encodedCode": "\\e8ba",
+    "prefix": "icon",
+    "className": "icon-display-port",
+    "unicode": "&#59578;"
   },
   "divide-circle": {
     "encodedCode": "\\e07d",
@@ -7889,6 +7913,42 @@
     "className": "icon-link-2",
     "unicode": "&#57603;"
   },
+  "link-broken": {
+    "encodedCode": "\\e19c",
+    "prefix": "icon",
+    "className": "icon-link-broken",
+    "unicode": "&#57756;"
+  },
+  "link-horizontal-broken": {
+    "encodedCode": "\\e19d",
+    "prefix": "icon",
+    "className": "icon-link-horizontal-broken",
+    "unicode": "&#57757;"
+  },
+  "link-horizontal-off": {
+    "encodedCode": "\\e104",
+    "prefix": "icon",
+    "className": "icon-link-horizontal-off",
+    "unicode": "&#57604;"
+  },
+  "link-horizontal": {
+    "encodedCode": "\\e103",
+    "prefix": "icon",
+    "className": "icon-link-horizontal",
+    "unicode": "&#57603;"
+  },
+  "link-interlocked": {
+    "encodedCode": "\\e8bb",
+    "prefix": "icon",
+    "className": "icon-link-interlocked",
+    "unicode": "&#59579;"
+  },
+  "link-off": {
+    "encodedCode": "\\e8bc",
+    "prefix": "icon",
+    "className": "icon-link-off",
+    "unicode": "&#59580;"
+  },
   "link": {
     "encodedCode": "\\e102",
     "prefix": "icon",
@@ -9881,11 +9941,95 @@
     "className": "icon-perfume-bottle",
     "unicode": "&#59310;"
   },
+  "person-arms-spread": {
+    "encodedCode": "\\e21e",
+    "prefix": "icon",
+    "className": "icon-person-arms-spread",
+    "unicode": "&#57886;"
+  },
+  "person-cycling": {
+    "encodedCode": "\\e1d2",
+    "prefix": "icon",
+    "className": "icon-person-cycling",
+    "unicode": "&#57810;"
+  },
+  "person-ellipse": {
+    "encodedCode": "\\e8bd",
+    "prefix": "icon",
+    "className": "icon-person-ellipse",
+    "unicode": "&#59581;"
+  },
+  "person-height": {
+    "encodedCode": "\\e8be",
+    "prefix": "icon",
+    "className": "icon-person-height",
+    "unicode": "&#59582;"
+  },
+  "person-running": {
+    "encodedCode": "\\e8bf",
+    "prefix": "icon",
+    "className": "icon-person-running",
+    "unicode": "&#59583;"
+  },
+  "person-sitting": {
+    "encodedCode": "\\e8c0",
+    "prefix": "icon",
+    "className": "icon-person-sitting",
+    "unicode": "&#59584;"
+  },
   "person-standing": {
     "encodedCode": "\\e21e",
     "prefix": "icon",
     "className": "icon-person-standing",
     "unicode": "&#57886;"
+  },
+  "person-swimming": {
+    "encodedCode": "\\e8c1",
+    "prefix": "icon",
+    "className": "icon-person-swimming",
+    "unicode": "&#59585;"
+  },
+  "person-walking-cane": {
+    "encodedCode": "\\e8c2",
+    "prefix": "icon",
+    "className": "icon-person-walking-cane",
+    "unicode": "&#59586;"
+  },
+  "person-walking-stick": {
+    "encodedCode": "\\e8c3",
+    "prefix": "icon",
+    "className": "icon-person-walking-stick",
+    "unicode": "&#59587;"
+  },
+  "person-walking": {
+    "encodedCode": "\\e8c4",
+    "prefix": "icon",
+    "className": "icon-person-walking",
+    "unicode": "&#59588;"
+  },
+  "person-wheelchair-mobility": {
+    "encodedCode": "\\e297",
+    "prefix": "icon",
+    "className": "icon-person-wheelchair-mobility",
+    "unicode": "&#58007;"
+  },
+  "person-wheelchair": {
+    "encodedCode": "\\e8c5",
+    "prefix": "icon",
+    "className": "icon-person-wheelchair",
+    "unicode": "&#59589;"
+  },
+  "person": {
+    "encodedCode": "\\e8c6",
+    "prefix": "icon",
+    "className": "icon-person",
+    "unicode": "&#59590;"
+  },
+  "persons-holding-hands": {
+    "encodedCode": "\\e8c7",
+    "prefix": "icon",
+    "className": "icon-persons-holding-hands",
+    "unicode": "&#59591;"
   },
   "phi": {
     "encodedCode": "\\e71c",
@@ -11098,6 +11242,12 @@
     "prefix": "icon",
     "className": "icon-search-slash",
     "unicode": "&#58540;"
+  },
+  "search-sparkles": {
+    "encodedCode": "\\e8c9",
+    "prefix": "icon",
+    "className": "icon-search-sparkles",
+    "unicode": "&#59593;"
   },
   "search-x": {
     "encodedCode": "\\e4ad",
@@ -12394,6 +12544,12 @@
     "prefix": "icon",
     "className": "icon-square-library",
     "unicode": "&#58703;"
+  },
+  "square-list": {
+    "encodedCode": "\\e8c8",
+    "prefix": "icon",
+    "className": "icon-square-list",
+    "unicode": "&#59592;"
   },
   "square-m": {
     "encodedCode": "\\e503",
