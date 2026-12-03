@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2170** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2177** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -299,6 +299,8 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `bug` | issue, error, defect, testing, troubleshoot, problem, report, debug, code, insect, beetle | development, animals |
 | `bug-off` | $extends:bug, $group:off, fixed, resolved, kill, exterminate, pest control | $extends:bug |
 | `bug-play` | $extends:bug, $group:play, reproduce | $extends:bug |
+| `bug-stop` | $extends:bug, $group:stop | $extends:bug |
+| `bug-x` | $extends:bug, $group:x, invalid, unresolved | $extends:bug |
 | `building` | organisation, organization | account, buildings |
 | `building-complex` | $extends:building, business, company, enterprise, skyscraper, city | $extends:building |
 | `building-complex-plus` | $extends:building-complex, $group:plus, office, headquarters, startup, registration, onboarding, real estate, property | $extends:building-complex |
@@ -950,6 +952,9 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `grid-3x2` | table, rows, columns, blocks, plot, land, geometry, measure, size, width, height, distance, surface area, square meter, acre, window | text, layout, design |
 | `grid-3x3` | table, rows, columns | text, layout, design |
 | `grid-3x3-off` | $extends:grid-3x3, $group:off, guides, snap, canvas, spreadsheet, cells, data table, diagram, overlay | $extends:grid-3x3 |
+| `grid-lines` | $extends:grid-3x3, cells, borders, dividers, separators, spreadsheet, borderless, frameless, guides, number, pound, tic-tac-toe, noughts and crosses | layout, design, text, tools, math, gaming |
+| `grid-lines-horizontal` | $extends:rows-3, table, rows, borders, dividers, separators, spreadsheet, stripes, ruled | layout, design, text |
+| `grid-lines-vertical` | $extends:columns-3, table, columns, borders, dividers, separators, spreadsheet | layout, design, text |
 | `grip` | grab, dots, handle, move, drag | layout |
 | `grip-horizontal` | $extends:grip | $extends:grip |
 | `grip-vertical` | $extends:grip | $extends:grip |
@@ -972,6 +977,7 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `hand-truck` | dolly, trolley, cart, delivery, moving, warehouse, logistics, shipping, package, transport, box, storage, packed, inventory, tracking, order, product, barrow, cargo, freight, hauling, loading, unloading | transportation, shopping |
 | `handbag` | bag, baggage, carry, clutch, fashion, luggage, purse, tote, travel | shopping, travel |
 | `handle-bottom-right` | $group:position-bottom, $group:position-right, mouse, grab, handle, move, drag, resize, corner | design, layout |
+| `hands-folded` | prayer, namaste, anjali mudra, blessing, worship, spiritual, religious, please, thanks, thank you, gratitude, greeting, respect, begging, faith, meditation, mindfulness | social, emoji |
 | `handshake` | agreement, partnership, deal, business, assistance, cooperation, friendship, union, terms | social, finance |
 | `hard-drive` | computer, server, memory, data, ssd, disk, hard disk, storage, hardware, backup, media | development, devices, files |
 | `hard-drive-download` | $extends:hard-drive, $extends:download | $extends:hard-drive |
@@ -1020,6 +1026,7 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `house-heart` | $extends:house, $group:heart, home sweet home, abode, healthy living, lifestyle | home, buildings |
 | `house-plug` | $extends:house, autarky, energy | buildings, home, sustainability |
 | `house-plus` | $extends:house, $group:plus, medical | buildings, medical |
+| `house-plus-center` | $extends:house, $group:plus, $group:position-center, house, medical, health, clinic, healthcare, cross, first aid, doctor, home care, home visit, telemedicine, remote care | $extends:house, medical |
 | `house-wifi` | $extends:house, $extends:wifi, connectivity | home, buildings, connectivity |
 | `houses` | homes, housing, estate, living, buildings, development, residences, residential, village, neighbourhood, accommodation, community, dwellings, architecture | buildings, home |
 | `ice-cream-bowl` | gelato, food, dessert, dish, restaurant, course, meal | food-beverage |
@@ -1345,9 +1352,9 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `move-up-right` | $extends:move, $group:direction-up-right | $extends:move |
 | `move-vertical` | double, arrow | $extends:move |
 | `navigation` | location, travel | navigation |
-| `navigation-2` | $extends:navigation | $extends:navigation |
-| `navigation-2-off` | $extends:navigation-2, $group:off | $extends:navigation-2 |
 | `navigation-off` | $extends:navigation, $group:off | $extends:navigation |
+| `navigation-vertical` | $extends:navigation | $extends:navigation |
+| `navigation-vertical-off` | $extends:navigation-vertical, $group:off | $extends:navigation-vertical |
 | `nepali-rupee` | $group:currency, nepal, rupee, npr | finance |
 | `network` | $group:graph, tree | development, connectivity |
 | `newspaper` | $group:text, news, feed, home, magazine, article, headline | multimedia, communication |
@@ -1538,6 +1545,7 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `rectangle-horizontal-play` | music, video, start, movie | arrows, multimedia |
 | `rectangle-horizontal-plus` | $extends:rectangle-horizontal, $group:plus, positive, button | math, tools, development, text |
 | `rectangle-vertical` | rectangle, aspect ratio, 9:16, vertical, shape | shapes, design |
+| `rectangle-vertical-arrow-down` | $extends:download, $extends:rectangle-vertical, $group:direction-down, smartphone, cellphone, mobile, iphone, app, file, application | connectivity, devices |
 | `recycle` | sustainability, salvage, arrows | sustainability |
 | `redo` | undo, rerun, history | text, arrows |
 | `redo-2` | $extends:redo | $extends:redo |
@@ -1762,8 +1770,8 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `square-asterisk` | password, secret, access, key, multiply, multiplication, glob pattern, wildcard, *, required, mandatory | text, security, math, development |
 | `square-axis-dashed-horizontal` | $group:dashed, $group:reflect, alignment, centerline | design, photography |
 | `square-axis-dashed-vertical` | $group:dashed, $group:reflect, alignment, centerline | design, photography |
-| `square-axis-horizontal` | $group:reflect, alignment, centerline | design, photography |
-| `square-axis-vertical` | $group:reflect, alignment, centerline | design, photography |
+| `square-axis-horizontal` | $group:reflect, alignment, centerline, split, divide | design, photography, layout |
+| `square-axis-vertical` | $group:reflect, alignment, centerline, split, divide | design, photography, layout |
 | `square-bookmark` | photo, book | photography, multimedia |
 | `square-bottom-dashed-scissors` | $group:dashed, cut, snippet, chop, stationery, crafts | text, design, tools, files, development |
 | `square-chart-gantt` | $extends:chart-gantt, intentions, code, coding, toolbar, button | $extends:chart-gantt, development |
@@ -1852,8 +1860,6 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `square-sigma` | $group:letter, sum, calculate, formula, math, enumeration, enumerate | letters-digits, text, math |
 | `square-slash` | git, diff, ignored, divide, division, shortcut, or, / | development, math |
 | `square-sparkles` | $group:sparkles, picture, photo | photography, multimedia, ai |
-| `square-split-horizontal` | split, divide | layout |
-| `square-split-vertical` | split, divide | layout |
 | `square-square` | float, $group:position-center, rectangle | layout |
 | `square-stack` | versions, clone, copy, duplicate, multiple, revisions, version control, backup, history | text, files, development |
 | `square-star` | $group:star, badge, medal, honour, decoration, order, pin, laurel, trophy, medallion, insignia, bronze, silver, gold | sports, gaming |
@@ -2080,6 +2086,7 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `user-round-search` | $extends:user-round, $group:search | $extends:user-round, social |
 | `user-round-shield` | security, protection, admin, guard, privacy, account, role, permissions, profile, identity, trusted | account, security |
 | `user-round-star` | $extends:user-round, $group:star, admin, avatar, moderator, verified, badge, champion | $extends:user-round |
+| `user-round-stethoscope` | $extends:user-round, doctor, physician, clinician, practitioner, healthcare, medical, medicine, hospital, clinic, stethoscope, health, consultation, examination, diagnosis, care provider, medical staff | $extends:user-round, medical |
 | `user-round-x` | $extends:user-round, $group:x, unfollow, unsubscribe | $extends:user-round |
 | `user-search` | $extends:user, $group:search | $extends:user, social |
 | `user-shield` | $extends:user, $group:shield, permissions, role | $extends:user, security, people |
@@ -2181,4 +2188,4 @@ All **2170** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2170 icons*
+*Total: 2177 icons*
