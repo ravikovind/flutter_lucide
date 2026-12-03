@@ -1,3 +1,22 @@
+# 1.87.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.87.0
+- Total icon count increased from 2,170+ to 2,177+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- bug-stop, bug-x, grid-lines, grid-lines-horizontal, grid-lines-vertical, hands-folded, house-plus-center, rectangle-vertical-arrow-down, user-round-stethoscope
+
+## Renamed Icons ✏️
+- `navigation-2` renamed to `navigation-vertical`
+- `navigation-2-off` renamed to `navigation-vertical-off`
+
+## Removed Icons 🗑️
+- square-split-horizontal, square-split-vertical
+
+---
+
 # 1.86.0
 
 ## Improvements 🚀

@@ -2117,6 +2117,18 @@
     "className": "icon-bug-play",
     "unicode": "&#58638;"
   },
+  "bug-stop": {
+    "encodedCode": "\\e8ca",
+    "prefix": "icon",
+    "className": "icon-bug-stop",
+    "unicode": "&#59594;"
+  },
+  "bug-x": {
+    "encodedCode": "\\e8cb",
+    "prefix": "icon",
+    "className": "icon-bug-x",
+    "unicode": "&#59595;"
+  },
   "bug": {
     "encodedCode": "\\e20c",
     "prefix": "icon",
@@ -6617,6 +6629,24 @@
     "className": "icon-grid-3x3",
     "unicode": "&#57577;"
   },
+  "grid-lines-horizontal": {
+    "encodedCode": "\\e8cc",
+    "prefix": "icon",
+    "className": "icon-grid-lines-horizontal",
+    "unicode": "&#59596;"
+  },
+  "grid-lines-vertical": {
+    "encodedCode": "\\e8cd",
+    "prefix": "icon",
+    "className": "icon-grid-lines-vertical",
+    "unicode": "&#59597;"
+  },
+  "grid-lines": {
+    "encodedCode": "\\e8ce",
+    "prefix": "icon",
+    "className": "icon-grid-lines",
+    "unicode": "&#59598;"
+  },
   "grid": {
     "encodedCode": "\\e0e9",
     "prefix": "icon",
@@ -6754,6 +6784,12 @@
     "prefix": "icon",
     "className": "icon-handle-bottom-right",
     "unicode": "&#59293;"
+  },
+  "hands-folded": {
+    "encodedCode": "\\e8cf",
+    "prefix": "icon",
+    "className": "icon-hands-folded",
+    "unicode": "&#59599;"
   },
   "handshake": {
     "encodedCode": "\\e5c0",
@@ -7060,6 +7096,12 @@
     "prefix": "icon",
     "className": "icon-house-plug",
     "unicode": "&#58864;"
+  },
+  "house-plus-center": {
+    "encodedCode": "\\e8d0",
+    "prefix": "icon",
+    "className": "icon-house-plus-center",
+    "unicode": "&#59600;"
   },
   "house-plus": {
     "encodedCode": "\\e5f1",
@@ -9287,6 +9329,18 @@
     "className": "icon-navigation-off",
     "unicode": "&#58024;"
   },
+  "navigation-vertical-off": {
+    "encodedCode": "\\e2a7",
+    "prefix": "icon",
+    "className": "icon-navigation-vertical-off",
+    "unicode": "&#58023;"
+  },
+  "navigation-vertical": {
+    "encodedCode": "\\e124",
+    "prefix": "icon",
+    "className": "icon-navigation-vertical",
+    "unicode": "&#57636;"
+  },
   "navigation": {
     "encodedCode": "\\e123",
     "prefix": "icon",
@@ -10636,6 +10690,12 @@
     "prefix": "icon",
     "className": "icon-rectangle-landscape-play",
     "unicode": "&#59520;"
+  },
+  "rectangle-vertical-arrow-down": {
+    "encodedCode": "\\e8d1",
+    "prefix": "icon",
+    "className": "icon-rectangle-vertical-arrow-down",
+    "unicode": "&#59601;"
   },
   "rectangle-vertical": {
     "encodedCode": "\\e377",
@@ -14260,6 +14320,12 @@
     "prefix": "icon",
     "className": "icon-user-round-star",
     "unicode": "&#59298;"
+  },
+  "user-round-stethoscope": {
+    "encodedCode": "\\e8d2",
+    "prefix": "icon",
+    "className": "icon-user-round-stethoscope",
+    "unicode": "&#59602;"
   },
   "user-round-x": {
     "encodedCode": "\\e46d",
