@@ -2321,6 +2321,12 @@
     "className": "icon-calendar-range",
     "unicode": "&#58045;"
   },
+  "calendar-rss": {
+    "encodedCode": "\\e8d3",
+    "prefix": "icon",
+    "className": "icon-calendar-rss",
+    "unicode": "&#59603;"
+  },
   "calendar-search": {
     "encodedCode": "\\e306",
     "prefix": "icon",
@@ -2356,6 +2362,18 @@
     "prefix": "icon",
     "className": "icon-calendars",
     "unicode": "&#59047;"
+  },
+  "camcorder-off": {
+    "encodedCode": "\\e8d4",
+    "prefix": "icon",
+    "className": "icon-camcorder-off",
+    "unicode": "&#59604;"
+  },
+  "camcorder": {
+    "encodedCode": "\\e8d5",
+    "prefix": "icon",
+    "className": "icon-camcorder",
+    "unicode": "&#59605;"
   },
   "camera-off": {
     "encodedCode": "\\e065",
@@ -7180,6 +7198,12 @@
     "prefix": "icon",
     "className": "icon-image-down",
     "unicode": "&#58684;"
+  },
+  "image-exclamation-point": {
+    "encodedCode": "\\e8d6",
+    "prefix": "icon",
+    "className": "icon-image-exclamation-point",
+    "unicode": "&#59606;"
   },
   "image-minus": {
     "encodedCode": "\\e1f6",

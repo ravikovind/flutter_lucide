@@ -5193,6 +5193,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [calendar_rss] icon from the Lucide icon set.
+  ///
+  /// ![calendar_rss](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMgMTNhOCA4IDAgMCAxIDggOCIgLz4KICA8cGF0aCBkPSJNMTMgMTdhNCA0IDAgMCAxIDQgNCIgLz4KICA8cGF0aCBkPSJNMTMgMjFoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xNiAydjMiIC8+CiAgPHBhdGggZD0iTTIxIDEyLjA1VjVhMiAyIDAgMCAwLTItMkg1YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmg0IiAvPgogIDxwYXRoIGQ9Ik0zIDloMTgiIC8+CiAgPHBhdGggZD0iTTggMnYzIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [calendar_rss] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:calendar, feed, subscribe, subscription, publish, publishing, schedule, events, ics, broadcast, syndication, updates, notifications, upcoming, agenda, public, live, follow, following, digest, channels.
+  /// - It belongs to the categories: $extends:calendar, social, communication
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:calendar](https://github.com/$extends:calendar), [https://github.com/jevail](https://github.com/jevail), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/37chengshan](https://github.com/37chengshan)
+  static const IconData calendar_rss = IconData(
+    0xe8d3,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [calendar_search] icon from the Lucide icon set.
   ///
   /// ![calendar_search](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgMnYzIiAvPgogIDxwYXRoIGQ9Ik0yMSAxMC42OVY1YTIgMiAwIDAgMC0yLTJINWEyIDIgMCAwIDAtMiAydjE0YTIgMiAwIDAgMCAyIDJoNy4yNSIgLz4KICA8cGF0aCBkPSJtMjIgMjEtMS44NzUtMS44NzUiIC8+CiAgPHBhdGggZD0iTTMgOWgxOCIgLz4KICA8cGF0aCBkPSJNOCAydjMiIC8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNyIgcj0iMyIgLz4KPC9zdmc+Cg==)
@@ -5269,6 +5285,38 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData calendars = IconData(
     0xe6a7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [camcorder] icon from the Lucide icon set.
+  ///
+  /// ![camcorder](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMTQuNDcyVjE4YTIgMiAwIDAxLTIgMkg1LjkxNGEyIDIgMCAwMS0yLTJ2LTMuNjA2IiAvPgogIDxwYXRoIGQ9Ik0xMiAxNmg4YTIgMiAwIDAwMi0ydi00YTIgMiAwIDAwLTItMmgtNi4zNDEiIC8+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjEwIiByPSIyIiAvPgogIDxjaXJjbGUgY3g9IjgiIGN5PSIxMCIgcj0iNiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [camcorder] icon is a graphical symbol that conveys a specific idea or functionality related to camera, video, recording, capture, footage, film, movie, lens, equipment.
+  /// - It belongs to the categories: photography, devices, multimedia
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/HACENE-IHAB](https://github.com/HACENE-IHAB), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData camcorder = IconData(
+    0xe8d5,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [camcorder_off] icon from the Lucide icon set.
+  ///
+  /// ![camcorder_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMTBhMiAyIDAgMTEtMi0yIiAvPgogIDxwYXRoIGQ9Ik0xMC4wMDIgNC4zNDRBNiA2IDAgMDExMy42NTkgOEgyMGEyIDIgMCAwMTIgMnY0YTIgMiAwIDAxLS43NjcgMS41NzUiIC8+CiAgPHBhdGggZD0iTTEyIDE0LjQ3MlYxOGEyIDIgMCAwMS0yIDJINS45MTRhMiAyIDAgMDEtMi0ydi0zLjYwNiIgLz4KICA8cGF0aCBkPSJNMTIgMTZoNCIgLz4KICA8cGF0aCBkPSJNMTMuMTIzIDEzLjEyM2E2IDYgMCAxMS04LjI0Ni04LjI0NiIgLz4KICA8cGF0aCBkPSJtMiAyIDIwIDIwIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [camcorder_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:camcorder, $group:off.
+  /// - It belongs to the categories: $extends:camcorder
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/HACENE-IHAB](https://github.com/HACENE-IHAB), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData camcorder_off = IconData(
+    0xe8d4,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -16453,6 +16501,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jguddas](https://github.com/jguddas)
   static const IconData image_down = IconData(
     0xe53c,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [image_exclamation_point] icon from the Lucide icon set.
+  ///
+  /// ![image_exclamation_point](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYuOTkgMjFINWEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMmgxNGEyIDIgMCAwIDEgMiAydjQiIC8+CiAgPHBhdGggZD0iTTE3LjI4NiAxMS40OWEyIDIgMCAwIDAtMi4yLjQyNEw2IDIxIiAvPgogIDxwYXRoIGQ9Ik0yMC45OSAxM3Y0IiAvPgogIDxwYXRoIGQ9Ik0yMC45OSAyMUgyMSIgLz4KICA8Y2lyY2xlIGN4PSI5IiBjeT0iOSIgcj0iMiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [image_exclamation_point] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:image, $group:exclamation-mark, low resolution, corrupted, broken, invalid, sensitive.
+  /// - It belongs to the categories: $extends:image, notifications
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:image](https://github.com/$extends:image), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/37chengshan](https://github.com/37chengshan)
+  static const IconData image_exclamation_point = IconData(
+    0xe8d6,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
