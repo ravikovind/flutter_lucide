@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2177** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2181** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -332,11 +332,14 @@ All **2177** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `calendar-plus` | $extends:calendar, $group:plus, subscribe | $extends:calendar |
 | `calendar-plus-2` | $extends:calendar-plus | $extends:calendar-plus |
 | `calendar-range` | $extends:calendar, range, period, week, weekly | $extends:calendar |
+| `calendar-rss` | $extends:calendar, feed, subscribe, subscription, publish, publishing, schedule, events, ics, broadcast, syndication, updates, notifications, upcoming, agenda, public, live, follow, following, digest, channels | $extends:calendar, social, communication |
 | `calendar-search` | $extends:calendar, $group:search, events | $extends:calendar |
 | `calendar-sync` | $extends:calendar, $group:sync, transfer, backup, subscribe, recurring, schedule, reminder, automatic, auto | $extends:calendar, arrows |
 | `calendar-x` | $extends:calendar, $group:x, busy | $extends:calendar |
 | `calendar-x-2` | $extends:calendar-x | $extends:calendar-x |
 | `calendars` | date, month, year, event, dates, months, years, events | time |
+| `camcorder` | camera, video, recording, capture, footage, film, movie, lens, equipment | photography, devices, multimedia |
+| `camcorder-off` | $extends:camcorder, $group:off | $extends:camcorder |
 | `camera` | photography, lens, focus, capture, shot, visual, image, device, equipment, photo, webcam, video | photography, devices, communication |
 | `camera-off` | $extends:camera, $group:off | $extends:camera |
 | `can` | food, storage, groceries, tin, metal, recyclable, container, pantry, grocery, preserved | food-beverage |
@@ -1036,6 +1039,7 @@ All **2177** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `id-card-lanyard` | $extends:id-card, id-card, id-card-lanyard, employee, gate-pass, job, career, employment, hiring, experience | $extends:id-card |
 | `image` | picture, photo | photography, text, multimedia, files |
 | `image-down` | $extends:image, $group:direction-down, download, save, export | $extends:image |
+| `image-exclamation-point` | $extends:image, $group:exclamation-mark, low resolution, corrupted, broken, invalid, sensitive | $extends:image, notifications |
 | `image-minus` | $extends:image, $group:minus | photography, multimedia, files |
 | `image-off` | $extends:image, $group:off | photography, multimedia, files |
 | `image-play` | $extends:image, $group:play, gif | $extends:image |
@@ -2188,4 +2192,4 @@ All **2177** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2177 icons*
+*Total: 2181 icons*

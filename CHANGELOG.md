@@ -1,3 +1,15 @@
+# 1.88.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.88.0
+- Total icon count increased from 2,177+ to 2,181+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- calendar-rss, camcorder, camcorder-off, image-exclamation-point
+
+---
+
 # 1.87.0
 
 ## Improvements 🚀
