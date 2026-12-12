@@ -21131,11 +21131,11 @@ abstract final class LucideIcons {
 
   /// Represents the [mountain] icon from the Lucide icon set.
   ///
-  /// ![mountain](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtOCAzIDQgOCA1LTUgNSAxNUgyeiIgLz4KPC9zdmc+Cg==)
+  /// ![mountain](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOS44OTUgMi41NTNhMSAxIDAgMCAwLTEuNzc3LS4wMjFsLS4wNjEuMTM1LTYgMTdBMSAxIDAgMCAwIDMgMjFoMThhMSAxIDAgMCAwIC45NDItMS4zMzZsLTUtMTRhMSAxIDAgMCAwLTEuNzE3LS4yOTZsLTEuMjA4IDEuOTkzYTEgMSAwIDAgMS0xLjc1Mi0uMDY3eiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [mountain] icon is a graphical symbol that conveys a specific idea or functionality related to climb, hike, rock.
-  /// - It belongs to the categories: nature
+  /// - The [mountain] icon is a graphical symbol that conveys a specific idea or functionality related to climb, hike, rock, peak, summit, terrain, elevation, altitude, landscape, outdoors, wilderness, hiking, trekking, mountaineering, alpine, ridge, cliff.
+  /// - It belongs to the categories: nature, travel, sports
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/kerkeslager](https://github.com/kerkeslager), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -21147,14 +21147,14 @@ abstract final class LucideIcons {
 
   /// Represents the [mountain_snow] icon from the Lucide icon set.
   ///
-  /// ![mountain_snow](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtOCAzIDQgOCA1LTUgNSAxNUgyeiIgLz4KICA8cGF0aCBkPSJNNC4xNCAxNS4wOHEzLjkzLTIuMzU1IDcuODYuNDJjMi43NCAxLjk0IDUuNDkgMiA4LjIzLjE5IiAvPgo8L3N2Zz4K)
+  /// ![mountain_snow](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtNC41NTcgMTIuNTg1IDMuMTYxIDMuMWExIDEgMCAwIDAgMS40NzUtLjA4MmwxLjgzNS0yLjI0OGExIDEgMCAwIDEgMS40OS0uMDY4bDEuNDA3IDEuNDM4YTEgMSAwIDAgMCAxLjM0Ny4wNzZsMy44MjEtMy4xMTQiIC8+CiAgPHBhdGggZD0iTTkuODk1IDIuNTUzYTEgMSAwIDAgMC0xLjc3Ny0uMDIxbC0uMDYuMTM1LTYgMTdBMSAxIDAgMCAwIDMuMDAxIDIxaDE4YTEgMSAwIDAgMCAuOTQxLTEuMzM2bC01LTE0YTEgMSAwIDAgMC0xLjcxNy0uMjk2bC0xLjIwOCAxLjk5M2ExIDEgMCAwIDEtMS43NTItLjA2N3oiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [mountain_snow] icon is a graphical symbol that conveys a specific idea or functionality related to alpine, climb, snow.
-  /// - It belongs to the categories: nature
+  /// - The [mountain_snow] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mountain, winter, ice, glacier, ski, skiing, snowboarding, resort, cold.
+  /// - It belongs to the categories: $extends:mountain
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/kerkeslager](https://github.com/kerkeslager), [https://github.com/ericfennis](https://github.com/ericfennis)
+  /// - Contributors: [https://github.com/kerkeslager](https://github.com/kerkeslager), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData mountain_snow = IconData(
     0xe232,
     fontFamily: _fontFamily,

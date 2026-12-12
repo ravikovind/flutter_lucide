@@ -1328,8 +1328,8 @@ All **2181** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `mosque` | mosque, masjid, islam, muslim, ramadan, eid, prayer, worship, building, minaret, dome, architecture, faith, religion, holy, sacred, landmark, community, spiritual, tourism, map, heritage | buildings, navigation, travel |
 | `motorbike` | moto, motorcycle, transport, vehicle, drive, ride, trip, race, racing, journey, delivery | transportation |
 | `mound-shovel` | $extends:shovel, sand, pile, grain, desert, nature, dirt pile, sand pile, dirt, soil, earth, gravel, heap, stockpile, aggregate, excavation, earthworks, mine, mining, quarry, sand mine, frac sand, construction, construction site, landscaping, beach | tools, nature |
-| `mountain` | climb, hike, rock | nature |
-| `mountain-snow` | alpine, climb, snow | nature |
+| `mountain` | climb, hike, rock, peak, summit, terrain, elevation, altitude, landscape, outdoors, wilderness, hiking, trekking, mountaineering, alpine, ridge, cliff | nature, travel, sports |
+| `mountain-snow` | $extends:mountain, winter, ice, glacier, ski, skiing, snowboarding, resort, cold | $extends:mountain |
 | `mouse` | device, scroll, click | devices |
 | `mouse-left` | $extends:mouse, $group:position-left | $extends:mouse |
 | `mouse-off` | $extends:mouse, $group:off | $extends:mouse |
