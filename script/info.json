@@ -1529,6 +1529,12 @@
     "className": "icon-biceps-flexed",
     "unicode": "&#58859;"
   },
+  "big-wave": {
+    "encodedCode": "\\e8d7",
+    "prefix": "icon",
+    "className": "icon-big-wave",
+    "unicode": "&#59607;"
+  },
   "bike": {
     "encodedCode": "\\e1d2",
     "prefix": "icon",
@@ -7102,6 +7108,12 @@
     "prefix": "icon",
     "className": "icon-house-cog",
     "unicode": "&#59272;"
+  },
+  "house-crack-ground": {
+    "encodedCode": "\\e8d8",
+    "prefix": "icon",
+    "className": "icon-house-crack-ground",
+    "unicode": "&#59608;"
   },
   "house-heart": {
     "encodedCode": "\\e695",
@@ -14572,6 +14584,12 @@
     "prefix": "icon",
     "className": "icon-voicemail",
     "unicode": "&#57768;"
+  },
+  "volcano": {
+    "encodedCode": "\\e8d9",
+    "prefix": "icon",
+    "className": "icon-volcano",
+    "unicode": "&#59609;"
   },
   "volleyball": {
     "encodedCode": "\\e62f",

@@ -3177,6 +3177,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [big_wave] icon from the Lucide icon set.
+  ///
+  /// ![big_wave](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAxNGMuNi41IDEuMiAxIDIuNSAxIC42MzMgMCAxLjEwNi0uMTI4IDEuNS0uMzIiIC8+CiAgPHBhdGggZD0iTTIgMjBjLjYuNSAxLjIgMSAyLjUgMSAyLjUgMCAyLjUtMiA1LTIgMi42IDAgMi40IDIgNSAyIDIuNSAwIDIuNS0yIDUtMiAxLjMgMCAxLjkuNSAyLjUgMSIgLz4KICA8cGF0aCBkPSJNMiA3LjM4M0M0LjU4MyA1LjMxMyA2LjM5NyAzIDEwIDNjMS45ODQgMCAzLjYzIDEuMDgzIDMuOTQ2IDIuNTA0LjA2LjI3LS4xNy40OTYtLjQ0Ni40OTZhMSAxIDAgMSAwIDAgOWMzIDAgMy0yIDYtMiAxLjMgMCAxLjkuNSAyLjUgMSIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [big_wave] icon is a graphical symbol that conveys a specific idea or functionality related to tsunami, water, sea, ocean, surf, swell, tide, coast, flood, disaster, hazard.
+  /// - It belongs to the categories: weather, nature
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis)
+  static const IconData big_wave = IconData(
+    0xe8d7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [binary] icon from the Lucide icon set.
   ///
   /// ![binary](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cmVjdCB4PSIxNCIgeT0iMTQiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjIiIC8+CiAgPHJlY3QgeD0iNiIgeT0iNCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMiIgLz4KICA8cGF0aCBkPSJNNiAyMGg0IiAvPgogIDxwYXRoIGQ9Ik0xNCAxMGg0IiAvPgogIDxwYXRoIGQ9Ik02IDE0aDJ2NiIgLz4KICA8cGF0aCBkPSJNMTQgNGgydjYiIC8+Cjwvc3ZnPgo=)
@@ -16293,6 +16309,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/UsamaKhan](https://github.com/UsamaKhan), [https://github.com/ajaxjiang96](https://github.com/ajaxjiang96)
   static const IconData house_cog = IconData(
     0xe788,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [house_crack_ground] icon from the Lucide icon set.
+  ///
+  /// ![house_crack_ground](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTIgMTYtMi43NjYgMS43NmEuNS41IDAgMCAwLS4wNjcuNzkzbDEuNjI1IDEuNDY0YS41LjUgMCAwIDEtLjA1MS43ODRMOSAyMiIgLz4KICA8cGF0aCBkPSJtMTIuOTYxIDE2LjMyIDEuMjE1LTQuNTM0YTEgMSAwIDAgMC0uNzA5LTEuMjI4bC0xLjkzNi0uNTJhMSAxIDAgMCAwLTEuMjI3LjcxbC0xLjE1IDQuMzAzIiAvPgogIDxwYXRoIGQ9Ik0xNy4wODQgMTcuMzRhMiAyIDAgMCAxLTEuMTU4LS4wMzIiIC8+CiAgPHBhdGggZD0ibTE4LjIxMyAxNy4wMzMgMS44NTEtNi45MTRhMS42IDEuNiAwIDAgMC0uMjMyLTEuMzMxTDE1LjY1NyAyLjY4YTEuNiAxLjYgMCAwIDAtMi4wMDItLjUzOGwtNi42NjcgMy4yYTEuNiAxLjYgMCAwIDAtLjg2NSAxLjAzNkwzLjgxNiAxNSIgLz4KICA8cGF0aCBkPSJNMiAxNWg2LjgzOGExIDEgMCAwIDEgLjMxNi4wNTFsNi43NzIgMi4yNTdhMiAyIDAgMCAwIDEuMTU4LjAzM0wyMiAxNiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [house_crack_ground] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:house, earthquake, quake, seismic, tremor, disaster, hazard, damage, fracture, insurance.
+  /// - It belongs to the categories: buildings, nature
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis)
+  static const IconData house_crack_ground = IconData(
+    0xe8d8,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -33813,6 +33845,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis)
   static const IconData voicemail = IconData(
     0xe1a8,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [volcano] icon from the Lucide icon set.
+  ///
+  /// ![volcano](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgNVYyIiAvPgogIDxwYXRoIGQ9Ik0xOSAzYTMgMyAwIDAgMC0yLjgzIDIiIC8+CiAgPHBhdGggZD0iTTIgMjJjMS44MTctMi4xOCAzLjM3OC00LjQ5IDQuNTUxLTdhMjQuNiAyNC42IDAgMCAwIDEuNzk0LTUuMzE2Ljg1Ni44NTYgMCAwIDEgMS4yNi0uNTY2bC44OC40NzJhMyAzIDAgMCAwIDMuMDMgMGwuODc4LS40N2EuODU2Ljg1NiAwIDAgMSAxLjI2MS41NjVBMjUgMjUgMCAwIDAgMTcuOTQyIDE2YzEuMTA0IDIuMTI3IDIuNDg1IDQuMTEyIDQuMDU4IDYiIC8+CiAgPHBhdGggZD0iTTUgM2EzIDMgMCAwIDEgMi44MyAyIiAvPgogIDxwYXRoIGQ9Ik02LjU1MSAxNUg5YTIgMiAwIDAgMSAyIDJ2MWEyIDIgMCAwIDAgNCAwdi0xYTEgMSAwIDAgMSAxLTFoMS45NDIiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [volcano] icon is a graphical symbol that conveys a specific idea or functionality related to eruption, lava, magma, ash, crater, mountain, geology, disaster, hazard, nature.
+  /// - It belongs to the categories: nature, weather, travel
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData volcano = IconData(
+    0xe8d9,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
