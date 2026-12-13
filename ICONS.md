@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2181** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2184** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -206,6 +206,7 @@ All **2181** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `between-vertical-end` | $group:position-bottom, insert, add, top, slot, squeeze, space, grid, table, columns, cells, data, enter, entry, entries, blocks, rectangles, chevron | layout, design |
 | `between-vertical-start` | $group:position-top, insert, add, bottom, slot, squeeze, space, grid, table, columns, cells, data, enter, entry, entries, blocks, rectangles, chevron | layout, design |
 | `biceps-flexed` | arm, muscle, strong, working out, athletic, toned, muscular, forelimb, curled | emoji, sports |
+| `big-wave` | tsunami, water, sea, ocean, surf, swell, tide, coast, flood, disaster, hazard | weather, nature |
 | `binary` | $group:digit, code, digits, computer, zero, one, boolean | text, development |
 | `binoculars` | field glasses, lorgnette, pince-nez, observation, sightseeing, nature, wildlife, birdwatching, scouting, surveillance, search, discovery, monitoring, lookout, viewpoint, travel, tourism, research | navigation, nature, travel |
 | `biohazard` | fallout, waste, biology, chemistry, chemical, element | science |
@@ -1026,6 +1027,7 @@ All **2181** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `house-arrow-left` | $extends:house, $group:direction-left, enter, entry, check-in, arrival, ingress, sign in, automation, check in, arriving, sign-in, signin, login, presence, presence detection, smart home, iot, geofencing, access, welcome | buildings, home, arrows, account |
 | `house-arrow-right` | $extends:house, $group:direction-right, exit, checkout, departure, egress, sign out, automation, rental, booking, vacating, move-out, guest, tenant, property management, presence detection, away mode, security, logout | buildings, home, arrows, account |
 | `house-cog` | $extends:house, $group:cog, property, automation | buildings, home |
+| `house-crack-ground` | $extends:house, earthquake, quake, seismic, tremor, disaster, hazard, damage, fracture, insurance | buildings, nature |
 | `house-heart` | $extends:house, $group:heart, home sweet home, abode, healthy living, lifestyle | home, buildings |
 | `house-plug` | $extends:house, autarky, energy | buildings, home, sustainability |
 | `house-plus` | $extends:house, $group:plus, medical | buildings, medical |
@@ -2121,6 +2123,7 @@ All **2181** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `virus` | pathogen, infection, disease, illness, contagion, outbreak, pandemic, epidemic, covid, coronavirus, germ, microbe, microorganism, biology, medical, healthcare, malware, cybersecurity, threat | medical, science, security |
 | `virus-off` | $extends:virus, $group:off, antivirus, removed, clean, safe, prevention, quarantine | $extends:virus |
 | `voicemail` | phone, cassette, tape, reel, recording, audio | devices, communication |
+| `volcano` | eruption, lava, magma, ash, crater, mountain, geology, disaster, hazard, nature | nature, weather, travel |
 | `volleyball` | beach, sand, net, holiday, vacation, summer, soccer, football, futbol, kick, pitch, goal, score, bounce, leather, wool, yarn, knitting, sewing, thread, embroidery, textile | sports, travel |
 | `volume` | music, sound, mute, speaker | communication, multimedia |
 | `volume-1` | $extends:volume | $extends:volume |
@@ -2192,4 +2195,4 @@ All **2181** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2181 icons*
+*Total: 2184 icons*
