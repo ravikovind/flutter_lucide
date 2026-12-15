@@ -3263,6 +3263,12 @@
     "className": "icon-circle-divide",
     "unicode": "&#57469;"
   },
+  "circle-dollar-sign-off": {
+    "encodedCode": "\\e8da",
+    "prefix": "icon",
+    "className": "icon-circle-dollar-sign-off",
+    "unicode": "&#59610;"
+  },
   "circle-dollar-sign": {
     "encodedCode": "\\e47d",
     "prefix": "icon",
@@ -3605,6 +3611,12 @@
     "className": "icon-circle-slashed",
     "unicode": "&#57875;"
   },
+  "circle-small-off": {
+    "encodedCode": "\\e8db",
+    "prefix": "icon",
+    "className": "icon-circle-small-off",
+    "unicode": "&#59611;"
+  },
   "circle-small": {
     "encodedCode": "\\e640",
     "prefix": "icon",
@@ -3652,6 +3664,12 @@
     "prefix": "icon",
     "className": "icon-circle",
     "unicode": "&#57462;"
+  },
+  "circles-small": {
+    "encodedCode": "\\e8dc",
+    "prefix": "icon",
+    "className": "icon-circles-small",
+    "unicode": "&#59612;"
   },
   "circuit-board": {
     "encodedCode": "\\e403",
@@ -3898,6 +3916,12 @@
     "prefix": "icon",
     "className": "icon-clock-plus",
     "unicode": "&#58983;"
+  },
+  "clock-x": {
+    "encodedCode": "\\e8dd",
+    "prefix": "icon",
+    "className": "icon-clock-x",
+    "unicode": "&#59613;"
   },
   "clock": {
     "encodedCode": "\\e087",
@@ -4852,6 +4876,12 @@
     "prefix": "icon",
     "className": "icon-drumstick",
     "unicode": "&#57947;"
+  },
+  "duck": {
+    "encodedCode": "\\e8de",
+    "prefix": "icon",
+    "className": "icon-duck",
+    "unicode": "&#59614;"
   },
   "dumbbell": {
     "encodedCode": "\\e3a1",
@@ -5879,6 +5909,12 @@
     "className": "icon-folder-bookmark",
     "unicode": "&#59121;"
   },
+  "folder-box": {
+    "encodedCode": "\\e8df",
+    "prefix": "icon",
+    "className": "icon-folder-box",
+    "unicode": "&#59615;"
+  },
   "folder-check": {
     "encodedCode": "\\e32e",
     "prefix": "icon",
@@ -6736,6 +6772,12 @@
     "prefix": "icon",
     "className": "icon-hamburger",
     "unicode": "&#58981;"
+  },
+  "hammer-ball-peen": {
+    "encodedCode": "\\e8e0",
+    "prefix": "icon",
+    "className": "icon-hammer-ball-peen",
+    "unicode": "&#59616;"
   },
   "hammer": {
     "encodedCode": "\\e0ec",
@@ -11489,6 +11531,12 @@
     "className": "icon-shield-alert",
     "unicode": "&#57854;"
   },
+  "shield-arrow-right-enter": {
+    "encodedCode": "\\e8e1",
+    "prefix": "icon",
+    "className": "icon-shield-arrow-right-enter",
+    "unicode": "&#59617;"
+  },
   "shield-ban": {
     "encodedCode": "\\e159",
     "prefix": "icon",
@@ -13337,6 +13385,12 @@
     "className": "icon-table-config",
     "unicode": "&#58977;"
   },
+  "table-dictionary": {
+    "encodedCode": "\\e8e2",
+    "prefix": "icon",
+    "className": "icon-table-dictionary",
+    "unicode": "&#59618;"
+  },
   "table-of-contents": {
     "encodedCode": "\\e61e",
     "prefix": "icon",
@@ -13997,6 +14051,12 @@
     "className": "icon-trophy",
     "unicode": "&#58227;"
   },
+  "trowel": {
+    "encodedCode": "\\e8e3",
+    "prefix": "icon",
+    "className": "icon-trowel",
+    "unicode": "&#59619;"
+  },
   "truck-electric": {
     "encodedCode": "\\e65f",
     "prefix": "icon",
@@ -14279,6 +14339,12 @@
     "className": "icon-user-plus",
     "unicode": "&#57762;"
   },
+  "user-question-mark": {
+    "encodedCode": "\\e8e4",
+    "prefix": "icon",
+    "className": "icon-user-question-mark",
+    "unicode": "&#59620;"
+  },
   "user-round-arrow-left": {
     "encodedCode": "\\e714",
     "prefix": "icon",
@@ -14338,6 +14404,12 @@
     "prefix": "icon",
     "className": "icon-user-round-plus",
     "unicode": "&#58476;"
+  },
+  "user-round-question-mark": {
+    "encodedCode": "\\e8e5",
+    "prefix": "icon",
+    "className": "icon-user-round-question-mark",
+    "unicode": "&#59621;"
   },
   "user-round-search": {
     "encodedCode": "\\e578",
@@ -14680,6 +14752,12 @@
     "prefix": "icon",
     "className": "icon-wand",
     "unicode": "&#57926;"
+  },
+  "wardrobe": {
+    "encodedCode": "\\e8e6",
+    "prefix": "icon",
+    "className": "icon-wardrobe",
+    "unicode": "&#59622;"
   },
   "warehouse-waves": {
     "encodedCode": "\\e878",

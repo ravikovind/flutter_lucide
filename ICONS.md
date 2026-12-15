@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2184** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2197** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -472,6 +472,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `circle-dashed-check` | $extends:circle-dashed, $extends:circle-check, changes, revision, reapproval, published, schedule, assignment, request, review | $extends:circle-dashed, notifications |
 | `circle-divide` | calculate, math, ÷, / | math |
 | `circle-dollar-sign` | $group:currency, marketing | finance |
+| `circle-dollar-sign-off` | $extends:circle-dollar-sign, $group:off, remove, exit, symbol, zero, record, shape, wallet, frozen, withdrawal, limit, premium, free, no cost | $extends:circle-dollar-sign |
 | `circle-dot` | pending, progress, issue, code, coding, version control, choices, multiple choice, choose, album, music, songs, format, cd, dvd, vinyl, sleeve, cover, platinum, compilation, ep, recording, playback, spin, rotate, rpm, dj | $extends:circle, development |
 | `circle-dot-dashed` | $group:dashed, pending, progress, issue, draft, code, coding, version control | $extends:circle-dot |
 | `circle-ellipsis` | ellipsis, et cetera, etc, loader, loading, progress, pending, throbber, menu, options, operator, code, spread, rest, more, further, extra, overflow, dots, …, ... | layout, development |
@@ -525,12 +526,14 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `circle-slash` | $group:off, diameter, zero, Ø, nothing, null, void, no, stop, error, incorrect, mistake, wrong, failure, divide, division, or | development, math |
 | `circle-slash-2` | diameter, zero, ø, nothing, null, void, ban, math, divide, division, half, split, /, average, avg, mean, median, normal | $extends:circle-slash, shapes |
 | `circle-small` | shape, bullet, gender, genderless | $extends:circle |
+| `circle-small-off` | $extends:circle-small, $group:off, dot, point, node, breakpoint, toggle, mute, diameter | shapes, development |
 | `circle-speed-lines` | fast, quick, motion, movement, moving, velocity, animation, express, acceleration, rapid, swift, racing, momentum, motion blur | design |
 | `circle-star` | $group:star, badge, medal, honour, decoration, order, pin, laurel, trophy, medallion, insignia, bronze, silver, gold | sports, gaming |
 | `circle-stop` | $group:stop, media, music | multimedia |
 | `circle-user` | $group:user | account |
 | `circle-user-round` | $extends:circle-user | $extends:circle-user |
 | `circle-x` | $group:x, incorrect, wrong, mistake, failure, linter, multiply, multiplication | math, notifications |
+| `circles-small` | shape, coins, cash, money, bullet, dot, point, node, breakpoint, collection, composition, tokens, merge, group, overlap, intersection, venn, diagram, multiple | shapes, development |
 | `circuit-board` | computing, electricity, electronics | science, development, devices |
 | `citrus` | lemon, orange, grapefruit, fruit | food-beverage |
 | `clapperboard` | movie, film, video, camera, cinema, cut, action, television, tv, show, entertainment | multimedia |
@@ -570,6 +573,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `clock-exclamation-point` | $extends:clock, $group:exclamation-mark, wrong | $extends:clock |
 | `clock-fading` | $extends:clock | $extends:clock |
 | `clock-plus` | $extends:clock, $group:plus | $extends:clock |
+| `clock-x` | $extends:clock, $group:x, expire, expired, expiry, expiration, timeout, timed out, invalid, session, reservation | $extends:clock |
 | `closed-caption` | $group:letter, tv, movie, video, closed captions, subtitles, subhead, transcription, transcribe, dialogue, accessibility | accessibility, multimedia |
 | `cloud` | weather | weather |
 | `cloud-backup` | storage, memory, bytes, servers, backup, time machine, rotate, synchronize, synchronise, refresh, reconnect, transfer, data, security, upload, save, remote, safety | arrows, files |
@@ -716,6 +720,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `droplets` | water, weather, liquid, fluid, wet, moisture, damp, bead, globule | weather |
 | `drum` | drummer, kit, sticks, instrument, beat, bang, bass, backing track, band, play, performance, concert, march, music, audio, sound, noise, loud | multimedia |
 | `drumstick` | food, chicken, meat | food-beverage |
+| `duck` | waterfowl, quack, feather, swan, mallard, duvet, nature, ducky, rubber duck, wildlife, animal, bird, fowl, avian | animals, development |
 | `dumbbell` | barbell, weight, workout, gym | navigation, sports |
 | `ear` | hearing, noise, audio, accessibility | medical, accessibility |
 | `ear-off` | $extends:ear, $group:off, hard of hearing, hearing loss, deafness, silence | $extends:ear |
@@ -848,6 +853,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `folder` | directory | files |
 | `folder-archive` | $extends:folder, archive, zip, package | $extends:folder |
 | `folder-bookmark` | $extends:folder, folder, bookmark, file, mark, storage, archive, project, favorite, favourite, save, read later | $extends:folder |
+| `folder-box` | $extends:folder, cube, 3d, model, asset, object, package, archive, isometric, cad, blueprint | $extends:folder, design, development |
 | `folder-check` | $extends:folder, $group:check | $extends:folder |
 | `folder-clock` | $extends:folder, $group:clock | $extends:folder, time |
 | `folder-closed` | $extends:folder, closed | $extends:folder |
@@ -970,6 +976,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `ham` | food, pork, pig, meat, bone, hock, knuckle, gammon, cured | food-beverage |
 | `hamburger` | burger, cheeseburger, meat, beef, patty, bun, fast food, junk food, takeaway, takeout, snack, dish, restaurant, lunch, meal, savory, savoury, cookery, cooking, grilled, barbecue, barbeque, bbq, lettuce, tomato, relish, pickles, onions, ketchup, mustard, mayonnaise | food-beverage |
 | `hammer` | mallet, nails, diy, toolbox, build, construction | tools, home |
+| `hammer-ball-peen` | hammer, mallet, bumping, bodywork, auto, repair, machinist, metalwork | tools |
 | `hand` | wave, move, mouse, grab, welcome, hello, hi, greeting, goodbye, bye | cursors, accessibility |
 | `hand-coins` | savings, banking, money, finance, offers, mortgage, payment, received, wage, payroll, allowance, pocket money, handout, pennies, loan, lending, borrow, debt, salary | finance |
 | `hand-fist` | clench, strength, power, unity, solidarity, rebellion, victory, triumph, support, fight, combat, brawl | social, emoji, sports |
@@ -1668,6 +1675,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `shell` | beach, sand, holiday, sea life, fossil, ammonite, biology, ocean, terminal, command line, session, bash, zsh, roll, wrap, chewing gum, bubble gum, sweet, sugar, hosepipe, carpet, string, spiral, spinner, hypnotise, hypnosis | animals, development, nature, travel |
 | `shelving-unit` | ledge, rack, storage, inventory, furniture, sill, shelves, shelf, organize, display, store, arrange, unit, cabinet, fixture, retail, warehouse | home |
 | `shield` | $group:shield, armored, armoured, block, threat, antivirus, vigilance, vigilant, detection, scan, find, strength, strong, tough, invincible, invincibility, invulnerable, undamaged, audit, admin, verification, crest, bravery, knight, foot soldier, infantry, trooper, pawn, battle, war, military, army, cadet, scout | account, security, development, gaming |
+| `shield-arrow-right-enter` | $group:shield, $group:enter, private endpoint, private link, secure access, zero trust, inbound, firewall, sign in | security, connectivity, account |
 | `shield-ban` | $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, stopped, intercepted, interception, saved, thwarted, unprevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, uncertified, error, attacked, damaged, injured, hit, expired, eliminated | account, security, development, gaming |
 | `shield-check` | $extends:shield, $group:check, secured, guarded, defended, blocked, prevented, active, activated, scanned, found, audited, certification, certified, tested, passed, qualified, cleared, cleaned, disinfected, uninfected, checked, insurance, guarantee, warranty | account, security, development, gaming |
 | `shield-cog` | $extends:shield, $group:cog | $extends:shield |
@@ -1946,6 +1954,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `table-cells-merge` | $extends:table, row | $extends:table |
 | `table-cells-split` | $extends:table, row | $extends:table |
 | `table-columns-split` | $extends:table, cut, break, divide, separate, segment | $extends:table |
+| `table-dictionary` | $extends:table, lookup, key-value, vocabulary, taxonomy, glossary, lexicon, mapping | $extends:table, development |
 | `table-of-contents` | $group:text, toc, outline, navigation, document structure, index, overview, sections, chapters, content, documentation, manual, knowledge base, faq | text |
 | `table-properties` | $extends:table, property list, plist, dictionary, object, hash | $extends:table, development |
 | `table-rows-split` | $extends:table, cut, break, divide, separate, segment | $extends:table |
@@ -2045,6 +2054,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `triangle-exclamation-point` | $group:exclamation-mark, linter | $extends:triangle, notifications, development |
 | `triangle-right` | $group:direction-right, volume, controls, controller, tv remote, geometry, delta, ramp, slope, incline, increase | $extends:triangle, math |
 | `trophy` | prize, sports, winner, achievement, award, champion, celebration, victory, competition, tournament, leaderboard, ranking, success, reward, cup, first, gold, result | sports, gaming |
+| `trowel` | masonry, mortar, bricklaying, builder, construction, tool, hand tool, bricklayer, brick, cement, plaster, plastering, pointing, concrete | tools |
 | `truck` | delivery, van, shipping, haulage, lorry | transportation, logistics |
 | `truck-electric` | $extends:truck, electric | $extends:truck |
 | `tube-lotion` | sunscreen, sunblock, spf, uv, cream, skincare, toothpaste, ointment, bottle, toiletries, bathroom, beach, summer | medical, home, shopping, travel |
@@ -2078,6 +2088,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `user-minus` | $extends:user, $group:minus, unfollow, unsubscribe | $extends:user |
 | `user-pen` | $extends:user, $group:pen | $extends:user |
 | `user-plus` | $extends:user, $group:plus, follow, subscribe, invite, invitation | $extends:user |
+| `user-question-mark` | $extends:user, $group:question-mark, anonymous, unverified, verification | $extends:user |
 | `user-round` | $extends:user | $extends:user |
 | `user-round-arrow-left` | $extends:user-round, $group:direction-left, assign, move, give, setup, self, me, myself, avatar, incoming, recipient, assignee, inbound | $extends:user-round, people |
 | `user-round-check` | $extends:user-round, $group:check, followed, subscribed | $extends:user-round |
@@ -2089,6 +2100,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `user-round-minus` | $extends:user-round, $group:minus, unfollow, unsubscribe | $extends:user-round |
 | `user-round-pen` | $extends:user-round, $group:pen | $extends:user-round |
 | `user-round-plus` | $extends:user-round, $group:plus, follow, subscribe, invite, invitation | $extends:user-round |
+| `user-round-question-mark` | $extends:user-question-mark | $extends:user-question-mark |
 | `user-round-search` | $extends:user-round, $group:search | $extends:user-round, social |
 | `user-round-shield` | security, protection, admin, guard, privacy, account, role, permissions, profile, identity, trusted | account, security |
 | `user-round-star` | $extends:user-round, $group:star, admin, avatar, moderator, verified, badge, champion | $extends:user-round |
@@ -2137,6 +2149,7 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `wallpaper` | background, texture, image, art, design, visual, decor, pattern, screen, cover, lock screen | devices, photography |
 | `wand` | $group:sparkles, wizard, magician, selection | design, gaming, cursors, photography |
 | `wand-sparkles` | $extends:wand | $extends:wand, ai |
+| `wardrobe` | armoire, bedroom, cabinet, closet, clothes, clothing, apparel, cupboard, dresser, drawer, shelves, furniture, storage | home, shopping |
 | `warehouse` | storage, storehouse, depot, depository, repository, stockroom, logistics, building | buildings, navigation, logistics |
 | `warehouse-waves` | $extends:warehouse, lakehouse, lake warehouse, data lake, data warehouse, data platform, analytics, big data, water, lake | development, buildings |
 | `washing-machine` | tumble dryer, amenities, electronics, cycle, clothes, rinse, spin, drum | home, devices, travel |
@@ -2195,4 +2208,4 @@ All **2184** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2184 icons*
+*Total: 2197 icons*

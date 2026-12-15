@@ -1,3 +1,15 @@
+# 1.92.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.92.0
+- Total icon count increased from 2,184+ to 2,197+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- circle-dollar-sign-off, circle-small-off, circles-small, clock-x, duck, folder-box, hammer-ball-peen, shield-arrow-right-enter, table-dictionary, trowel, user-question-mark, user-round-question-mark, wardrobe
+
+---
+
 # 1.91.0
 
 ## Improvements 🚀
