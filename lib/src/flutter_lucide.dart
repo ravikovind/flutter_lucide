@@ -7433,6 +7433,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [circle_dollar_sign_off] icon from the Lucide icon set.
+  ///
+  /// ![circle_dollar_sign_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMTh2LTIiIC8+CiAgPHBhdGggZD0iTTEyIDYuMzQ0VjYiIC8+CiAgPHBhdGggZD0iTTE1LjQxNCAxNS40MTRBMiAyIDAgMCAxIDE0IDE2SDgiIC8+CiAgPHBhdGggZD0iTTE2IDhoLTIuMzQ0IiAvPgogIDxwYXRoIGQ9Ik0xOS4wNzEgMTkuMDcxQTEgMSAwIDAgMSA0LjkzIDQuOTMiIC8+CiAgPHBhdGggZD0ibTIgMiAyMCAyMCIgLz4KICA8cGF0aCBkPSJNOC4zNTcgMi42ODdhMTAgMTAgMCAwIDEgMTIuOTU2IDEyLjk1NiIgLz4KICA8cGF0aCBkPSJNOC41ODYgOC41ODZBMiAyIDAgMCAwIDEwIDEyaDIiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [circle_dollar_sign_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:circle-dollar-sign, $group:off, remove, exit, symbol, zero, record, shape, wallet, frozen, withdrawal, limit, premium, free, no cost.
+  /// - It belongs to the categories: $extends:circle-dollar-sign
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/felipeajzanetti](https://github.com/felipeajzanetti)
+  static const IconData circle_dollar_sign_off = IconData(
+    0xe8da,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [circle_dot] icon from the Lucide icon set.
   ///
   /// ![circle_dot](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxIiAvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwIiAvPgo8L3N2Zz4K)
@@ -8281,6 +8297,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [circle_small_off] icon from the Lucide icon set.
+  ///
+  /// ![circle_small_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEuNjY2IDYuMDFBNiA2IDAgMCAxIDE4IDEyIiAvPgogIDxwYXRoIGQ9Ik0xNi4yNDMgMTYuMjQzYTYgNiAwIDAgMS04LjQ4Ni04LjQ4NiIgLz4KICA8cGF0aCBkPSJtMiAyIDIwIDIwIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [circle_small_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:circle-small, $group:off, dot, point, node, breakpoint, toggle, mute, diameter.
+  /// - It belongs to the categories: shapes, development
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/jamiemlaw](https://github.com/jamiemlaw), [https://github.com/rrod497](https://github.com/rrod497)
+  static const IconData circle_small_off = IconData(
+    0xe8db,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [circle_speed_lines] icon from the Lucide icon set.
   ///
   /// ![circle_speed_lines](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNiAxMkgyIiAvPgogIDxwYXRoIGQ9Ik03LjMzOCAxN0g0IiAvPgogIDxwYXRoIGQ9Ik03LjMzOCA3SDMuNSIgLz4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjEyIiByPSI2IiAvPgo8L3N2Zz4K)
@@ -8373,6 +8405,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis)
   static const IconData circle_x = IconData(
     0xe084,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [circles_small] icon from the Lucide icon set.
+  ///
+  /// ![circles_small](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMuNTYzIDE4Ljg5NmE2IDYgMCAxIDEtOC40NTktOC40NTkiIC8+CiAgPGNpcmNsZSBjeD0iMTUiIGN5PSI5IiByPSI2IiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [circles_small] icon is a graphical symbol that conveys a specific idea or functionality related to shape, coins, cash, money, bullet, dot, point, node, breakpoint, collection, composition, tokens, merge, group, overlap, intersection, venn, diagram, multiple.
+  /// - It belongs to the categories: shapes, development
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/jamiemlaw](https://github.com/jamiemlaw), [https://github.com/rrod497](https://github.com/rrod497)
+  static const IconData circles_small = IconData(
+    0xe8dc,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -8997,6 +9045,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/gubser](https://github.com/gubser)
   static const IconData clock_plus = IconData(
     0xe667,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [clock_x] icon from the Lucide icon set.
+  ///
+  /// ![clock_x](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgNnY2bDMuMDM0IDEuNTE3IiAvPgogIDxwYXRoIGQ9Ik0xMyAyMS45NUExMCAxMCAwIDEgMSAyMS45NSAxMyIgLz4KICA8cGF0aCBkPSJtMTcgMTcgNSA1IiAvPgogIDxwYXRoIGQ9Im0yMiAxNy01IDUiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [clock_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:clock, $group:x, expire, expired, expiry, expiration, timeout, timed out, invalid, session, reservation.
+  /// - It belongs to the categories: $extends:clock
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:clock](https://github.com/$extends:clock), [https://github.com/lafata-basso](https://github.com/lafata-basso)
+  static const IconData clock_x = IconData(
+    0xe8dd,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -11337,6 +11401,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [duck] icon from the Lucide icon set.
+  ///
+  /// ![duck](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgNy41aC4wMSIgLz4KICA8cGF0aCBkPSJNMTcuNzQ0IDZIMjBhMiAyIDAgMCAxIDAgNGgtMi43NTgiIC8+CiAgPHBhdGggZD0iTTkgMThIN2E1IDUgMCAwIDEtNS01IDEgMSAwIDAgMSAxLTFoNy41YS41LjUgMCAwIDAgLjMtLjkgNC41IDQuNSAwIDEgMSA1LjExNy4xOTdBNC43NSA0Ljc1IDAgMCAxIDIwIDE2YTggNiAwIDAgMS0xNS44NyAxLjEiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [duck] icon is a graphical symbol that conveys a specific idea or functionality related to waterfowl, quack, feather, swan, mallard, duvet, nature, ducky, rubber duck, wildlife, animal, bird, fowl, avian.
+  /// - It belongs to the categories: animals, development
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/kemie](https://github.com/kemie)
+  static const IconData duck = IconData(
+    0xe8de,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [dumbbell] icon from the Lucide icon set.
   ///
   /// ![dumbbell](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTcuNTk2IDEyLjc2OGEyIDIgMCAxIDAgMi44MjktMi44MjlsLTEuNzY4LTEuNzY3YTIgMiAwIDAgMCAyLjgyOC0yLjgyOWwtMi44MjgtMi44MjhhMiAyIDAgMCAwLTIuODI5IDIuODI4bC0xLjc2Ny0xLjc2OGEyIDIgMCAxIDAtMi44MjkgMi44Mjl6IiAvPgogIDxwYXRoIGQ9Im0yLjUgMjEuNSAxLjQtMS40IiAvPgogIDxwYXRoIGQ9Im0yMC4xIDMuOSAxLjQtMS40IiAvPgogIDxwYXRoIGQ9Ik01LjM0MyAyMS40ODVhMiAyIDAgMSAwIDIuODI5LTIuODI4bDEuNzY3IDEuNzY4YTIgMiAwIDEgMCAyLjgyOS0yLjgyOWwtNi4zNjQtNi4zNjRhMiAyIDAgMSAwLTIuODI5IDIuODI5bDEuNzY4IDEuNzY3YTIgMiAwIDAgMC0yLjgyOCAyLjgyOXoiIC8+CiAgPHBhdGggZD0ibTkuNiAxNC40IDQuOC00LjgiIC8+Cjwvc3ZnPgo=)
@@ -13449,6 +13529,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [folder_box] icon from the Lucide icon set.
+  ///
+  /// ![folder_box](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOC4yNSAyMEg0YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDMuOWEyIDIgMCAwIDEgMS42OS45bC44MSAxLjJhMiAyIDAgMCAwIDEuNjcuOUgyMGEyIDIgMCAwIDEgMiAydi45NSIgLz4KICA8cGF0aCBkPSJNMTIuMjY0IDEzLjc1MiAxNyAxNi41bDQuNzM3LTIuNzQ4IiAvPgogIDxwYXRoIGQ9Ik0xMi45OTUgMTMuMDE0YTIgMiAwIDAgMC0uOTk1IDEuNzN2My41MTZhMiAyIDAgMCAwIC45OTYgMS43M2wzIDEuNzRhMiAyIDAgMCAwIDIuMDA4IDBsMy0xLjc0QTIgMiAwIDAgMCAyMiAxOC4yNnYtMy41MTdhMiAyIDAgMCAwLS45OTUtMS43M2wtMy0xLjc0MmEyIDIgMCAwIDAtMS44OTItLjA2NHoiIC8+CiAgPHBhdGggZD0iTTE3IDE2LjVWMjIiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [folder_box] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, cube, 3d, model, asset, object, package, archive, isometric, cad, blueprint.
+  /// - It belongs to the categories: $extends:folder, design, development
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/michaelsogos](https://github.com/michaelsogos), [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/wojtekmaj](https://github.com/wojtekmaj)
+  static const IconData folder_box = IconData(
+    0xe8df,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [folder_check] icon from the Lucide icon set.
   ///
   /// ![folder_check](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjAgMjBhMiAyIDAgMCAwIDItMlY4YTIgMiAwIDAgMC0yLTJoLTcuOWEyIDIgMCAwIDEtMS42OS0uOUw5LjYgMy45QTIgMiAwIDAgMCA3LjkzIDNINGEyIDIgMCAwIDAtMiAydjEzYTIgMiAwIDAgMCAyIDJaIiAvPgogIDxwYXRoIGQ9Im05IDEzIDIgMiA0LTQiIC8+Cjwvc3ZnPgo=)
@@ -15397,6 +15493,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/Andreto](https://github.com/Andreto), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData hammer = IconData(
     0xe0ec,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [hammer_ball_peen] icon from the Lucide icon set.
+  ///
+  /// ![hammer_ball_peen](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTMgMTQtMy0zIiAvPgogIDxwYXRoIGQ9Im0xOCAxNSA0LTQiIC8+CiAgPHBhdGggZD0ibTIxLjUgMTEuNS0yLjIwNy0yLjIwN0ExIDEgMCAwIDEgMTkgOC41ODZWOGE0IDQgMCAwIDAtNC00aC0uNTg2YTEgMSAwIDAgMS0uNzA3LS4yOTNsLTEuMDg2LTEuMDg2YTEgMSAwIDEgMC0zIDNsMS4wODYgMS4wODZhMSAxIDAgMCAxIC4yOTMuNzA3djIuMTcyYTEgMSAwIDAgMS0uMjkzLjcwN2wtOC4wODYgOC4wODZhMSAxIDAgMCAwIDMgMy4wMDJsOS4wMjctOS4wMjhhMS4yMDUgMS4yMDUgMCAwIDEgMS43MDQgMEwxOC41IDE0LjUiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [hammer_ball_peen] icon is a graphical symbol that conveys a specific idea or functionality related to hammer, mallet, bumping, bodywork, auto, repair, machinist, metalwork.
+  /// - It belongs to the categories: tools
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ljzapata](https://github.com/ljzapata), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData hammer_ball_peen = IconData(
+    0xe8e0,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -26569,6 +26681,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [shield_arrow_right_enter] icon from the Lucide icon set.
+  ///
+  /// ![shield_arrow_right_enter](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNCAxMmg4IiAvPgogIDxwYXRoIGQ9Ik00IDhWNmExIDEgMCAwIDEgMS0xYzIgMCA0LjUtMS4yIDYuMjQtMi43MmExLjE3IDEuMTcgMCAwIDEgMS41MiAwQzE0LjUxIDMuODEgMTcgNSAxOSA1YTEgMSAwIDAgMSAxIDF2N2MwIDUtMy41IDcuNS03LjY2IDguOTVhMSAxIDAgMCAxLS42Ny0uMDFjLTMuMjMxLTEuMTE2LTYuMDYtMi44NjgtNy4xNy01LjkyNyIgLz4KICA8cGF0aCBkPSJtOSAxNSAzLTMtMy0zIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [shield_arrow_right_enter] icon is a graphical symbol that conveys a specific idea or functionality related to $group:shield, $group:enter, private endpoint, private link, secure access, zero trust, inbound, firewall, sign in.
+  /// - It belongs to the categories: security, connectivity, account
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:shield](https://github.com/$extends:shield), [https://github.com/$extends:file-input](https://github.com/$extends:file-input), [https://github.com/Carl-Lambert](https://github.com/Carl-Lambert)
+  static const IconData shield_arrow_right_enter = IconData(
+    0xe8e1,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [shield_ban] icon from the Lucide icon set.
   ///
   /// ![shield_ban](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjAgMTNjMCA1LTMuNSA3LjUtNy42NiA4Ljk1YTEgMSAwIDAgMS0uNjctLjAxQzcuNSAyMC41IDQgMTggNCAxM1Y2YTEgMSAwIDAgMSAxLTFjMiAwIDQuNS0xLjIgNi4yNC0yLjcyYTEuMTcgMS4xNyAwIDAgMSAxLjUyIDBDMTQuNTEgMy44MSAxNyA1IDE5IDVhMSAxIDAgMCAxIDEgMXoiIC8+CiAgPHBhdGggZD0ibTQuMjQzIDUuMjEgMTQuMzkgMTIuNDcyIiAvPgo8L3N2Zz4K)
@@ -31017,6 +31145,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [table_dictionary] icon from the Lucide icon set.
+  ///
+  /// ![table_dictionary](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyAxNWgxOCIgLz4KICA8cGF0aCBkPSJNMyA5aDE4IiAvPgogIDxwYXRoIGQ9Ik05IDN2MTgiIC8+CiAgPHJlY3QgeD0iMyIgeT0iMyIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [table_dictionary] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:table, lookup, key-value, vocabulary, taxonomy, glossary, lexicon, mapping.
+  /// - It belongs to the categories: $extends:table, development
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/zenoamaro](https://github.com/zenoamaro), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/michaelsogos](https://github.com/michaelsogos)
+  static const IconData table_dictionary = IconData(
+    0xe8e2,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [table_of_contents] icon from the Lucide icon set.
   ///
   /// ![table_of_contents](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgNUgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxMkgzIiAvPgogIDxwYXRoIGQ9Ik0xNiAxOUgzIiAvPgogIDxwYXRoIGQ9Ik0yMSA1aC4wMSIgLz4KICA8cGF0aCBkPSJNMjEgMTJoLjAxIiAvPgogIDxwYXRoIGQ9Ik0yMSAxOWguMDEiIC8+Cjwvc3ZnPgo=)
@@ -32601,6 +32745,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [trowel] icon from the Lucide icon set.
+  ///
+  /// ![trowel](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEuNjEyIDYuNjRBMS40MTQgMS40MTQgMCAwIDAgMTEgOWw2IDZhMS40MTQgMS40MTQgMCAwIDAgMi4zNi0uNjEybDIuNjAyLTkuMTEzYTEgMSAwIDAgMC0xLjIzNy0xLjIzN3oiIC8+CiAgPHBhdGggZD0iTTUuNjI3IDE5LjM3M2ExIDEgMCAwIDEtMy0zbDIuNzQ2LTIuNzQ2YTEgMSAwIDAgMSAzIDN6IiAvPgogIDxwYXRoIGQ9Ik04LjM3OSAxMy42MjEgOSAxM2ExLjQxNCAxLjQxNCAwIDAgMSAyIDAgMS40MTQgMS40MTQgMCAwIDAgMiAwbDMtMyIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [trowel] icon is a graphical symbol that conveys a specific idea or functionality related to masonry, mortar, bricklaying, builder, construction, tool, hand tool, bricklayer, brick, cement, plaster, plastering, pointing, concrete.
+  /// - It belongs to the categories: tools
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/theliper](https://github.com/theliper)
+  static const IconData trowel = IconData(
+    0xe8e3,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [truck] icon from the Lucide icon set.
   ///
   /// ![truck](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMThWNmEyIDIgMCAwIDAtMi0ySDRhMiAyIDAgMCAwLTIgMnYxMWExIDEgMCAwIDAgMSAxaDIiIC8+CiAgPHBhdGggZD0iTTE1IDE4SDkiIC8+CiAgPHBhdGggZD0iTTE5IDE4aDJhMSAxIDAgMCAwIDEtMXYtMy42NWExIDEgMCAwIDAtLjIyLS42MjRsLTMuNDgtNC4zNUExIDEgMCAwIDAgMTcuNTIgOEgxNCIgLz4KICA8Y2lyY2xlIGN4PSIxNyIgY3k9IjE4IiByPSIyIiAvPgogIDxjaXJjbGUgY3g9IjciIGN5PSIxOCIgcj0iMiIgLz4KPC9zdmc+Cg==)
@@ -33129,6 +33289,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [user_question_mark] icon from the Lucide icon set.
+  ///
+  /// ![user_question_mark](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMuMTUgMTVIOGE0IDQgMCAwIDAtNCA0djIiIC8+CiAgPHBhdGggZD0iTTE4Ljk4OCAyMWguMDEiIC8+CiAgPHBhdGggZD0iTTE5IDE3LjVjLjUtMSAyLTEgMi0yLjVhMiAyIDAgMCAwLTItMiAyLjUgMi41IDAgMCAwLTIgMSIgLz4KICA8Y2lyY2xlIGN4PSIxMSIgY3k9IjciIHI9IjQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [user_question_mark] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user, $group:question-mark, anonymous, unverified, verification.
+  /// - It belongs to the categories: $extends:user
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:user](https://github.com/$extends:user)
+  static const IconData user_question_mark = IconData(
+    0xe8e4,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [user_round] icon from the Lucide icon set.
   ///
   /// ![user_round](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMiIgY3k9IjgiIHI9IjUiIC8+CiAgPHBhdGggZD0iTTIwIDIxYTggOCAwIDAgMC0xNiAwIiAvPgo8L3N2Zz4K)
@@ -33301,6 +33477,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData user_round_plus = IconData(
     0xe46c,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [user_round_question_mark] icon from the Lucide icon set.
+  ///
+  /// ![user_round_question_mark](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTkuOTkgMjFIMjAiIC8+CiAgPHBhdGggZD0iTTIwIDE3LjVjLjUtMSAyLTEgMi0yLjVhMiAyIDAgMCAwLTItMiAyLjUgMi41IDAgMCAwLTIgMSIgLz4KICA8cGF0aCBkPSJNMyAyMWE4IDggMCAwIDEgMTEuMDIxLTcuNDA4IiAvPgogIDxjaXJjbGUgY3g9IjExIiBjeT0iOCIgcj0iNSIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [user_round_question_mark] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-question-mark.
+  /// - It belongs to the categories: $extends:user-question-mark
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:user-round](https://github.com/$extends:user-round)
+  static const IconData user_round_question_mark = IconData(
+    0xe8e5,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -34069,6 +34261,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData wand_sparkles = IconData(
     0xe357,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [wardrobe] icon from the Lucide icon set.
+  ///
+  /// ![wardrobe](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMnYxNCIgLz4KICA8cGF0aCBkPSJNMTYgOWguMDEiIC8+CiAgPHBhdGggZD0iTTIwIDE2SDQiIC8+CiAgPHBhdGggZD0iTTIwIDIyVjRhMiAyIDAgMCAwLTItMkg2YTIgMiAwIDAgMC0yIDJ2MTgiIC8+CiAgPHBhdGggZD0iTTQgMjBoMTYiIC8+CiAgPHBhdGggZD0iTTggOWguMDEiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [wardrobe] icon is a graphical symbol that conveys a specific idea or functionality related to armoire, bedroom, cabinet, closet, clothes, clothing, apparel, cupboard, dresser, drawer, shelves, furniture, storage.
+  /// - It belongs to the categories: home, shopping
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/AJAyanbisi](https://github.com/AJAyanbisi), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData wardrobe = IconData(
+    0xe8e6,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
