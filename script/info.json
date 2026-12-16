@@ -7727,6 +7727,12 @@
     "className": "icon-leafy-green",
     "unicode": "&#58479;"
   },
+  "leather": {
+    "encodedCode": "\\e8e7",
+    "prefix": "icon",
+    "className": "icon-leather",
+    "unicode": "&#59623;"
+  },
   "lectern": {
     "encodedCode": "\\e5e9",
     "prefix": "icon",

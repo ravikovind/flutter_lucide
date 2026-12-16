@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2197** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2198** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -1116,6 +1116,7 @@ All **2197** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `layout-template` | window, webpage, block, section | layout |
 | `leaf` | sustainability, nature, energy, plant, autumn | nature, sustainability |
 | `leafy-green` | salad, lettuce, vegetable, chard, cabbage, bok choy | food-beverage, sustainability |
+| `leather` | animal hide, rawhide, suede, tanning, tannery, material, fabric, upholstery, crafting, offcut, repair, restoration, conditioning, armor, armour | shopping, design, gaming |
 | `lectern` | pulpit, podium, stand | communication, education |
 | `lens` | optics, reflection, camera, photography, focus, effect, shader, post-process, visual, contact lens, glass, magnify, translucent, transparent, orb, bubble, zoom | photography, science, tools |
 | `lens-concave` | concave, lens, optics, light, magnification, curved, focus, refraction, science, physics, eyeglass, telescope, microscope | science, tools |
@@ -2208,4 +2209,4 @@ All **2197** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2197 icons*
+*Total: 2198 icons*

@@ -1,3 +1,15 @@
+# 1.93.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.93.0
+- Total icon count increased from 2,197+ to 2,198+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- leather
+
+---
+
 # 1.92.0
 
 ## Improvements 🚀

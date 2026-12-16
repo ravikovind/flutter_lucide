@@ -17737,6 +17737,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [leather] icon from the Lucide icon set.
+  ///
+  /// ![leather](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTcuOTI0IDQuODUyYTMgMyAwIDAgMS0zLjc1Ni0xLjg3QzEzLjk4NyAyLjQ2IDEzLjU1NCAyIDEzLjAwMiAyaC0yLjAwNGMtLjU1MiAwLS45ODUuNDYtMS4xNjYuOTgyYTMgMyAwIDAgMS0zLjc1NSAxLjg3MWMtLjY0Mi0uMjEtMS40NjMtLjA4Mi0xLjc2NC41MjJsLS42MyAxLjI2Yy0uMjQ2LjQ5NC0uMDM4IDEuMDg3LjM5NiAxLjQyN2E1IDUgMCAwIDEgMCA3Ljg3NWMtLjQzNC4zNC0uNjQyLjkzNC0uMzk2IDEuNDI3bC43OTkgMS41OThjLjMwOS42MTggMS4xNTIuNzQgMS43NzQuNDM4YTQgNCAwIDAgMSA1LjU4NCAyLjQ3OS4xNy4xNyAwIDAgMCAuMzE5IDAgNCA0IDAgMCAxIDUuNTg2LTIuNDc5Yy42MjEuMzAzIDEuNDY0LjE4MSAxLjc3My0uNDM3bC44LTEuNTk4Yy4yNDYtLjQ5My4wMzgtMS4wODctLjM5Ny0xLjQyN2E1IDUgMCAwIDEgMC03Ljg3N2MuNDM1LS4zNC42NDMtLjkzNC4zOTYtMS40MjhsLS42My0xLjI1OWMtLjMwMS0uNjAzLTEuMTIyLS43MzEtMS43NjMtLjUyMiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [leather] icon is a graphical symbol that conveys a specific idea or functionality related to animal hide, rawhide, suede, tanning, tannery, material, fabric, upholstery, crafting, offcut, repair, restoration, conditioning, armor, armour.
+  /// - It belongs to the categories: shopping, design, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData leather = IconData(
+    0xe8e7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [lectern] icon from the Lucide icon set.
   ///
   /// ![lectern](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTNoNGEyIDIgMCAwIDAgMS45MDEtMS4zOGwxLjA1Ny00LjMzM0ExIDEgMCAwIDAgMjEgNkgzYTEgMSAwIDAgMC0uOTU4IDEuMjg3TDMuMSAxMS42MjFBMiAyIDAgMCAwIDUuMDAxIDEzaDQiIC8+CiAgPHBhdGggZD0iTTE1IDIyVjExYTEgMSAwIDAgMC0xLTFoLTRhMSAxIDAgMCAwLTEgMXYxMSIgLz4KICA8cGF0aCBkPSJNMTggMjJINiIgLz4KICA8cGF0aCBkPSJNMTggNlYzYTEgMSAwIDAgMC0xLTFoLTMiIC8+Cjwvc3ZnPgo=)
