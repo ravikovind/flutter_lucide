@@ -2514,7 +2514,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: $extends:banknote
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/joffx](https://github.com/joffx), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/joffx](https://github.com/joffx), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
   static const IconData banknote_arrow_down = IconData(
     0xe64c,
     fontFamily: _fontFamily,
@@ -2530,7 +2530,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: $extends:banknote
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/joffx](https://github.com/joffx), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/joffx](https://github.com/joffx), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
   static const IconData banknote_arrow_up = IconData(
     0xe64d,
     fontFamily: _fontFamily,
@@ -2562,7 +2562,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: $extends:banknote
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/joffx](https://github.com/joffx), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/joffx](https://github.com/joffx), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
   static const IconData banknote_x = IconData(
     0xe64e,
     fontFamily: _fontFamily,
@@ -10354,7 +10354,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: food-beverage
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/briz123](https://github.com/briz123), [https://github.com/ajokt123](https://github.com/ajokt123), [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/briz123](https://github.com/briz123), [https://github.com/ajokt123](https://github.com/ajokt123), [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData cupcake = IconData(
     0xe77d,
     fontFamily: _fontFamily,
@@ -10402,7 +10402,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: buildings, sustainability, navigation
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev)
   static const IconData dam = IconData(
     0xe606,
     fontFamily: _fontFamily,
@@ -10594,7 +10594,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: design, text, arrows, math
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData decimals_arrow_left = IconData(
     0xe65c,
     fontFamily: _fontFamily,
@@ -10610,7 +10610,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: design, text, arrows, math
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData decimals_arrow_right = IconData(
     0xe65d,
     fontFamily: _fontFamily,
@@ -11557,6 +11557,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/Andreto](https://github.com/Andreto), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
   static const IconData egg = IconData(
     0xe25d,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [egg_crack] icon from the Lucide icon set.
+  ///
+  /// ![egg_crack](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTIgMi0uOTAyIDIuNzA3YS41LjUgMCAwIDAgLjEyMS41MTJsMS45MjggMS45MjdhLjUuNSAwIDAgMSAwIC43MDdsLTIuMjkzIDIuMjkzYS41LjUgMCAwIDAgMCAuNzA3TDEyIDEyIiAvPgogIDxwYXRoIGQ9Ik0xMiAyQzggMiA0IDggNCAxNGE4IDggMCAwIDAgMTYgMGMwLTYtNC0xMi04LTEyIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [egg_crack] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:egg, life, chick, poultry, oval, break, fragile, damaged, broken, cooking, recipe, baking, farm, surprise, reveal, reward.
+  /// - It belongs to the categories: food-beverage, animals
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/Andreto](https://github.com/Andreto), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jamiemlaw](https://github.com/jamiemlaw), [https://github.com/rrod497](https://github.com/rrod497)
+  static const IconData egg_crack = IconData(
+    0xe8e8,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -17737,6 +17753,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [leather] icon from the Lucide icon set.
+  ///
+  /// ![leather](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTcuOTI0IDQuODUyYTMgMyAwIDAgMS0zLjc1Ni0xLjg3QzEzLjk4NyAyLjQ2IDEzLjU1NCAyIDEzLjAwMiAyaC0yLjAwNGMtLjU1MiAwLS45ODUuNDYtMS4xNjYuOTgyYTMgMyAwIDAgMS0zLjc1NSAxLjg3MWMtLjY0Mi0uMjEtMS40NjMtLjA4Mi0xLjc2NC41MjJsLS42MyAxLjI2Yy0uMjQ2LjQ5NC0uMDM4IDEuMDg3LjM5NiAxLjQyN2E1IDUgMCAwIDEgMCA3Ljg3NWMtLjQzNC4zNC0uNjQyLjkzNC0uMzk2IDEuNDI3bC43OTkgMS41OThjLjMwOS42MTggMS4xNTIuNzQgMS43NzQuNDM4YTQgNCAwIDAgMSA1LjU4NCAyLjQ3OS4xNy4xNyAwIDAgMCAuMzE5IDAgNCA0IDAgMCAxIDUuNTg2LTIuNDc5Yy42MjEuMzAzIDEuNDY0LjE4MSAxLjc3My0uNDM3bC44LTEuNTk4Yy4yNDYtLjQ5My4wMzgtMS4wODctLjM5Ny0xLjQyN2E1IDUgMCAwIDEgMC03Ljg3N2MuNDM1LS4zNC42NDMtLjkzNC4zOTYtMS40MjhsLS42My0xLjI1OWMtLjMwMS0uNjAzLTEuMTIyLS43MzEtMS43NjMtLjUyMiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [leather] icon is a graphical symbol that conveys a specific idea or functionality related to animal hide, rawhide, suede, tanning, tannery, material, fabric, upholstery, crafting, offcut, repair, restoration, conditioning, armor, armour.
+  /// - It belongs to the categories: shopping, design, gaming
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData leather = IconData(
+    0xe8e7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [lectern] icon from the Lucide icon set.
   ///
   /// ![lectern](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTNoNGEyIDIgMCAwIDAgMS45MDEtMS4zOGwxLjA1Ny00LjMzM0ExIDEgMCAwIDAgMjEgNkgzYTEgMSAwIDAgMC0uOTU4IDEuMjg3TDMuMSAxMS42MjFBMiAyIDAgMCAwIDUuMDAxIDEzaDQiIC8+CiAgPHBhdGggZD0iTTE1IDIyVjExYTEgMSAwIDAgMC0xLTFoLTRhMSAxIDAgMCAwLTEgMXYxMSIgLz4KICA8cGF0aCBkPSJNMTggMjJINiIgLz4KICA8cGF0aCBkPSJNMTggNlYzYTEgMSAwIDAgMC0xLTFoLTMiIC8+Cjwvc3ZnPgo=)
@@ -19186,7 +19218,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: text, development
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData logs = IconData(
     0xe5f4,
     fontFamily: _fontFamily,
@@ -25794,7 +25826,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: $extends:save
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev)
   static const IconData save_off = IconData(
     0xe5f3,
     fontFamily: _fontFamily,
@@ -27346,7 +27378,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: text
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev), [https://github.com/jguddas](https://github.com/jguddas)
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/jguddas](https://github.com/jguddas)
   static const IconData signature = IconData(
     0xe5f2,
     fontFamily: _fontFamily,
@@ -32786,7 +32818,7 @@ abstract final class LucideIcons {
   /// - It belongs to the categories: $extends:truck
   ///
   /// Acknowledgements:
-  /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ahtohbi4](https://github.com/ahtohbi4), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/Andreto](https://github.com/Andreto), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/jordan808](https://github.com/jordan808), [https://github.com/LienMaas](https://github.com/LienMaas), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/AnnaSasDev](https://github.com/AnnaSasDev)
+  /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ahtohbi4](https://github.com/ahtohbi4), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/Andreto](https://github.com/Andreto), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/jordan808](https://github.com/jordan808), [https://github.com/LienMaas](https://github.com/LienMaas), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev)
   static const IconData truck_electric = IconData(
     0xe65f,
     fontFamily: _fontFamily,
