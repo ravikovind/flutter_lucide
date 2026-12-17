@@ -4949,6 +4949,12 @@
     "className": "icon-edit",
     "unicode": "&#57714;"
   },
+  "egg-crack": {
+    "encodedCode": "\\e8e8",
+    "prefix": "icon",
+    "className": "icon-egg-crack",
+    "unicode": "&#59624;"
+  },
   "egg-fried": {
     "encodedCode": "\\e351",
     "prefix": "icon",
@@ -7726,6 +7732,12 @@
     "prefix": "icon",
     "className": "icon-leafy-green",
     "unicode": "&#58479;"
+  },
+  "leather": {
+    "encodedCode": "\\e8e7",
+    "prefix": "icon",
+    "className": "icon-leather",
+    "unicode": "&#59623;"
   },
   "lectern": {
     "encodedCode": "\\e5e9",
