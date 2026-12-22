@@ -7559,6 +7559,18 @@
     "className": "icon-laptop-minimal-check",
     "unicode": "&#58930;"
   },
+  "laptop-minimal-off": {
+    "encodedCode": "\\e8e9",
+    "prefix": "icon",
+    "className": "icon-laptop-minimal-off",
+    "unicode": "&#59625;"
+  },
+  "laptop-minimal-x": {
+    "encodedCode": "\\e8ea",
+    "prefix": "icon",
+    "className": "icon-laptop-minimal-x",
+    "unicode": "&#59626;"
+  },
   "laptop-minimal": {
     "encodedCode": "\\e1d8",
     "prefix": "icon",
@@ -7732,6 +7744,12 @@
     "prefix": "icon",
     "className": "icon-leafy-green",
     "unicode": "&#58479;"
+  },
+  "leather-off": {
+    "encodedCode": "\\e8eb",
+    "prefix": "icon",
+    "className": "icon-leather-off",
+    "unicode": "&#59627;"
   },
   "leather": {
     "encodedCode": "\\e8e7",
@@ -9899,6 +9917,12 @@
     "className": "icon-paperclip",
     "unicode": "&#57645;"
   },
+  "parallelogram": {
+    "encodedCode": "\\e8ec",
+    "prefix": "icon",
+    "className": "icon-parallelogram",
+    "unicode": "&#59628;"
+  },
   "parasol": {
     "encodedCode": "\\e6fd",
     "prefix": "icon",
@@ -11386,6 +11410,12 @@
     "prefix": "icon",
     "className": "icon-search-exclamation-point",
     "unicode": "&#59111;"
+  },
+  "search-plus": {
+    "encodedCode": "\\e8ed",
+    "prefix": "icon",
+    "className": "icon-search-plus",
+    "unicode": "&#59629;"
   },
   "search-slash": {
     "encodedCode": "\\e4ac",

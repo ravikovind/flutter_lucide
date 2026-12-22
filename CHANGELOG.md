@@ -1,3 +1,15 @@
+# 1.95.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.95.0
+- Total icon count increased from 2,199+ to 2,204+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- laptop-minimal-off, laptop-minimal-x, leather-off, parallelogram, search-plus
+
+---
+
 # 1.94.0
 
 ## Improvements 🚀
