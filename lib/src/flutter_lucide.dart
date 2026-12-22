@@ -17369,6 +17369,38 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [laptop_minimal_off] icon from the Lucide icon set.
+  ///
+  /// ![laptop_minimal_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEgNGg4YTIgMiAwIDAgMSAyIDJ2OCIgLz4KICA8cGF0aCBkPSJNMTYgMTZINWEyIDIgMCAwIDEtMi0yVjZhMiAyIDAgMCAxIDEtMS43NDIiIC8+CiAgPHBhdGggZD0ibTIgMiAyMCAyMCIgLz4KICA8cGF0aCBkPSJNMiAyMGgxOCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [laptop_minimal_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:laptop-minimal, $group:off, share, offline, disconnected, stop sharing, sign out, revoke.
+  /// - It belongs to the categories: devices, connectivity
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:laptop-minimal](https://github.com/$extends:laptop-minimal), [https://github.com/AntoninKadrmas](https://github.com/AntoninKadrmas)
+  static const IconData laptop_minimal_off = IconData(
+    0xe8e9,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [laptop_minimal_x] icon from the Lucide icon set.
+  ///
+  /// ![laptop_minimal_x](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTAgOCA0IDQiIC8+CiAgPHBhdGggZD0ibTE0IDgtNCA0IiAvPgogIDxwYXRoIGQ9Ik0yIDIwaDIwIiAvPgogIDxyZWN0IHg9IjMiIHk9IjQiIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgcng9IjIiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [laptop_minimal_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:laptop-minimal, $group:x, stop, disconnected, unsupported, end session, crash.
+  /// - It belongs to the categories: devices
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:laptop-minimal](https://github.com/$extends:laptop-minimal), [https://github.com/AntoninKadrmas](https://github.com/AntoninKadrmas)
+  static const IconData laptop_minimal_x = IconData(
+    0xe8ea,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [laser] icon from the Lucide icon set.
   ///
   /// ![laser](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTMgOCAuOTUtLjk1IiAvPgogIDxwYXRoIGQ9Ik0xMy45NSAxNi45NSAxMyAxNiIgLz4KICA8cGF0aCBkPSJNMjIgMTJoLTkiIC8+CiAgPHBhdGggZD0iTTQgMTJIMiIgLz4KICA8cGF0aCBkPSJNNC4wNSAxNi45NSA1IDE2IiAvPgogIDxwYXRoIGQ9Im01IDgtLjk1LS45NSIgLz4KICA8cGF0aCBkPSJNOSAxMmguMDEiIC8+CiAgPHBhdGggZD0iTTkgMTl2LTIiIC8+CiAgPHBhdGggZD0iTTkgN1Y1IiAvPgo8L3N2Zz4K)
@@ -17765,6 +17797,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData leather = IconData(
     0xe8e7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [leather_off] icon from the Lucide icon set.
+  ///
+  /// ![leather_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTguMDE0IDEyLjM1N2E1IDUgMCAwIDEgMS45MDctNC4yOTZjLjQzNS0uMzQuNjQzLS45MzQuMzk2LTEuNDI4bC0uNjMtMS4yNTljLS4zMDEtLjYwMy0xLjEyMi0uNzMxLTEuNzYzLS41MjJhMyAzIDAgMCAxLTMuNzU2LTEuODdDMTMuOTg3IDIuNDYgMTMuNTU0IDIgMTMuMDAyIDJoLTIuMDA0Yy0uNTUyIDAtLjk4NS40Ni0xLjE2Ni45ODJhMyAzIDAgMCAxLS40MS43ODMiIC8+CiAgPHBhdGggZD0ibTIgMiAyMCAyMCIgLz4KICA8cGF0aCBkPSJNNC44OTcgNC44NjNhMSAxIDAgMCAwLS41ODQuNTEybC0uNjMgMS4yNmMtLjI0Ni40OTQtLjAzOCAxLjA4Ny4zOTYgMS40MjdhNSA1IDAgMCAxIDAgNy44NzVjLS40MzQuMzQtLjY0Mi45MzQtLjM5NiAxLjQyN2wuNzk5IDEuNTk4Yy4zMDkuNjE4IDEuMTUyLjc0IDEuNzc0LjQzOGE0IDQgMCAwIDEgNS41ODQgMi40NzkuMTcuMTcgMCAwIDAgLjMxOSAwIDQgNCAwIDAgMSA1LjU4Ni0yLjQ3OWMuNDk2LjI0MiAxLjEzNC4yMTMgMS41MjgtLjEyNCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [leather_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:leather, $group:off, animal-free, cruelty-free, vegan, vegan leather, faux leather, synthetic leather, imitation leather.
+  /// - It belongs to the categories: $extends:leather
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev)
+  static const IconData leather_off = IconData(
+    0xe8eb,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -22873,6 +22921,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [parallelogram] icon from the Lucide icon set.
+  ///
+  /// ![parallelogram](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjEgM2ExIDEgMCAwIDEgLjk1IDEuMzE0TDE2LjkgMTkuNjI3QTIgMiAwIDAgMSAxNSAyMUgzYTEgMSAwIDAgMS0uOTUtMS4zMTRMNy4xIDQuMzczQTIgMiAwIDAgMSA5IDN6IiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [parallelogram] icon is a graphical symbol that conveys a specific idea or functionality related to shape, quadrilateral, math, skew, shear, slant, oblique, transform, geometry, flowchart, diagram, input, output.
+  /// - It belongs to the categories: math, shapes
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/lt25106](https://github.com/lt25106)
+  static const IconData parallelogram = IconData(
+    0xe8ec,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [parasol] icon from the Lucide icon set.
   ///
   /// ![parasol](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIuNSAxMS4xMzQgMTguMTk2IDIxIiAvPgogIDxwYXRoIGQ9Ik0yMC40MjUgNS4yOTlhMTAgMTAgMCAwIDAtMTYuOTQxIDkuNzhjLjE4My41NjMuODQzLjc3NCAxLjM1NS40NzhMMjAuMTYgNi43MTFjLjUxMi0uMjk2LjY2LS45NzMuMjY0LTEuNDEzIiAvPgogIDxwYXRoIGQ9Ik0yMSAyMUgzIiAvPgo8L3N2Zz4K)
@@ -24078,7 +24142,7 @@ abstract final class LucideIcons {
   /// ![pointer](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjIgMTRhOCA4IDAgMCAxLTggOCIgLz4KICA8cGF0aCBkPSJNMTggMTF2LTFhMiAyIDAgMCAwLTItMiAyIDIgMCAwIDAtMiAyIiAvPgogIDxwYXRoIGQ9Ik0xNCAxMFY5YTIgMiAwIDAgMC0yLTIgMiAyIDAgMCAwLTIgMnYxIiAvPgogIDxwYXRoIGQ9Ik0xMCA5LjVWNGEyIDIgMCAwIDAtMi0yIDIgMiAwIDAgMC0yIDJ2MTAiIC8+CiAgPHBhdGggZD0iTTE4IDExYTIgMiAwIDEgMSA0IDB2M2E4IDggMCAwIDEtOCA4aC0yYy0yLjggMC00LjUtLjg2LTUuOTktMi4zNGwtMy42LTMuNmEyIDIgMCAwIDEgMi44My0yLjgyTDcgMTUiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [pointer] icon is a graphical symbol that conveys a specific idea or functionality related to mouse.
+  /// - The [pointer] icon is a graphical symbol that conveys a specific idea or functionality related to mouse, hand, finger, point, pointing, index finger, tap, touch, click, select.
   /// - It belongs to the categories: cursors
   ///
   /// Acknowledgements:
@@ -26325,6 +26389,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/Veatec22](https://github.com/Veatec22)
   static const IconData search_exclamation_point = IconData(
     0xe6e7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [search_plus] icon from the Lucide icon set.
+  ///
+  /// ![search_plus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgNmg2IiAvPgogIDxwYXRoIGQ9Ik0xOCAzdjYiIC8+CiAgPHBhdGggZD0iTTE4Ljc2NiAxMi45MjZhOCA4IDAgMSAxLTYuNTE5LTkuODI4IiAvPgogIDxwYXRoIGQ9Im0yMSAyMS00LjM0LTQuMzQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [search_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:search, $group:plus, quick add, duplicate, upsert.
+  /// - It belongs to the categories: $extends:search
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:search](https://github.com/$extends:search), [https://github.com/akijakya](https://github.com/akijakya)
+  static const IconData search_plus = IconData(
+    0xe8ed,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );

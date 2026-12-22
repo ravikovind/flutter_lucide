@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2199** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2204** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -1093,6 +1093,8 @@ All **2199** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `laptop` | computer, screen, remote | devices |
 | `laptop-minimal` | $extends:laptop | $extends:laptop |
 | `laptop-minimal-check` | $extends:laptop-minimal, $group:check | $extends:laptop-minimal, notifications |
+| `laptop-minimal-off` | $extends:laptop-minimal, $group:off, share, offline, disconnected, stop sharing, sign out, revoke | devices, connectivity |
+| `laptop-minimal-x` | $extends:laptop-minimal, $group:x, stop, disconnected, unsupported, end session, crash | devices |
 | `laser` | annotation, beam, draw, guide, highlight, pointer, presentation, screen, spotlight, pointer device, projection | tools |
 | `lasso` | select, cursor | design, cursors |
 | `lasso-select` | $extends:lasso | $extends:lasso |
@@ -1118,6 +1120,7 @@ All **2199** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `leaf` | sustainability, nature, energy, plant, autumn | nature, sustainability |
 | `leafy-green` | salad, lettuce, vegetable, chard, cabbage, bok choy | food-beverage, sustainability |
 | `leather` | animal hide, rawhide, suede, tanning, tannery, material, fabric, upholstery, crafting, offcut, repair, restoration, conditioning, armor, armour | shopping, design, gaming |
+| `leather-off` | $extends:leather, $group:off, animal-free, cruelty-free, vegan, vegan leather, faux leather, synthetic leather, imitation leather | $extends:leather |
 | `lectern` | pulpit, podium, stand | communication, education |
 | `lens` | optics, reflection, camera, photography, focus, effect, shader, post-process, visual, contact lens, glass, magnify, translucent, transparent, orb, bubble, zoom | photography, science, tools |
 | `lens-concave` | concave, lens, optics, light, magnification, curved, focus, refraction, science, physics, eyeglass, telescope, microscope | science, tools |
@@ -1437,6 +1440,7 @@ All **2199** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `panels-top-left` | $group:position-top, $group:position-left, menu bar, sidebar, primary, drawers, window, webpage, projects, overview | layout, design, development |
 | `paper-bag` | storage, package, lunch, takeout, eco-friendly, kraft, retail, doggy bag | food-beverage, shopping |
 | `paperclip` | attachment, file | files, mail |
+| `parallelogram` | shape, quadrilateral, math, skew, shear, slant, oblique, transform, geometry, flowchart, diagram, input, output | math, shapes |
 | `parasol` | umbrella, sunshade, beach, shade, sun, protection, cover, canopy, garden, outdoors, resort, travel, vacation, holiday, summer, apparel, accessory, sunbathing, relax, tropical | travel, weather |
 | `parentheses` | code, token, parenthesis, parens, brackets, parameters, arguments, args, input, call, math, formula, function, (, ) | development, math |
 | `park` | nature, green, trees, landscape, rest, walk, leisure, environment, tree, bench, outdoors, recreation | nature, navigation, travel |
@@ -1512,7 +1516,7 @@ All **2199** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `plus` | $group:plus, positive, calculate, toolbar, crosshair, aim, target, scope, sight, reticule, maximum, upgrade | math, development, cursors |
 | `pocket-knife` | swiss army knife, penknife, multi-tool, multitask, blade, cutter, gadget, corkscrew | tools |
 | `podium` | $group:digit, award, stage, winner, celebration, performance, medal, success, achievement, highlight, ranking, winning, place, placing, leaderboard, first, second, third, gold, silver, bronze | sports, gaming |
-| `pointer` | mouse | cursors |
+| `pointer` | mouse, hand, finger, point, pointing, index finger, tap, touch, click, select | cursors |
 | `pointer-off` | $extends:pointer, $group:off | $extends:pointer |
 | `popcorn` | cinema, movies, films, salted, sweet, sugar, candy, snack | food-beverage, multimedia |
 | `popsicle` | ice lolly, ice cream, sweet, food | food-beverage |
@@ -1653,6 +1657,7 @@ All **2199** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `search-check` | $extends:search, $group:check, found | $extends:search |
 | `search-code` | $extends:search, $group:code, grep, chevrons, <> | $extends:search, development |
 | `search-exclamation-point` | $extends:search, $group:exclamation-mark, stop, anomaly | $extends:search |
+| `search-plus` | $extends:search, $group:plus, quick add, duplicate, upsert | $extends:search |
 | `search-slash` | $extends:search, stop, clear, cancel, abort, / | $extends:search |
 | `search-sparkles` | $extends:search, $group:sparkles, semantic | $extends:search, ai |
 | `search-x` | $extends:search, $group:x, stop, 404, not found, page not found | $extends:search |
@@ -2210,4 +2215,4 @@ All **2199** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2199 icons*
+*Total: 2204 icons*
