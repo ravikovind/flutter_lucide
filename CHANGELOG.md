@@ -1,3 +1,15 @@
+# 1.96.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.96.0
+- Total icon count increased from 2,204+ to 2,212+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- badge-off, calendar-day-first, calendar-day-last, calendar-dot, car-plug, car-zap, tag-cog, user-clock
+
+---
+
 # 1.95.0
 
 ## Improvements 🚀

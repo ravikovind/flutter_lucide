@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2204** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2212** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -147,6 +147,7 @@ All **2204** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `badge-info` | $extends:badge, $group:letter, help | letters-digits, account, accessibility, social |
 | `badge-japanese-yen` | $group:currency, discount, offer, sale, voucher, tag, marketing, jpy, ¥ | shopping, finance |
 | `badge-minus` | $extends:badge, $group:minus | social |
+| `badge-off` | $extends:badge, $group:off, unverified, revoked, removed | $extends:badge |
 | `badge-percent` | $extends:badge, $group:percent, sell, selling, promotion, promo | finance, shopping, math |
 | `badge-plus` | $extends:badge, $group:plus | social |
 | `badge-pound-sterling` | discount, offer, sale, voucher, tag, monetization, marketing, finance, financial, exchange, transaction, payment, british, gbp, £ | shopping, finance |
@@ -324,7 +325,10 @@ All **2204** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `calendar-chevrons-right` | $extends:calendar, $group:direction-right, $group:navigation-last, arrow, symbol, pointer, indicator, menu, events | $extends:calendar |
 | `calendar-clock` | $extends:calendar, $group:clock | $extends:calendar |
 | `calendar-cog` | $extends:calendar, $group:cog, events | $extends:calendar |
+| `calendar-day-first` | $extends:calendar, start, beginning, week, weekday, monday, sunday, schedule, range, period | $extends:calendar |
+| `calendar-day-last` | $extends:calendar, end, final, week, weekday, saturday, sunday, deadline, schedule, range, period, last day, month end, billing cycle | $extends:calendar |
 | `calendar-days` | $extends:calendar, week, weekly | $extends:calendar |
+| `calendar-dot` | $extends:calendar, $group:dot, reminder, upcoming, appointment, invitation, schedule, agenda | $extends:calendar, notifications |
 | `calendar-fold` | $extends:calendar, ics | $extends:calendar, files |
 | `calendar-heart` | $extends:calendar, $group:heart, subscribe, valentines day | $extends:calendar |
 | `calendar-minus` | $extends:calendar, $group:minus | $extends:calendar |
@@ -356,7 +360,9 @@ All **2204** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `car` | vehicle, drive, trip, journey | transportation |
 | `car-battery` | battery, automobile, power cell, electric, power, electricity, energy, accumulator, charge, transport, vehicle, car | $extends:car, devices |
 | `car-front` | $extends:car | $extends:car |
+| `car-plug` | $extends:car, electric, ev, hybrid, charging, charge, charger, cable, connector, power, electricity, energy | $extends:car |
 | `car-taxi-front` | $extends:car, cab | $extends:car |
+| `car-zap` | $extends:car, electric, ev, hybrid, charging, charge, battery, power, electricity, energy, sustainability | $extends:car |
 | `caravan` | trailer, tow, camping, campsite, mobile home, holiday, nomadic, wilderness, outdoors | transportation, travel, nature |
 | `card-sim` | cellphone, smartphone, mobile, network, cellular, service, provider, signal, coverage, disk, data, format, storage, flash, digital, contacts, phone book, contractual, circuit board, chip | connectivity, communication, devices |
 | `carets-from-axis-dashed-horizontal` | $group:dashed, triangle, $group:expand, $group:reflect, alignment | arrows, design, photography |
@@ -1970,6 +1976,7 @@ All **2204** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `tablet-smartphone` | $extends:tablet, phone, cellphone, screens, browser, testing | $extends:tablet, design, development |
 | `tablets` | medicine, medication, drug, prescription, pills, pharmacy | medical |
 | `tag` | label, badge, ticket, mark, sell, selling, promotion, promo | account, shopping |
+| `tag-cog` | $extends:tag, $group:cog, pricing, taxonomy, automation | $extends:tag |
 | `tag-plus` | $extends:tag, $group:plus | $extends:tag |
 | `tag-x` | $extends:tag, $group:x | $extends:tag |
 | `tags` | labels, badges, tickets, marks, copy, multiple | account, shopping |
@@ -2087,6 +2094,7 @@ All **2204** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `usb-c-port` | $extends:usb, socket, plug, slot, data, input, output | $extends:usb |
 | `user` | $group:user | account |
 | `user-check` | $extends:user, $group:check, followed, subscribed | $extends:user |
+| `user-clock` | $extends:user-round-clock | $extends:user-round-clock |
 | `user-cog` | $extends:user, $group:cog | $extends:user |
 | `user-exclamation-point` | $extends:user, $group:exclamation-mark, flagged, suspicious, reported, violation, moderation, account issue, review | $extends:user |
 | `user-group` | $extends:user, group, team, community, membership, collaboration, organization, directory, staff, family, ancestry, ancestors, lineage, parents | $extends:user, people, social |
@@ -2215,4 +2223,4 @@ All **2204** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2204 icons*
+*Total: 2212 icons*
