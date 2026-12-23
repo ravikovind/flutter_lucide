@@ -1109,6 +1109,12 @@
     "className": "icon-badge-minus",
     "unicode": "&#58488;"
   },
+  "badge-off": {
+    "encodedCode": "\\e8ee",
+    "prefix": "icon",
+    "className": "icon-badge-off",
+    "unicode": "&#59630;"
+  },
   "badge-percent": {
     "encodedCode": "\\e479",
     "prefix": "icon",
@@ -2273,11 +2279,29 @@
     "className": "icon-calendar-cog",
     "unicode": "&#58861;"
   },
+  "calendar-day-first": {
+    "encodedCode": "\\e8ef",
+    "prefix": "icon",
+    "className": "icon-calendar-day-first",
+    "unicode": "&#59631;"
+  },
+  "calendar-day-last": {
+    "encodedCode": "\\e8f0",
+    "prefix": "icon",
+    "className": "icon-calendar-day-last",
+    "unicode": "&#59632;"
+  },
   "calendar-days": {
     "encodedCode": "\\e2b9",
     "prefix": "icon",
     "className": "icon-calendar-days",
     "unicode": "&#58041;"
+  },
+  "calendar-dot": {
+    "encodedCode": "\\e8f1",
+    "prefix": "icon",
+    "className": "icon-calendar-dot",
+    "unicode": "&#59633;"
   },
   "calendar-fold": {
     "encodedCode": "\\e5b4",
@@ -2471,11 +2495,23 @@
     "className": "icon-car-front",
     "unicode": "&#58621;"
   },
+  "car-plug": {
+    "encodedCode": "\\e8f2",
+    "prefix": "icon",
+    "className": "icon-car-plug",
+    "unicode": "&#59634;"
+  },
   "car-taxi-front": {
     "encodedCode": "\\e4fe",
     "prefix": "icon",
     "className": "icon-car-taxi-front",
     "unicode": "&#58622;"
+  },
+  "car-zap": {
+    "encodedCode": "\\e8f3",
+    "prefix": "icon",
+    "className": "icon-car-zap",
+    "unicode": "&#59635;"
   },
   "car": {
     "encodedCode": "\\e1d5",
@@ -13481,6 +13517,12 @@
     "className": "icon-tablets",
     "unicode": "&#58302;"
   },
+  "tag-cog": {
+    "encodedCode": "\\e8f4",
+    "prefix": "icon",
+    "className": "icon-tag-cog",
+    "unicode": "&#59636;"
+  },
   "tag-plus": {
     "encodedCode": "\\e712",
     "prefix": "icon",
@@ -14314,6 +14356,12 @@
     "prefix": "icon",
     "className": "icon-user-circle",
     "unicode": "&#58465;"
+  },
+  "user-clock": {
+    "encodedCode": "\\e8f5",
+    "prefix": "icon",
+    "className": "icon-user-clock",
+    "unicode": "&#59637;"
   },
   "user-cog-2": {
     "encodedCode": "\\e46a",
