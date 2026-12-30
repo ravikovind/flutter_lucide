@@ -1,3 +1,15 @@
+# 1.97.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.97.0
+- Total icon count increased from 2,212+ to 2,215+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- trash-rotate-ccw, users-plus, users-round-plus
+
+---
+
 # 1.96.0
 
 ## Improvements 🚀
