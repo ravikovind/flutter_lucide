@@ -1,3 +1,15 @@
+# 1.98.0
+
+## Improvements 🚀
+- Updated to Lucide Icons 1.98.0
+- Total icon count increased from 2,215+ to 2,228+ icons
+- Updated `README.md` with the latest information
+
+## New Icons 🎨
+- arrows-out-vertical-in-horizontal, banknote-arrow-bend-up-left, clothes-iron, folder-off, material-roll, material-roll-off, smartphone-music, text-margins, warehouse-arrow-down, warehouse-arrow-up, warehouse-lock, warehouse-opened, warehouse-plug
+
+---
+
 # 1.97.0
 
 ## Improvements 🚀

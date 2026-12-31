@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2215** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2228** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -115,6 +115,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `arrows-from-axis-dashed-vertical` | $group:dashed, $group:expand | arrows, layout |
 | `arrows-from-axis-horizontal` | $group:expand | arrows, layout |
 | `arrows-from-axis-vertical` | $group:expand | arrows, layout |
+| `arrows-out-vertical-in-horizontal` | $group:collapse, $group:expand, $group:enter, $group:exit, router, routing, network, traffic, gateway, inbound, outbound, redirect, forwarding, junction, switch, resize, column, row, panel | arrows, connectivity |
 | `arrows-to-axis-dashed-horizontal` | $group:dashed, $group:collapse | arrows, layout |
 | `arrows-to-axis-dashed-vertical` | $group:dashed, $group:collapse | arrows, layout |
 | `arrows-to-axis-horizontal` | $group:collapse | arrows, layout |
@@ -165,6 +166,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `bandage` | plaster, band-aid, first aid, medical, health, wound, injury, care, treatment, healing, protection, emergency, aid, safety, patch, patient | medical |
 | `bangladeshi-taka` | $group:currency, bdt, ৳, remittance, ecommerce | finance |
 | `banknote` | currency, money, payment, bill, cash, funds, transaction, finance, salary | finance |
+| `banknote-arrow-bend-up-left` | $extends:banknote, $group:direction-up-left, refund, cashback, transfer, reimbursement, reversal, money back | $extends:banknote |
 | `banknote-arrow-down` | $extends:banknote, $group:direction-down, withdraw, expense, out, payout, refund, debit, spending, decrease | $extends:banknote |
 | `banknote-arrow-up` | $extends:banknote, $group:direction-up, deposit, earnings, income, in, credit, prepaid, growth, increase | $extends:banknote |
 | `banknote-check` | $extends:banknote, $group:check, banknote, document, verification, found, paid | $extends:banknote |
@@ -487,7 +489,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `circle-exclamation-point` | $group:exclamation-mark | notifications |
 | `circle-fading-arrow-up` | $group:direction-up, up, upgrade, improve, circle, button | arrows, development |
 | `circle-fading-check` | $group:check, pending, progress, processing, verifying, loading | notifications |
-| `circle-fading-play` | $group:play, short clips, shorts, reels, stories, video, highlights, social media, content, teaser, clip, short form, vertical video | multimedia, social |
+| `circle-fading-play` | $group:play, short clips, shorts, reels, stories, video, highlights, social media, content, teaser, clip, short form, vertical video, live photo, motion photo, moving photo, photo | multimedia, social, photography |
 | `circle-fading-plus` | $group:plus, stories, social media, sharing, content | communication, social |
 | `circle-gauge` | dashboard, dial, meter, speed, pressure, measure, level | transportation, sports, science |
 | `circle-letter-a` | $group:letter, uppercase, grade, rating, accessibility, blood type, audio, ampere, electricity, appearance | letters-digits |
@@ -581,6 +583,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `clock-plus` | $extends:clock, $group:plus | $extends:clock |
 | `clock-x` | $extends:clock, $group:x, expire, expired, expiry, expiration, timeout, timed out, invalid, session, reservation | $extends:clock |
 | `closed-caption` | $group:letter, tv, movie, video, closed captions, subtitles, subhead, transcription, transcribe, dialogue, accessibility | accessibility, multimedia |
+| `clothes-iron` | ironing, flat iron, laundry, press, wrinkles, hotel, hospitality, housekeeping, room service, amenities, accommodation, dry cleaning | home, tools, travel |
 | `cloud` | weather | weather |
 | `cloud-backup` | storage, memory, bytes, servers, backup, time machine, rotate, synchronize, synchronise, refresh, reconnect, transfer, data, security, upload, save, remote, safety | arrows, files |
 | `cloud-check` | $group:check, sync, network, saved, persisted | development |
@@ -877,6 +880,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `folder-lock` | $extends:folder, $group:lock | $extends:folder, security |
 | `folder-minus` | $extends:folder, $group:minus | $extends:folder |
 | `folder-network` | $extends:folder, network, ftp, sftp, file transfer, file transfer protocol, shared folder, file sharing, network drive, network storage, remote, server, nas, smb, nfs | $extends:folder, connectivity, development |
+| `folder-off` | $extends:folder, $group:off, exclude, ignore, ungrouped, unassigned, unfiled | $extends:folder |
 | `folder-open` | $extends:folder | $extends:folder |
 | `folder-open-dot` | $extends:folder-open, $group:dot, root, project, pinned | $extends:folder-open, development |
 | `folder-output` | $extends:folder, $group:exit | $extends:folder |
@@ -1239,14 +1243,14 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `mails` | emails, messages, letters, multiple, mailing list, newsletter, copy | mail |
 | `mango` | fruit, food, tropical, summer, exotic, healthy, ripe, yellow, juice, smoothie, snack, produce | food-beverage |
 | `map` | location, navigation, travel | navigation, travel |
-| `map-minus` | $extends:map, $group:minus, drop | navigation, travel |
+| `map-minus` | $extends:map, $group:minus, drop | $extends:map |
 | `map-pin` | location, waypoint, marker, drop | navigation, travel |
 | `map-pin-check` | $extends:map-pin, $group:check, added | $extends:map-pin |
 | `map-pin-check-inside` | $extends:map-pin-check | $extends:map-pin-check |
 | `map-pin-house` | $extends:map-pin, home, living, building, residence, architecture, address, poi, real estate, property, navigation, destination, geolocation, place, landmark | $extends:map-pin |
 | `map-pin-minus` | $extends:map-pin, $group:minus | $extends:map-pin |
 | `map-pin-minus-inside` | $extends:map-pin-minus | $extends:map-pin-minus |
-| `map-pin-off` | $extends:map-pin, $group:off, remove | navigation, travel |
+| `map-pin-off` | $extends:map-pin, $group:off, remove | $extends:map-pin |
 | `map-pin-pen` | $extends:map-pin, $group:pen | $extends:map-pin |
 | `map-pin-plus` | $extends:map-pin, $group:plus | $extends:map-pin |
 | `map-pin-plus-inside` | $extends:map-pin-plus | $extends:map-pin-plus |
@@ -1254,7 +1258,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `map-pin-x` | $extends:map-pin, $group:x | $extends:map-pin |
 | `map-pin-x-inside` | $extends:map-pin-x | $extends:map-pin-x |
 | `map-pinned` | location, waypoint, marker, drop | navigation, travel |
-| `map-plus` | $extends:map, $group:plus | navigation, travel |
+| `map-plus` | $extends:map, $group:plus | $extends:map |
 | `margin` | margin, design, style, padding, spacing, gap, outer spacing, box model, whitespace, space, offset, alignment, position, layout, css, ui | layout, design |
 | `margin-bottom` | $extends:margin, $group:position-bottom | $extends:margin |
 | `margin-horizontal` | $extends:margin, $group:position-left, $group:position-right | $extends:margin |
@@ -1265,6 +1269,8 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `mars` | gender, sex, male, masculine, man, boy | medical, people |
 | `mars-stroke` | gender, androgyne, transgender | $extends:mars |
 | `martini` | cocktail, alcohol, beverage, bar, drink, glass, spirit, party, celebration, mixer | food-beverage |
+| `material-roll` | fabric, textile, textiles, cloth, bolt, yardage, sewing, tailoring, upholstery, drapery, inventory, stock, supply, vinyl, carpet, flooring, wallpaper, leather, foil, media | design, shopping |
+| `material-roll-off` | $extends:material-roll, $group:off, non-textile, fiber-free | $extends:material-roll |
 | `maximize` | fullscreen, $group:expand, dashed | layout, design |
 | `maximize-2` | $extends:maximize, arrows | $extends:maximize, arrows |
 | `medal` | prize, sports, winner, trophy, award, achievement | sports, gaming |
@@ -1437,10 +1443,10 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `panel-right-dashed` | $extends:panel-right, $group:dashed, show, reveal, padding, margin, guide, layout, bleed | $extends:panel-right |
 | `panel-right-open` | $extends:panel-right, $group:direction-left, show, reveal, chevron, left, < | $extends:panel-right |
 | `panel-top` | $group:position-top, drawer, browser, webpage | layout |
-| `panel-top-bottom-dashed` | $extends:panel-top, $group:position-bottom, $group:dashed, sidebar, primary, show, reveal, padding, margin, guide, layout, horizontal, bleed | layout |
-| `panel-top-close` | $extends:panel-top, $group:direction-up, menu bar, hide, chevron, up | layout |
-| `panel-top-dashed` | $extends:panel-top, $group:dashed, menu bar, show, reveal, padding, margin, guide, layout, bleed | layout |
-| `panel-top-open` | $extends:panel-top, $group:direction-down, menu bar, show, reveal, chevron, down | layout |
+| `panel-top-bottom-dashed` | $extends:panel-top, $group:position-bottom, $group:dashed, sidebar, primary, show, reveal, padding, margin, guide, layout, horizontal, bleed | $extends:panel-top |
+| `panel-top-close` | $extends:panel-top, $group:direction-up, menu bar, hide, chevron, up | $extends:panel-top |
+| `panel-top-dashed` | $extends:panel-top, $group:dashed, menu bar, show, reveal, padding, margin, guide, layout, bleed | $extends:panel-top |
+| `panel-top-open` | $extends:panel-top, $group:direction-down, menu bar, show, reveal, chevron, down | $extends:panel-top |
 | `panels-left-bottom` | $group:position-bottom, $group:position-left, drawers, sidebar, primary | layout |
 | `panels-right-bottom` | $group:position-bottom, $group:position-right, drawers, sidebar, secondary | layout |
 | `panels-top-left` | $group:position-top, $group:position-left, menu bar, sidebar, primary, drawers, window, webpage, projects, overview | layout, design, development |
@@ -1503,7 +1509,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `pill` | medicine, medication, drug, prescription, tablet, pharmacy, sick, illness | medical |
 | `pill-bottle` | $extends:pill, supplement, vitamin, capsule, jar, container, healthcare, pharmaceutical | $extends:pill |
 | `pin` | save, map, lock, fix | navigation |
-| `pin-off` | $extends:pin, $group:off, unpin, unlock, unfix, unsave, remove | navigation |
+| `pin-off` | $extends:pin, $group:off, unpin, unlock, unfix, unsave, remove | $extends:pin |
 | `pipette` | eye dropper, color picker, lab, chemistry | design, science |
 | `pizza` | pie, quiche, food | food-beverage |
 | `plane` | plane, trip, airplane | transportation, travel, navigation |
@@ -1744,6 +1750,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `sliders-vertical` | settings, controls | account |
 | `smartphone` | phone, cellphone, device, mobile, screen, display, touchscreen, portable, responsive | devices |
 | `smartphone-charging` | $extends:smartphone, power | $extends:smartphone |
+| `smartphone-music` | $extends:smartphone, music, audio, sound, track, song, player, playback, streaming, media, playlist, ringtone, melody, audio player, listening, music app | $extends:smartphone, multimedia, communication |
 | `smartphone-nfc` | $extends:smartphone, contactless, payment, near-field communication | finance, devices, connectivity |
 | `smartphone-user-round` | $extends:smartphone, $group:user, avatar, owner, authentication | account, devices, people |
 | `snail` | animal, insect, slow, speed, delicacy, spiral | animals, food-beverage |
@@ -2005,6 +2012,7 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `text-cursor` | select, caret, type, typing, write, writing, edit, insert, input, textarea | text, cursors |
 | `text-cursor-input` | select | text, layout |
 | `text-initial` | $group:letter, $group:text, drop cap, format, letter, font size | text |
+| `text-margins` | text, margins, margin, column, width, bounds, gutter, indent, paragraph, measure, readable, typography, guides, layout | text, layout |
 | `text-pen` | $group:pen, $group:text, quick, autosave, prompt, scratch, authoring | text, development |
 | `text-quote` | $group:text, blockquote, quotation, indent, reply, response | text |
 | `text-search` | $group:search, data, copy, txt, pdf, document | text |
@@ -2169,6 +2177,11 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `wand-sparkles` | $extends:wand | $extends:wand, ai |
 | `wardrobe` | armoire, bedroom, cabinet, closet, clothes, clothing, apparel, cupboard, dresser, drawer, shelves, furniture, storage | home, shopping |
 | `warehouse` | storage, storehouse, depot, depository, repository, stockroom, logistics, building | buildings, navigation, logistics |
+| `warehouse-arrow-down` | $extends:warehouse, $group:direction-down, close, lower, download, garage door, loading dock, inbound, receiving, inventory | $extends:warehouse, home |
+| `warehouse-arrow-up` | $extends:warehouse, $group:direction-up, open, raise, upload, garage door, loading dock, data ingestion, ingest, shutter door, roll-up door | $extends:warehouse, home |
+| `warehouse-lock` | $extends:warehouse, $group:lock, garage door, access control, inventory, secure storage | $extends:warehouse, home, security |
+| `warehouse-opened` | $extends:warehouse, open, garage door, loading dock, entrance, accessible, loading bay, bay door, roll-up door | $extends:warehouse, home |
+| `warehouse-plug` | $extends:warehouse, autarky, energy, electricity, power, charger, garage, integration, data warehouse, socket, outlet, electrical, charging, electric vehicle | $extends:warehouse, home, sustainability |
 | `warehouse-waves` | $extends:warehouse, lakehouse, lake warehouse, data lake, data warehouse, data platform, analytics, big data, water, lake | development, buildings |
 | `washing-machine` | tumble dryer, amenities, electronics, cycle, clothes, rinse, spin, drum | home, devices, travel |
 | `watch` | $group:clock | time |
@@ -2226,4 +2239,4 @@ All **2215** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2215 icons*
+*Total: 2228 icons*

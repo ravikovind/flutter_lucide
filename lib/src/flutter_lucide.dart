@@ -1721,6 +1721,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [arrows_out_vertical_in_horizontal] icon from the Lucide icon set.
+  ///
+  /// ![arrows_out_vertical_in_horizontal](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAxMmg2IiAvPgogIDxwYXRoIGQ9Ik0yMiAxMmgtNiIgLz4KICA8cGF0aCBkPSJNMTIgOFYyIiAvPgogIDxwYXRoIGQ9Ik0xMiAxNnY2IiAvPgogIDxwYXRoIGQ9Im0xOSA5LTMgMyAzIDMiIC8+CiAgPHBhdGggZD0ibTUgMTUgMy0zLTMtMyIgLz4KICA8cGF0aCBkPSJtOSA1IDMtMyAzIDMiIC8+CiAgPHBhdGggZD0ibTE1IDE5LTMgMy0zLTMiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [arrows_out_vertical_in_horizontal] icon is a graphical symbol that conveys a specific idea or functionality related to $group:collapse, $group:expand, $group:enter, $group:exit, router, routing, network, traffic, gateway, inbound, outbound, redirect, forwarding, junction, switch, resize, column, row, panel.
+  /// - It belongs to the categories: arrows, connectivity
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/Carl-Lambert](https://github.com/Carl-Lambert)
+  static const IconData arrows_out_vertical_in_horizontal = IconData(
+    0xe8f9,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [arrows_to_axis_dashed_horizontal] icon from the Lucide icon set.
   ///
   /// ![arrows_to_axis_dashed_horizontal](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMTJIOCIgLz4KICA8cGF0aCBkPSJNMTIgMjJ2LTYiIC8+CiAgPHBhdGggZD0iTTEyIDhWMiIgLz4KICA8cGF0aCBkPSJtMTUgMTktMy0zLTMgMyIgLz4KICA8cGF0aCBkPSJtMTUgNS0zIDMtMy0zIiAvPgogIDxwYXRoIGQ9Ik0xNiAxMmgtMiIgLz4KICA8cGF0aCBkPSJNMjIgMTJoLTIiIC8+CiAgPHBhdGggZD0iTTQgMTJIMiIgLz4KPC9zdmc+Cg==)
@@ -2517,6 +2533,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu)
   static const IconData banknote = IconData(
     0xe052,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [banknote_arrow_bend_up_left] icon from the Lucide icon set.
+  ///
+  /// ![banknote_arrow_bend_up_left](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMThINGEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDItMmgxNmEyIDIgMCAwIDEgMiAydjciIC8+CiAgPHBhdGggZD0ibTE3IDIyLTMtMyAzLTMiIC8+CiAgPHBhdGggZD0iTTE4IDEyaC4wMSIgLz4KICA8cGF0aCBkPSJNMjIgMjJ2LTFhMiAyIDAgMCAwLTItMmgtNiIgLz4KICA8cGF0aCBkPSJNNiAxMmguMDEiIC8+CiAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [banknote_arrow_bend_up_left] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:banknote, $group:direction-up-left, refund, cashback, transfer, reimbursement, reversal, money back.
+  /// - It belongs to the categories: $extends:banknote
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/kamaslau](https://github.com/kamaslau)
+  static const IconData banknote_arrow_bend_up_left = IconData(
+    0xe8fa,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -7678,8 +7710,8 @@ abstract final class LucideIcons {
   /// ![circle_fading_play](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMmExMCAxMCAwIDAgMSA3LjM4IDE2Ljc1IiAvPgogIDxwYXRoIGQ9Ik05IDkuMDAzYTEgMSAwIDAgMSAxLjUxNy0uODU5bDQuOTk3IDIuOTk3YTEgMSAwIDAgMSAwIDEuNzE4bC00Ljk5NyAyLjk5N0ExIDEgMCAwIDEgOSAxNC45OTZ6IiAvPgogIDxwYXRoIGQ9Ik0yLjUgOC44NzVhMTAgMTAgMCAwIDAtLjUgMyIgLz4KICA8cGF0aCBkPSJNMi44MyAxNmExMCAxMCAwIDAgMCAyLjQzIDMuNCIgLz4KICA8cGF0aCBkPSJNNC42MzYgNS4yMzVhMTAgMTAgMCAwIDEgLjg5MS0uODU3IiAvPgogIDxwYXRoIGQ9Ik04LjY0NCAyMS40MmExMCAxMCAwIDAgMCA3LjYzMS0uMzgiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [circle_fading_play] icon is a graphical symbol that conveys a specific idea or functionality related to $group:play, short clips, shorts, reels, stories, video, highlights, social media, content, teaser, clip, short form, vertical video.
-  /// - It belongs to the categories: multimedia, social
+  /// - The [circle_fading_play] icon is a graphical symbol that conveys a specific idea or functionality related to $group:play, short clips, shorts, reels, stories, video, highlights, social media, content, teaser, clip, short form, vertical video, live photo, motion photo, moving photo, photo.
+  /// - It belongs to the categories: multimedia, social, photography
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/tatianatsiguleva](https://github.com/tatianatsiguleva), [https://github.com/jordan808](https://github.com/jordan808), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -9173,6 +9205,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/UsamaKhan](https://github.com/UsamaKhan)
   static const IconData closed_caption = IconData(
     0xe68a,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [clothes_iron] icon from the Lucide icon set.
+  ///
+  /// ![clothes_iron](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMTBoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xMCAxNGguMDEiIC8+CiAgPHBhdGggZD0iTTE0IDE2YTIgMiAwIDAgMS0yIDJINGEyIDIgMCAwIDEtMi0ydi01YzAtNiA1LTkgNi05czYgMyA2IDl6IiAvPgogIDxwYXRoIGQ9Ik0yMiAxN1Y4YTIgMiAwIDAgMC00IDB2MTBhMiAyIDAgMCAxLTIgMmgtMyIgLz4KICA8cGF0aCBkPSJNMyAxOHYzYTEgMSAwIDAgMCAxIDFoOGExIDEgMCAwIDAgMS0xdi0zIiAvPgogIDxwYXRoIGQ9Ik02IDEwaC4wMSIgLz4KICA8cGF0aCBkPSJNNiAxNGguMDEiIC8+CiAgPHBhdGggZD0iTTggN2guMDEiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [clothes_iron] icon is a graphical symbol that conveys a specific idea or functionality related to ironing, flat iron, laundry, press, wrinkles, hotel, hospitality, housekeeping, room service, amenities, accommodation, dry cleaning.
+  /// - It belongs to the categories: home, tools, travel
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ithril-dev](https://github.com/ithril-dev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/danielbayley](https://github.com/danielbayley)
+  static const IconData clothes_iron = IconData(
+    0xe8fb,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -13909,6 +13957,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/$extends:folder](https://github.com/$extends:folder)
   static const IconData folder_network = IconData(
     0xe87e,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [folder_off] icon from the Lucide icon set.
+  ///
+  /// ![folder_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMiAyIDIwIDIwIiAvPgogIDxwYXRoIGQ9Ik0yIDcuNjU2VjE4YTIgMiAwIDAgMCAyIDJoMTAuMzQ0IiAvPgogIDxwYXRoIGQ9Ik0zLjE3NyAzLjE3N0EyIDIgMCAwIDEgNCAzaDMuOTNhMiAyIDAgMCAxIDEuNjcuOWwuODEgMS4yYTIgMiAwIDAgMCAxLjY5LjlIMjBhMiAyIDAgMCAxIDIgMnYxMGEyIDIgMCAwIDEtMiAyIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [folder_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, $group:off, exclude, ignore, ungrouped, unassigned, unfiled.
+  /// - It belongs to the categories: $extends:folder
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:folder](https://github.com/$extends:folder), [https://github.com/cr7pt0gr4ph7](https://github.com/cr7pt0gr4ph7)
+  static const IconData folder_off = IconData(
+    0xe8fc,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -19711,7 +19775,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [map_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:map, $group:minus, drop.
-  /// - It belongs to the categories: navigation, travel
+  /// - It belongs to the categories: $extends:map
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/MarianoFranzese](https://github.com/MarianoFranzese), [https://github.com/jguddas](https://github.com/jguddas)
@@ -19823,7 +19887,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [map_pin_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:map-pin, $group:off, remove.
-  /// - It belongs to the categories: navigation, travel
+  /// - It belongs to the categories: $extends:map-pin
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -19951,7 +20015,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [map_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:map, $group:plus.
-  /// - It belongs to the categories: navigation, travel
+  /// - It belongs to the categories: $extends:map
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/Seanw265](https://github.com/Seanw265)
@@ -20117,6 +20181,38 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
   static const IconData martini = IconData(
     0xe2e3,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [material_roll] icon from the Lucide icon set.
+  ///
+  /// ![material_roll](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjAgMTJjLTIuMiAwLTQgMi4yLTQgNXYyYTEgMSAwIDAgMS0xIDFIM2ExIDEgMCAwIDEtMS0xdi0yYzAtMi44IDEuOC01IDQtNXoiIC8+CiAgPHBhdGggZD0iTTIwIDRINmEyIDQgMCAwIDAgMCA4IiAvPgogIDxlbGxpcHNlIGN4PSIyMCIgY3k9IjgiIHJ4PSIyIiByeT0iNCIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [material_roll] icon is a graphical symbol that conveys a specific idea or functionality related to fabric, textile, textiles, cloth, bolt, yardage, sewing, tailoring, upholstery, drapery, inventory, stock, supply, vinyl, carpet, flooring, wallpaper, leather, foil, media.
+  /// - It belongs to the categories: design, shopping
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData material_roll = IconData(
+    0xe8fe,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [material_roll_off] icon from the Lucide icon set.
+  ///
+  /// ![material_roll_off](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYuMDY3IDE2LjA3M0E2LjQgNi40IDAgMCAwIDE2IDE3djJhMSAxIDAgMCAxLTEgMUgzYTEgMSAwIDAgMS0xLTF2LTJjMC0yLjggMS44LTUgNC01YTIgNCAwIDAgMS0xLjItNy4yIiAvPgogIDxwYXRoIGQ9Ik0xNy42NTcgMTJIMjBhMiA0IDAgMCAxLTItNCAyIDQgMCAwIDEgMi00IDIgNCAwIDAgMSAyIDQgMiA0IDAgMCAxLTIgNCAzLjM3IDMuMzcgMCAwIDAtMS44MDguNTM0IiAvPgogIDxwYXRoIGQ9Im0yIDIgMjAgMjAiIC8+CiAgPHBhdGggZD0iTTIwIDRIOS42NTciIC8+CiAgPHBhdGggZD0iTTYgMTJoNiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [material_roll_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:material-roll, $group:off, non-textile, fiber-free.
+  /// - It belongs to the categories: $extends:material-roll
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/ScarletBytesDev](https://github.com/ScarletBytesDev), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
+  static const IconData material_roll_off = IconData(
+    0xe8fd,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -22879,7 +22975,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [panel_top_bottom_dashed] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:panel-top, $group:position-bottom, $group:dashed, sidebar, primary, show, reveal, padding, margin, guide, layout, horizontal, bleed.
-  /// - It belongs to the categories: layout
+  /// - It belongs to the categories: $extends:panel-top
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/irvineacosta](https://github.com/irvineacosta), [https://github.com/jguddas](https://github.com/jguddas)
@@ -22895,7 +22991,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [panel_top_close] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:panel-top, $group:direction-up, menu bar, hide, chevron, up.
-  /// - It belongs to the categories: layout
+  /// - It belongs to the categories: $extends:panel-top
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -22911,7 +23007,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [panel_top_dashed] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:panel-top, $group:dashed, menu bar, show, reveal, padding, margin, guide, layout, bleed.
-  /// - It belongs to the categories: layout
+  /// - It belongs to the categories: $extends:panel-top
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/irvineacosta](https://github.com/irvineacosta)
@@ -22927,7 +23023,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [panel_top_open] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:panel-top, $group:direction-down, menu bar, show, reveal, chevron, down.
-  /// - It belongs to the categories: layout
+  /// - It belongs to the categories: $extends:panel-top
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -23935,7 +24031,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [pin_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:pin, $group:off, unpin, unlock, unfix, unsave, remove.
-  /// - It belongs to the categories: navigation
+  /// - It belongs to the categories: $extends:pin
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -27781,6 +27877,22 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/ericfennis](https://github.com/ericfennis)
   static const IconData smartphone_charging = IconData(
     0xe22e,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [smartphone_music] icon from the Lucide icon set.
+  ///
+  /// ![smartphone_music](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMThoLjAxIiAvPgogIDxwYXRoIGQ9Ik0xMC4zNyAyMkg2YTIgMiAwIDAgMS0yLTJWNGEyIDIgMCAwIDEgMi0yaDhhMiAyIDAgMCAxIDIgMnY1LjU1IiAvPgogIDxwYXRoIGQ9Ik0xOCAyMHYtN2wzIDEuNDc0IiAvPgogIDxjaXJjbGUgY3g9IjE2IiBjeT0iMjAiIHI9IjIiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [smartphone_music] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:smartphone, music, audio, sound, track, song, player, playback, streaming, media, playlist, ringtone, melody, audio player, listening, music app.
+  /// - It belongs to the categories: $extends:smartphone, multimedia, communication
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ALADETAN-IFE](https://github.com/ALADETAN-IFE)
+  static const IconData smartphone_music = IconData(
+    0xe8ff,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
@@ -31961,6 +32073,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [text_margins] icon from the Lucide icon set.
+  ///
+  /// ![text_margins](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMyAzdjE4IiAvPgogIDxwYXRoIGQ9Ik0yMSAzdjE4IiAvPgogIDxwYXRoIGQ9Ik03IDhoOCIgLz4KICA8cGF0aCBkPSJNNyAxMmgxMCIgLz4KICA8cGF0aCBkPSJNNyAxNmg2IiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [text_margins] icon is a graphical symbol that conveys a specific idea or functionality related to text, margins, margin, column, width, bounds, gutter, indent, paragraph, measure, readable, typography, guides, layout.
+  /// - It belongs to the categories: text, layout
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:square-text](https://github.com/$extends:square-text)
+  static const IconData text_margins = IconData(
+    0xe900,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [text_pen] icon from the Lucide icon set.
   ///
   /// ![text_pen](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIgMTJIMyIgLz4KICA8cGF0aCBkPSJNMjEgNUgzIiAvPgogIDxwYXRoIGQ9Ik0yMS4zNzcgMTQuNjI2YTEgMSAwIDEgMC0zLjAwNC0zLjAwNGwtNS4wMSA1LjAxMmEyIDIgMCAwIDAtLjUwNi44NTRsLS44MzcgMi44N2EuNS41IDAgMCAwIC42Mi42MmwyLjg3LS44MzdhMiAyIDAgMCAwIC44NTQtLjUwNnoiIC8+CiAgPHBhdGggZD0iTTggMTlIMyIgLz4KPC9zdmc+Cg==)
@@ -34581,6 +34709,86 @@ abstract final class LucideIcons {
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData warehouse = IconData(
     0xe3e6,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [warehouse_arrow_down] icon from the Lucide icon set.
+  ///
+  /// ![warehouse_arrow_down](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTYgMTggMyAzIDMtMyIgLz4KICA8cGF0aCBkPSJNMTkgMTV2NiIgLz4KICA8cGF0aCBkPSJNMjIgMTIuMzQ0VjhhMiAyIDAgMCAwLTEuMTMzLTEuODAzbC03Ljk0OC0zLjk3NGEyIDIgMCAwIDAtMS44MzcgMGwtNy45NSAzLjk3NEEyIDIgMCAwIDAgMiA4djExYTIgMiAwIDAgMCAyIDJoOS4zNTUiIC8+CiAgPHBhdGggZD0iTTYgMTNoOS41MzYiIC8+CiAgPHBhdGggZD0iTTYgMTdoNi4xMjYiIC8+CiAgPHBhdGggZD0iTTYgMjFWMTBhMSAxIDAgMCAxIDEtMWgxMGExIDEgMCAwIDEgMSAxdjEuMTI2IiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [warehouse_arrow_down] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:warehouse, $group:direction-down, close, lower, download, garage door, loading dock, inbound, receiving, inventory.
+  /// - It belongs to the categories: $extends:warehouse, home
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/guibi-dev](https://github.com/guibi-dev)
+  static const IconData warehouse_arrow_down = IconData(
+    0xe901,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [warehouse_arrow_up] icon from the Lucide icon set.
+  ///
+  /// ![warehouse_arrow_up](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTYgMTggMy0zIDMgMyIgLz4KICA8cGF0aCBkPSJNMTkgMjF2LTYiIC8+CiAgPHBhdGggZD0iTTIyIDEyLjM0NFY4YTIgMiAwIDAgMC0xLjEzMy0xLjgwM2wtNy45NDgtMy45NzRhMiAyIDAgMCAwLTEuODM3IDBsLTcuOTUgMy45NzRBMiAyIDAgMCAwIDIgOHYxMWEyIDIgMCAwIDAgMiAyaDkuMzU1IiAvPgogIDxwYXRoIGQ9Ik02IDEzaDkuMzQzIiAvPgogIDxwYXRoIGQ9Ik02IDE3aDYuMTI2IiAvPgogIDxwYXRoIGQ9Ik02IDIxVjEwYTEgMSAwIDAgMSAxLTFoMTBhMSAxIDAgMCAxIDEgMXYxLjEyNiIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [warehouse_arrow_up] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:warehouse, $group:direction-up, open, raise, upload, garage door, loading dock, data ingestion, ingest, shutter door, roll-up door.
+  /// - It belongs to the categories: $extends:warehouse, home
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/guibi-dev](https://github.com/guibi-dev)
+  static const IconData warehouse_arrow_up = IconData(
+    0xe902,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [warehouse_lock] icon from the Lucide icon set.
+  ///
+  /// ![warehouse_lock](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQuNjg0IDlIN2ExIDEgMCAwIDAtMSAxdjExIiAvPgogIDxwYXRoIGQ9Ik0yMCAxNnYtMmEyIDIgMCAwIDAtNCAwdjIiIC8+CiAgPHBhdGggZD0iTTIyIDkuNTI5di0xLjUzYTIgMiAwIDAgMC0xLjEzMy0xLjgwMmwtNy45NDgtMy45NzRhMiAyIDAgMCAwLTEuODM3IDBsLTcuOTUgMy45NzRBMiAyIDAgMCAwIDIgOHYxMWEyIDIgMCAwIDAgMiAyaDYuMSIgLz4KICA8cGF0aCBkPSJNNiAxM2g2LjAwMSIgLz4KICA8cGF0aCBkPSJNNiAxN2g0IiAvPgogIDxyZWN0IHg9IjE0IiB5PSIxNiIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMSIgLz4KPC9zdmc+Cg==)
+  ///
+  /// Description:
+  /// - The [warehouse_lock] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:warehouse, $group:lock, garage door, access control, inventory, secure storage.
+  /// - It belongs to the categories: $extends:warehouse, home, security
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/guibi-dev](https://github.com/guibi-dev)
+  static const IconData warehouse_lock = IconData(
+    0xe903,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [warehouse_opened] icon from the Lucide icon set.
+  ///
+  /// ![warehouse_opened](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTggMjFWMTBhMSAxIDAgMCAwLTEtMUg3YTEgMSAwIDAgMC0xIDF2MTEiIC8+CiAgPHBhdGggZD0iTTIyIDE5YTIgMiAwIDAgMS0yIDJINGEyIDIgMCAwIDEtMi0yVjhhMiAyIDAgMCAxIDEuMTMyLTEuODAzbDcuOTUtMy45NzRhMiAyIDAgMCAxIDEuODM3IDBsNy45NDggMy45NzRBMiAyIDAgMCAxIDIyIDh6IiAvPgogIDxwYXRoIGQ9Ik02IDEzaDEyIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [warehouse_opened] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:warehouse, open, garage door, loading dock, entrance, accessible, loading bay, bay door, roll-up door.
+  /// - It belongs to the categories: $extends:warehouse, home
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/guibi-dev](https://github.com/guibi-dev)
+  static const IconData warehouse_opened = IconData(
+    0xe904,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [warehouse_plug] icon from the Lucide icon set.
+  ///
+  /// ![warehouse_plug](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMuMzU1IDlIN2ExIDEgMCAwIDAtMSAxdjExIiAvPgogIDxwYXRoIGQ9Ik0xNiAxNXYtMyIgLz4KICA8cGF0aCBkPSJNMTggMjB2MiIgLz4KICA8cGF0aCBkPSJNMjAgMTV2LTMiIC8+CiAgPHBhdGggZD0iTTIwIDIwYTIgMiAwIDAgMCAyLTJ2LTJhMSAxIDAgMCAwLTEtMWgtNmExIDEgMCAwIDAtMSAxdjJhMiAyIDAgMCAwIDIgMnoiIC8+CiAgPHBhdGggZD0iTTIyLjAwMyA4LjUzNyAyMiA4YTIgMiAwIDAgMC0xLjEzMy0xLjgwM2wtNy45NDgtMy45NzRhMiAyIDAgMCAwLTEuODM3IDBsLTcuOTUgMy45NzRBMiAyIDAgMCAwIDIgOHYxMWEyIDIgMCAwIDAgMiAyaDYuODA0IiAvPgogIDxwYXRoIGQ9Ik02IDEzaDUuMDAxIiAvPgogIDxwYXRoIGQ9Ik02IDE3aDQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [warehouse_plug] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:warehouse, autarky, energy, electricity, power, charger, garage, integration, data warehouse, socket, outlet, electrical, charging, electric vehicle.
+  /// - It belongs to the categories: $extends:warehouse, home, sustainability
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/guibi-dev](https://github.com/guibi-dev)
+  static const IconData warehouse_plug = IconData(
+    0xe905,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );
