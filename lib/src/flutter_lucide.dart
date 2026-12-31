@@ -12334,7 +12334,7 @@ abstract final class LucideIcons {
   /// ![file_archive](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMuNjU5IDIySDE4YTIgMiAwIDAgMCAyLTJWOGEyLjQgMi40IDAgMCAwLS43MDYtMS43MDZsLTMuNTg4LTMuNTg4QTIuNCAyLjQgMCAwIDAgMTQgMkg2YTIgMiAwIDAgMC0yIDJ2MTEuNSIgLz4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJNOCAxMnYtMSIgLz4KICA8cGF0aCBkPSJNOCAxOHYtMiIgLz4KICA8cGF0aCBkPSJNOCA3VjYiIC8+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjIwIiByPSIyIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [file_archive] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, zip, package, archive.
+  /// - The [file_archive] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:archive.
   /// - It belongs to the categories: $extends:file
   ///
   /// Acknowledgements:
@@ -12542,7 +12542,7 @@ abstract final class LucideIcons {
   /// ![file_code](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIgLz4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJNMTAgMTIuNSA4IDE1bDIgMi41IiAvPgogIDxwYXRoIGQ9Im0xNCAxMi41IDIgMi41LTIgMi41IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [file_code] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:code, script, gist, html, xml, property list, plist.
+  /// - The [file_code] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:code, script, gist, html, xml, property list, plist, source.
   /// - It belongs to the categories: $extends:file, development
   ///
   /// Acknowledgements:
@@ -12558,7 +12558,7 @@ abstract final class LucideIcons {
   /// ![file_code_corner](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNCAxMi4xNVY0YTIgMiAwIDAgMSAyLTJoOGEyLjQgMi40IDAgMCAxIDEuNzA2LjcwNmwzLjU4OCAzLjU4OEEyLjQgMi40IDAgMCAxIDIwIDh2MTJhMiAyIDAgMCAxLTIgMmgtMy4zNSIgLz4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJtNSAxNi0zIDMgMyAzIiAvPgogIDxwYXRoIGQ9Im05IDIyIDMtMy0zLTMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [file_code_corner] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-code, $extends:code.
+  /// - The [file_code_corner] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-code.
   /// - It belongs to the categories: $extends:file-code
   ///
   /// Acknowledgements:
@@ -12718,7 +12718,7 @@ abstract final class LucideIcons {
   /// ![file_input](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJNNCAxMVY0YTIgMiAwIDAgMSAyLTJoOGEyLjQgMi40IDAgMCAxIDEuNzA2LjcwNmwzLjU4OCAzLjU4OEEyLjQgMi40IDAgMCAxIDIwIDh2MTJhMiAyIDAgMCAxLTIgMkg2YTIgMiAwIDAgMS0yLTJ2LTEiIC8+CiAgPHBhdGggZD0iTTQgMTVoOCIgLz4KICA8cGF0aCBkPSJtOSAxOCAzLTMtMy0zIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [file_input] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file.
+  /// - The [file_input] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:enter.
   /// - It belongs to the categories: $extends:file
   ///
   /// Acknowledgements:
@@ -12814,7 +12814,7 @@ abstract final class LucideIcons {
   /// ![file_output](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJNNCA5LjM0NFY0YTIgMiAwIDAgMSAyLTJoOGEyLjQgMi40IDAgMCAxIDEuNzA2LjcwNmwzLjU4OCAzLjU4OEEyLjQgMi40IDAgMCAxIDIwIDh2MTJhMiAyIDAgMCAxLTIgMkg2YTIgMiAwIDAgMS0xLjgyMS0xLjE3MiIgLz4KICA8cGF0aCBkPSJtNyAxMi0zIDMiIC8+CiAgPHBhdGggZD0ibTcgMTgtMy0zaDgiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [file_output] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file.
+  /// - The [file_output] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:exit.
   /// - It belongs to the categories: $extends:file
   ///
   /// Acknowledgements:
@@ -12846,7 +12846,7 @@ abstract final class LucideIcons {
   /// ![file_pen_line](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQuMzY0IDEzLjYzNGEyIDIgMCAwIDAtLjUwNi44NTRsLS44MzcgMi44N2EuNS41IDAgMCAwIC42Mi42MmwyLjg3LS44MzdhMiAyIDAgMCAwIC44NTQtLjUwNmw0LjAxMy00LjAwOWExIDEgMCAwIDAtMy4wMDQtMy4wMDR6IiAvPgogIDxwYXRoIGQ9Ik0xNC40ODcgNy44NThBMSAxIDAgMCAxIDE0IDdWMiIgLz4KICA8cGF0aCBkPSJNMjAgMTkuNjQ1VjIwYTIgMiAwIDAgMS0yIDJINmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDIuNTE2IDIuNTE2IiAvPgogIDxwYXRoIGQ9Ik04IDE4aDEiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [file_pen_line] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-pen, $group:pen.
+  /// - The [file_pen_line] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-pen.
   /// - It belongs to the categories: $extends:file-pen
   ///
   /// Acknowledgements:
@@ -12863,7 +12863,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [file_play] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $group:play, movie, video, film.
-  /// - It belongs to the categories: $extends:file
+  /// - It belongs to the categories: $extends:file, multimedia
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/danielbayley](https://github.com/danielbayley)
@@ -12958,7 +12958,7 @@ abstract final class LucideIcons {
   /// ![file_search_corner](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEuMSAyMkg2YTIgMiAwIDAgMS0yLTJWNGEyIDIgMCAwIDEgMi0yaDhhMi40IDIuNCAwIDAgMSAxLjcwNi43MDZsMy41ODkgMy41ODhBMi40IDIuNCAwIDAgMSAyMCA4djMuMjUiIC8+CiAgPHBhdGggZD0iTTE0IDJ2NWExIDEgMCAwIDAgMSAxaDUiIC8+CiAgPHBhdGggZD0ibTIxIDIyLTIuODgtMi44OCIgLz4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjE3IiByPSIzIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [file_search_corner] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-search, $group:search.
+  /// - The [file_search_corner] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-search.
   /// - It belongs to the categories: $extends:file-search
   ///
   /// Acknowledgements:
@@ -12990,7 +12990,7 @@ abstract final class LucideIcons {
   /// ![file_sliders](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNNiAyMmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDQuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHYxMmEyIDIgMCAwIDEtMiAyeiIgLz4KICA8cGF0aCBkPSJNMTQgMnY1YTEgMSAwIDAgMCAxIDFoNSIgLz4KICA8cGF0aCBkPSJNOCAxMmg4IiAvPgogIDxwYXRoIGQ9Ik0xMCAxMXYyIiAvPgogIDxwYXRoIGQ9Ik04IDE3aDgiIC8+CiAgPHBhdGggZD0iTTE0IDE2djIiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [file_sliders] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $extends:sliders-horizontal, cogged, gear, mechanical, machinery, configuration, preferences, system, admin, edit, executable.
+  /// - The [file_sliders] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file, $extends:sliders-horizontal, configuration, preferences, system, admin, edit.
   /// - It belongs to the categories: $extends:file, development
   ///
   /// Acknowledgements:
@@ -13214,7 +13214,7 @@ abstract final class LucideIcons {
   /// ![file_x_corner](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEgMjJINmEyIDIgMCAwIDEtMi0yVjRhMiAyIDAgMCAxIDItMmg4YTIuNCAyLjQgMCAwIDEgMS43MDYuNzA2bDMuNTg4IDMuNTg4QTIuNCAyLjQgMCAwIDEgMjAgOHY1IiAvPgogIDxwYXRoIGQ9Ik0xNCAydjVhMSAxIDAgMCAwIDEgMWg1IiAvPgogIDxwYXRoIGQ9Im0xNSAxNyA1IDUiIC8+CiAgPHBhdGggZD0ibTIwIDE3LTUgNSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [file_x_corner] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-x, $group:x.
+  /// - The [file_x_corner] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:file-x.
   /// - It belongs to the categories: $extends:file-x
   ///
   /// Acknowledgements:
@@ -13614,7 +13614,7 @@ abstract final class LucideIcons {
   /// ![folder_archive](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxNSIgY3k9IjE5IiByPSIyIiAvPgogIDxwYXRoIGQ9Ik0yMC45IDE5LjhBMiAyIDAgMCAwIDIyIDE4VjhhMiAyIDAgMCAwLTItMmgtNy45YTIgMiAwIDAgMS0xLjY5LS45TDkuNiAzLjlBMiAyIDAgMCAwIDcuOTMgM0g0YTIgMiAwIDAgMC0yIDJ2MTNhMiAyIDAgMCAwIDIgMmg1LjEiIC8+CiAgPHBhdGggZD0iTTE1IDExdi0xIiAvPgogIDxwYXRoIGQ9Ik0xNSAxN3YtMiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [folder_archive] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, archive, zip, package.
+  /// - The [folder_archive] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, $group:archive.
   /// - It belongs to the categories: $extends:folder
   ///
   /// Acknowledgements:
@@ -13822,7 +13822,7 @@ abstract final class LucideIcons {
   /// ![folder_input](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAxM2g4IiAvPgogIDxwYXRoIGQ9Ik0yIDlWNWEyIDIgMCAwIDEgMi0yaDMuOWEyIDIgMCAwIDEgMS42OS45bC44MSAxLjJhMiAyIDAgMCAwIDEuNjcuOUgyMGEyIDIgMCAwIDEgMiAydjEwYTIgMiAwIDAgMS0yIDJINGEyIDIgMCAwIDEtMi0ydi0xIiAvPgogIDxwYXRoIGQ9Im03IDE2IDMtMy0zLTMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [folder_input] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, import, export.
+  /// - The [folder_input] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, $group:enter.
   /// - It belongs to the categories: $extends:folder
   ///
   /// Acknowledgements:
@@ -13950,7 +13950,7 @@ abstract final class LucideIcons {
   /// ![folder_output](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAxM2g4IiAvPgogIDxwYXRoIGQ9Ik0yIDcuMzdWNWEyIDIgMCAwIDEgMi0yaDMuOWEyIDIgMCAwIDEgMS42OS45bC44MSAxLjJhMiAyIDAgMCAwIDEuNjcuOUgyMGEyIDIgMCAwIDEgMiAydjEwYTIgMiAwIDAgMS0yIDJINGEyIDIgMCAwIDEtMS43OTYtMSIgLz4KICA8cGF0aCBkPSJtNSAxMC0zIDMgMyAzIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [folder_output] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, import, export.
+  /// - The [folder_output] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:folder, $group:exit.
   /// - It belongs to the categories: $extends:folder
   ///
   /// Acknowledgements:
@@ -19326,7 +19326,7 @@ abstract final class LucideIcons {
   /// ![log_in](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTAgMTcgNS01LTUtNSIgLz4KICA8cGF0aCBkPSJNMTUgMTJIMyIgLz4KICA8cGF0aCBkPSJNMTUgM2g0YTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMmgtNCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [log_in] icon is a graphical symbol that conveys a specific idea or functionality related to sign in, arrow, enter, auth.
+  /// - The [log_in] icon is a graphical symbol that conveys a specific idea or functionality related to sign in, sign-in, signin, login, arrow, enter, auth, authentication, authenticate, credentials.
   /// - It belongs to the categories: arrows, account
   ///
   /// Acknowledgements:
@@ -19342,7 +19342,7 @@ abstract final class LucideIcons {
   /// ![log_out](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTYgMTcgNS01LTUtNSIgLz4KICA8cGF0aCBkPSJNMjEgMTJIOSIgLz4KICA8cGF0aCBkPSJNOSAyMUg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [log_out] icon is a graphical symbol that conveys a specific idea or functionality related to sign out, arrow, exit, auth, quit.
+  /// - The [log_out] icon is a graphical symbol that conveys a specific idea or functionality related to sign out, sign-out, signout, logout, arrow, exit, auth, quit.
   /// - It belongs to the categories: arrows, account
   ///
   /// Acknowledgements:
@@ -19439,7 +19439,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_badge] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, certified, registered, seal, stamp, verified, envelope, rosette, signed, official, delivery.
-  /// - It belongs to the categories: mail, communication, security
+  /// - It belongs to the categories: $extends:mail, communication, security
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/danielbayley](https://github.com/danielbayley)
@@ -19455,7 +19455,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_check] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:check, subscribe, delivered, read.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -19503,7 +19503,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_exclamation_point] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:exclamation-mark, delivery error.
-  /// - It belongs to the categories: mail, notifications
+  /// - It belongs to the categories: $extends:mail, notifications
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jguddas](https://github.com/jguddas)
@@ -19519,7 +19519,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:minus.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -19535,7 +19535,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_open] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, read.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jguddas](https://github.com/jguddas)
@@ -19551,7 +19551,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_pen] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:pen, reply.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/jennieboops](https://github.com/jennieboops)
@@ -19567,7 +19567,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:plus, compose, invite, invitation.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jguddas](https://github.com/jguddas)
@@ -19583,7 +19583,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_question_mark] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:question-mark, delivery, undelivered.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -19599,7 +19599,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_search] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:search.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -19615,7 +19615,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_send] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, send, resend, retry, invite, invitation, outgoing, outbox, submit, delivery, dispatch.
-  /// - It belongs to the categories: mail, communication
+  /// - It belongs to the categories: $extends:mail, communication
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/$extends:mail](https://github.com/$extends:mail)
@@ -19631,7 +19631,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [mail_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:mail, $group:x.
-  /// - It belongs to the categories: mail
+  /// - It belongs to the categories: $extends:mail
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jguddas](https://github.com/jguddas)
@@ -23614,7 +23614,7 @@ abstract final class LucideIcons {
   /// ![phone](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMuODMyIDE2LjU2OGExIDEgMCAwIDAgMS4yMTMtLjMwM2wuMzU1LS40NjVBMiAyIDAgMCAxIDE3IDE1aDNhMiAyIDAgMCAxIDIgMnYzYTIgMiAwIDAgMS0yIDJBMTggMTggMCAwIDEgMiA0YTIgMiAwIDAgMSAyLTJoM2EyIDIgMCAwIDEgMiAydjNhMiAyIDAgMCAxLS44IDEuNmwtLjQ2OC4zNTFhMSAxIDAgMCAwLS4yOTIgMS4yMzMgMTQgMTQgMCAwIDAgNi4zOTIgNi4zODQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [phone] icon is a graphical symbol that conveys a specific idea or functionality related to call.
+  /// - The [phone] icon is a graphical symbol that conveys a specific idea or functionality related to call, telephone.
   /// - It belongs to the categories: connectivity, devices, communication
   ///
   /// Acknowledgements:
@@ -23631,7 +23631,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [phone_call] icon is a graphical symbol that conveys a specific idea or functionality related to ring.
-  /// - It belongs to the categories: connectivity, devices, communication
+  /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jamiemlaw](https://github.com/jamiemlaw), [https://github.com/jguddas](https://github.com/jguddas)
@@ -23647,7 +23647,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [phone_forwarded] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone.
-  /// - It belongs to the categories: connectivity, devices, communication
+  /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
@@ -23663,7 +23663,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [phone_incoming] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone.
-  /// - It belongs to the categories: connectivity, devices, communication
+  /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
@@ -23678,7 +23678,7 @@ abstract final class LucideIcons {
   /// ![phone_log](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMuODMyIDE2LjU2OGExIDEgMCAwIDAgMS4yMTMtLjMwM2wuMzU1LS40NjVBMiAyIDAgMCAxIDE3IDE1aDNhMiAyIDAgMCAxIDIgMnYzYTIgMiAwIDAgMS0yIDJBMTggMTggMCAwIDEgMiA0YTIgMiAwIDAgMSAyLTJoM2EyIDIgMCAwIDEgMiAydjNhMiAyIDAgMCAxLS44IDEuNmwtLjQ2OC4zNTFhMSAxIDAgMCAwLS4yOTIgMS4yMzMgMTQgMTQgMCAwIDAgNi4zOTIgNi4zODQiIC8+CiAgPHBhdGggZD0iTTE0LjM5NiA0LjE3MWg3LjE3MSIgLz4KICA8cGF0aCBkPSJNMTcuMzQzIDguMTdoNC4yMjQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [phone_log] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone, telephone, communication, mobile, device, contact, history, data, information.
+  /// - The [phone_log] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone, communication, mobile, device, contact, history, data, information.
   /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
@@ -23695,7 +23695,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [phone_missed] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone.
-  /// - It belongs to the categories: connectivity, devices, communication
+  /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
@@ -23711,7 +23711,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [phone_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone, $group:off, mute.
-  /// - It belongs to the categories: connectivity, devices, communication
+  /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
@@ -23727,7 +23727,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [phone_outgoing] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:phone.
-  /// - It belongs to the categories: connectivity, devices, communication
+  /// - It belongs to the categories: $extends:phone
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/jamiemlaw](https://github.com/jamiemlaw)
@@ -26911,7 +26911,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_ban] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, stopped, intercepted, interception, saved, thwarted, unprevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, uncertified, error, attacked, damaged, injured, hit, expired, eliminated.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -26927,7 +26927,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_check] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, $group:check, secured, guarded, defended, blocked, prevented, active, activated, scanned, found, audited, certification, certified, tested, passed, qualified, cleared, cleaned, disinfected, uninfected, checked, insurance, guarantee, warranty.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -26975,7 +26975,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_ellipsis] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, securing, protecting, guarding, armoring, armouring, defending, blocking, preventing, detecting, scanning, finding, auditing, verifying, upgrading, loader, loading, throbber, progress, dots, more, etc, ..., ….
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -27007,7 +27007,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_half] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, logo, sigil, flag, team, faction, fraternity, university, college, academy, school, education, uniform, ranking.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -27071,7 +27071,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, $group:minus, unshield, unsecure, unguard, unblock, clean, disinfect, patch, fix, stop, relax, weakened, damaged, hit, unarm, disable, deactivate, decommission, downgraded, minimum.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -27087,7 +27087,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_off] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, interception, unprevented, undetected, exploit, vulnerability, vulnerable, weakness, infected, infection, compromised, data leak, unaudited, unverified, error, damaged, injured, hit, expired, eliminated.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -27119,7 +27119,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_question_mark] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, $group:question-mark, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, unprevented, undetected, exploit, vulnerability, vulnerable, weakness, infection, compromised, data leak, unverified, uncertified, inactive.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/danielbayley](https://github.com/danielbayley), [https://github.com/jguddas](https://github.com/jguddas), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -27151,7 +27151,7 @@ abstract final class LucideIcons {
   ///
   /// Description:
   /// - The [shield_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:shield, $group:x, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, blocked, stopped, intercepted, interception, saved, thwarted, prevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, inactive, wrong, false, attacked, damaged, injured, hit, dead, deceased, expired, eliminated, exterminated.
-  /// - It belongs to the categories: account, security, development, gaming
+  /// - It belongs to the categories: $extends:shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -31019,7 +31019,7 @@ abstract final class LucideIcons {
 
   /// Represents the [subscript] icon from the Lucide icon set.
   ///
-  /// ![subscript](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtNCA1IDggOCIgLz4KICA8cGF0aCBkPSJtMTIgNS04IDgiIC8+CiAgPHBhdGggZD0iTTIwIDE5aC00YzAtMS41LjQ0LTIgMS41LTIuNVMyMCAxNS4zMyAyMCAxNGMwLS40Ny0uMTctLjkzLS40OC0xLjI5YTIuMTEgMi4xMSAwIDAgMC0yLjYyLS40NGMtLjQyLjI0LS43NC42Mi0uOSAxLjA3IiAvPgo8L3N2Zz4K)
+  /// ![subscript](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMgMTcgMyA3IiAvPgogIDxwYXRoIGQ9Ik0yMSAyMmgtMy41YS41LjUgMCAwIDEtLjUtLjVjMC0yLjY4IDQtMi45MzIgNC01LjVhMiAyIDAgMCAwLTItMiAyLjUgMi41IDAgMCAwLTIgMSIgLz4KICA8cGF0aCBkPSJNMyAxNyAxMyA3IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
   /// - The [subscript] icon is a graphical symbol that conveys a specific idea or functionality related to $group:letter, $group:digit.
@@ -31163,7 +31163,7 @@ abstract final class LucideIcons {
 
   /// Represents the [superscript] icon from the Lucide icon set.
   ///
-  /// ![superscript](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtNCAxOSA4LTgiIC8+CiAgPHBhdGggZD0ibTEyIDE5LTgtOCIgLz4KICA8cGF0aCBkPSJNMjAgMTJoLTRjMC0xLjUuNDQyLTIgMS41LTIuNVMyMCA4LjMzNCAyMCA3LjAwMmMwLS40NzItLjE3LS45My0uNDg0LTEuMjlhMi4xMDUgMi4xMDUgMCAwIDAtMi42MTctLjQzNmMtLjQyLjIzOS0uNzM4LjYxNC0uODk5IDEuMDYiIC8+Cjwvc3ZnPgo=)
+  /// ![superscript](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTMgMTcgMyA3IiAvPgogIDxwYXRoIGQ9Ik0yMSAxMGgtMy41YS41LjUgMCAwIDEtLjUtLjVjMC0yLjY4IDQtMi45MzIgNC01LjVhMiAyIDAgMCAwLTItMiAyLjUgMi41IDAgMCAwLTIgMSIgLz4KICA8cGF0aCBkPSJNMyAxNyAxMyA3IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
   /// - The [superscript] icon is a graphical symbol that conveys a specific idea or functionality related to $group:letter, $group:digit, exponent.
@@ -32777,6 +32777,22 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [trash_rotate_ccw] icon from the Lucide icon set.
+  ///
+  /// ![trash_rotate_ccw](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTEgMTJ2NGg0IiAvPgogIDxwYXRoIGQ9Ik0xMiAyMGE1IDUgMCAwIDAgOS0zIDQuNSA0LjUgMCAwIDAtNC41LTQuNSA0LjgyIDQuODIgMCAwIDAtMy40MSAxLjQxTDExIDE2IiAvPgogIDxwYXRoIGQ9Ik0xOSA2djMiIC8+CiAgPHBhdGggZD0iTTMgNmgxOCIgLz4KICA8cGF0aCBkPSJNNSA2djE0YTIgMiAwIDAgMCAyIDJoMS41IiAvPgogIDxwYXRoIGQ9Ik04IDZWNGEyIDIgMCAwIDEgMi0yaDRhMiAyIDAgMCAxIDIgMnYyIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [trash_rotate_ccw] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:trash, restore, undelete, recover, retrieve, undo.
+  /// - It belongs to the categories: $extends:trash
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:trash](https://github.com/$extends:trash), [https://github.com/michaelsogos](https://github.com/michaelsogos)
+  static const IconData trash_rotate_ccw = IconData(
+    0xe8f6,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [tree_deciduous] icon from the Lucide icon set.
   ///
   /// ![tree_deciduous](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNOCAxOWE0IDQgMCAwIDEtMi4yNC03LjMyQTMuNSAzLjUgMCAwIDEgOSA2LjAzVjZhMyAzIDAgMSAxIDYgMHYuMDRhMy41IDMuNSAwIDAgMSAzLjI0IDUuNjVBNCA0IDAgMCAxIDE2IDE5WiIgLz4KICA8cGF0aCBkPSJNMTIgMTl2MyIgLz4KPC9zdmc+Cg==)
@@ -33582,8 +33598,8 @@ abstract final class LucideIcons {
   /// ![user_round_check](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgMTMuMjkyLTYiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgogIDxwYXRoIGQ9Im0xNiAxOSAyIDIgNC00IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [user_round_check] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:check, followed, subscribed.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_check] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-check.
+  /// - It belongs to the categories: $extends:user-check
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33614,8 +33630,8 @@ abstract final class LucideIcons {
   /// ![user_round_cog](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTQuMzA1IDE5LjUzLjkyMy0uMzgyIiAvPgogIDxwYXRoIGQ9Im0xNS4yMjggMTYuODUyLS45MjMtLjM4MyIgLz4KICA8cGF0aCBkPSJtMTYuODUyIDE1LjIyOC0uMzgzLS45MjMiIC8+CiAgPHBhdGggZD0ibTE2Ljg1MiAyMC43NzItLjM4My45MjQiIC8+CiAgPHBhdGggZD0ibTE5LjE0OCAxNS4yMjguMzgzLS45MjMiIC8+CiAgPHBhdGggZD0ibTE5LjUzIDIxLjY5Ni0uMzgyLS45MjQiIC8+CiAgPHBhdGggZD0iTTIgMjFhOCA4IDAgMCAxIDEwLjQzNC03LjYyIiAvPgogIDxwYXRoIGQ9Im0yMC43NzIgMTYuODUyLjkyNC0uMzgzIiAvPgogIDxwYXRoIGQ9Im0yMC43NzIgMTkuMTQ4LjkyNC4zODMiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTgiIHI9IjMiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [user_round_cog] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:cog.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_cog] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-cog.
+  /// - It belongs to the categories: $extends:user-cog
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/UsamaKhan](https://github.com/UsamaKhan)
@@ -33630,8 +33646,8 @@ abstract final class LucideIcons {
   /// ![user_round_exclamation_point](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTkuOTkgMTN2NCIgLz4KICA8cGF0aCBkPSJNMTkuOTkgMjFIMjAiIC8+CiAgPHBhdGggZD0iTTQgMjFhOCA4IDAgMCAxIDExLjk5LTYuOTM0IiAvPgogIDxjaXJjbGUgY3g9IjEyIiBjeT0iOCIgcj0iNSIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [user_round_exclamation_point] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $extends:user-exclamation-point.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_exclamation_point] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-exclamation-point.
+  /// - It belongs to the categories: $extends:user-exclamation-point
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/$extends:user-round](https://github.com/$extends:user-round)
@@ -33646,8 +33662,8 @@ abstract final class LucideIcons {
   /// ![user_round_group](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTcgMjFhNSA1IDAgMCAwLTEwIDAiIC8+CiAgPHBhdGggZD0iTTIyIDEwLjVhMy41IDMuNSAwIDAgMC01LjUwNy0yLjg2OCIgLz4KICA8cGF0aCBkPSJNNy41MDcgNy42MzJBMy41IDMuNSAwIDAgMCAyIDEwLjUiIC8+CiAgPGNpcmNsZSBjeD0iMTIiIGN5PSIxMyIgcj0iMyIgLz4KICA8Y2lyY2xlIGN4PSIxOC41IiBjeT0iNC41IiByPSIyLjUiIC8+CiAgPGNpcmNsZSBjeD0iNS41IiBjeT0iNC41IiByPSIyLjUiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [user_round_group] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, group, team, community, membership, collaboration, organization, directory, staff, family, ancestry, ancestors, lineage, parents.
-  /// - It belongs to the categories: $extends:user-round, people, social
+  /// - The [user_round_group] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-group.
+  /// - It belongs to the categories: $extends:user-group
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33662,8 +33678,8 @@ abstract final class LucideIcons {
   /// ![user_round_key](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTkgMTF2NiIgLz4KICA8cGF0aCBkPSJNMTkgMTNoMiIgLz4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgMTIuODY4LTYuMzQ5IiAvPgogIDxjaXJjbGUgY3g9IjEwIiBjeT0iOCIgcj0iNSIgLz4KICA8Y2lyY2xlIGN4PSIxOSIgY3k9IjE5IiByPSIyIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [user_round_key] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:key, login, roles, permissions.
-  /// - It belongs to the categories: $extends:user-round, security
+  /// - The [user_round_key] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-key.
+  /// - It belongs to the categories: $extends:user-key
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/mittalyashu](https://github.com/mittalyashu), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33678,8 +33694,8 @@ abstract final class LucideIcons {
   /// ![user_round_minus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgMTMuMjkyLTYiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgogIDxwYXRoIGQ9Ik0yMiAxOWgtNiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [user_round_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:minus, unfollow, unsubscribe.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_minus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-minus.
+  /// - It belongs to the categories: $extends:user-minus
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33694,8 +33710,8 @@ abstract final class LucideIcons {
   /// ![user_round_pen](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgMTAuODIxLTcuNDg3IiAvPgogIDxwYXRoIGQ9Ik0yMS4zNzggMTYuNjI2YTEgMSAwIDAgMC0zLjAwNC0zLjAwNGwtNC4wMSA0LjAxMmEyIDIgMCAwIDAtLjUwNi44NTRsLS44MzcgMi44N2EuNS41IDAgMCAwIC42Mi42MmwyLjg3LS44MzdhMiAyIDAgMCAwIC44NTQtLjUwNnoiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [user_round_pen] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:pen.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_pen] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-pen.
+  /// - It belongs to the categories: $extends:user-pen
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/ericfennis](https://github.com/ericfennis)
@@ -33710,8 +33726,8 @@ abstract final class LucideIcons {
   /// ![user_round_plus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgMTMuMjkyLTYiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgogIDxwYXRoIGQ9Ik0xOSAxNnY2IiAvPgogIDxwYXRoIGQ9Ik0yMiAxOWgtNiIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [user_round_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:plus, follow, subscribe, invite, invitation.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-plus.
+  /// - It belongs to the categories: $extends:user-plus
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33742,8 +33758,8 @@ abstract final class LucideIcons {
   /// ![user_round_search](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8Y2lyY2xlIGN4PSIxMCIgY3k9IjgiIHI9IjUiIC8+CiAgPHBhdGggZD0iTTIgMjFhOCA4IDAgMCAxIDEwLjQzNC03LjYyIiAvPgogIDxjaXJjbGUgY3g9IjE4IiBjeT0iMTgiIHI9IjMiIC8+CiAgPHBhdGggZD0ibTIyIDIyLTEuOS0xLjkiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [user_round_search] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:search.
-  /// - It belongs to the categories: $extends:user-round, social
+  /// - The [user_round_search] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-search.
+  /// - It belongs to the categories: $extends:user-search
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/jmsv](https://github.com/jmsv), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33758,8 +33774,8 @@ abstract final class LucideIcons {
   /// ![user_round_shield](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgOC04IDUgNSAwIDEgMSA0Ljg0NS0zLjc1OSIgLz4KICA8cGF0aCBkPSJNMjIgMTcuNWMwIDIuNS0xLjc1IDMuNzUtMy44MyA0LjQ3NGEuNS41IDAgMCAxLS4zMzUtLjAwNUMxNS43NSAyMS4yNSAxNCAyMCAxNCAxNy41VjE0YS41LjUgMCAwIDEgLjUtLjQ5OWMxIDAgMi4yNS0uNiAzLjEyLTEuMzZhLjYuNiAwIDAgMSAuNzYtLjAwMWMuODc1Ljc2NSAyLjEyIDEuMzYgMy4xMiAxLjM2YS41LjUgMCAwIDEgLjUuNXoiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [user_round_shield] icon is a graphical symbol that conveys a specific idea or functionality related to security, protection, admin, guard, privacy, account, role, permissions, profile, identity, trusted.
-  /// - It belongs to the categories: account, security
+  /// - The [user_round_shield] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-shield.
+  /// - It belongs to the categories: $extends:user-shield
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere), [https://github.com/MArtytraM99](https://github.com/MArtytraM99), [https://github.com/DrashtiC07](https://github.com/DrashtiC07)
@@ -33774,8 +33790,8 @@ abstract final class LucideIcons {
   /// ![user_round_star](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYuMDUxIDEyLjYxNmExIDEgMCAwIDEgMS45MDkuMDI0bC43MzcgMS40NTJhMSAxIDAgMCAwIC43MzcuNTM1bDEuNjM0LjI1NmExIDEgMCAwIDEgLjU4OCAxLjgwNmwtMS4xNzIgMS4xNjhhMSAxIDAgMCAwLS4yODIuODY2bC4yNTkgMS42MTNhMSAxIDAgMCAxLTEuNTQxIDEuMTM0bC0xLjQ2NS0uNzVhMSAxIDAgMCAwLS45MTIgMGwtMS40NjUuNzVhMSAxIDAgMCAxLTEuNTM5LTEuMTMzbC4yNTgtMS42MTNhMSAxIDAgMCAwLS4yODItLjg2N2wtMS4xNTYtMS4xNTJhMSAxIDAgMCAxIC41NzItMS44MjJsMS42MzMtLjI1NmExIDEgMCAwIDAgLjczNy0uNTM1eiIgLz4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgNi43NzgtNy45MDUiIC8+CiAgPHBhdGggZD0iTTguOTI3IDEyLjg4NWE1IDUgMCAxIDEgNi4wNjEtNC41MzUiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [user_round_star] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:star, admin, avatar, moderator, verified, badge, champion.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_star] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-star.
+  /// - It belongs to the categories: $extends:user-star
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/colebemis](https://github.com/colebemis), [https://github.com/csandman](https://github.com/csandman), [https://github.com/ericfennis](https://github.com/ericfennis), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33806,8 +33822,8 @@ abstract final class LucideIcons {
   /// ![user_round_x](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJtMTYuNSAxNi41IDUgNSIgLz4KICA8cGF0aCBkPSJNMiAyMWE4IDggMCAwIDEgMTEuNTMxLTcuMTgiIC8+CiAgPHBhdGggZD0ibTIxLjUgMTYuNS01IDUiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [user_round_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-round, $group:x, unfollow, unsubscribe.
-  /// - It belongs to the categories: $extends:user-round
+  /// - The [user_round_x] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user-x.
+  /// - It belongs to the categories: $extends:user-x
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
@@ -33838,7 +33854,7 @@ abstract final class LucideIcons {
   /// ![user_shield](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTAgMTVINmE0IDQgMCAwIDAtNCA0djIiIC8+CiAgPHBhdGggZD0iTTIyIDE3LjVjMCAyLjQ5OS0xLjc1IDMuNzQ5LTMuODMgNC40NzRhLjUuNSAwIDAgMS0uMzM1LS4wMDVjLTIuMDg1LS43Mi0zLjgzNS0xLjk3LTMuODM1LTQuNDdWMTRhLjUuNSAwIDAgMSAuNS0uNDk5YzEgMCAyLjI1LS42IDMuMTItMS4zNmEuNi42IDAgMCAxIC43Ni0uMDAxYy44NzUuNzY1IDIuMTIgMS4zNiAzLjEyIDEuMzZhLjUuNSAwIDAgMSAuNS41eiIgLz4KICA8Y2lyY2xlIGN4PSI5IiBjeT0iNyIgcj0iNCIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [user_shield] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user, $group:shield, permissions, role.
+  /// - The [user_shield] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user, $group:shield, permissions, role, admin, trusted.
   /// - It belongs to the categories: $extends:user, security, people
   ///
   /// Acknowledgements:
@@ -33854,7 +33870,7 @@ abstract final class LucideIcons {
   /// ![user_star](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYuMDUxIDEyLjYxNmExIDEgMCAwIDEgMS45MDkuMDI0bC43MzcgMS40NTJhMSAxIDAgMCAwIC43MzcuNTM1bDEuNjM0LjI1NmExIDEgMCAwIDEgLjU4OCAxLjgwNmwtMS4xNzIgMS4xNjhhMSAxIDAgMCAwLS4yODIuODY2bC4yNTkgMS42MTNhMSAxIDAgMCAxLTEuNTQxIDEuMTM0bC0xLjQ2NS0uNzVhMSAxIDAgMCAwLS45MTIgMGwtMS40NjUuNzVhMSAxIDAgMCAxLTEuNTM5LTEuMTMzbC4yNTgtMS42MTNhMSAxIDAgMCAwLS4yODItLjg2NmwtMS4xNTYtMS4xNTNhMSAxIDAgMCAxIC41NzItMS44MjJsMS42MzMtLjI1NmExIDEgMCAwIDAgLjczNy0uNTM1eiIgLz4KICA8cGF0aCBkPSJNOCAxNUg3YTQgNCAwIDAgMC00IDR2MiIgLz4KICA8Y2lyY2xlIGN4PSIxMCIgY3k9IjciIHI9IjQiIC8+Cjwvc3ZnPgo=)
   ///
   /// Description:
-  /// - The [user_star] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user, $group:star, admin.
+  /// - The [user_star] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:user, $group:star, admin, moderator, verified, badge, champion, avatar.
   /// - It belongs to the categories: $extends:user
   ///
   /// Acknowledgements:
@@ -33883,10 +33899,10 @@ abstract final class LucideIcons {
 
   /// Represents the [users] icon from the Lucide icon set.
   ///
-  /// ![users](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTYgMjF2LTJhNCA0IDAgMCAwLTQtNEg2YTQgNCAwIDAgMC00IDR2MiIgLz4KICA8cGF0aCBkPSJNMTYgMy4xMjhhNCA0IDAgMCAxIDAgNy43NDQiIC8+CiAgPHBhdGggZD0iTTIyIDIxdi0yYTQgNCAwIDAgMC0zLTMuODciIC8+CiAgPGNpcmNsZSBjeD0iOSIgY3k9IjciIHI9IjQiIC8+Cjwvc3ZnPgo=)
+  /// ![users](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMjJ2LTFhMyAzIDAgMCAwLTMtM0g1YTMgMyAwIDAgMC0zIDN2MSIgLz4KICA8cGF0aCBkPSJNMjIgMTZ2LTFhMyAzIDAgMCAwLTMtM2gtNCIgLz4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjUiIHI9IjMiIC8+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjExIiByPSIzIiAvPgo8L3N2Zz4K)
   ///
   /// Description:
-  /// - The [users] icon is a graphical symbol that conveys a specific idea or functionality related to $group:user, group.
+  /// - The [users] icon is a graphical symbol that conveys a specific idea or functionality related to $group:user, group, members, membership, community, audience, collection.
   /// - It belongs to the categories: account, people
   ///
   /// Acknowledgements:
@@ -33913,9 +33929,25 @@ abstract final class LucideIcons {
     fontPackage: _fontPackage,
   );
 
+  /// Represents the [users_plus] icon from the Lucide icon set.
+  ///
+  /// ![users_plus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTUgMTJoNGEzIDMgMCAwIDEgMSAuMTcyIiAvPgogIDxwYXRoIGQ9Ik0xOSAxNnY2IiAvPgogIDxwYXRoIGQ9Ik0yIDIydi0xYTMgMyAwIDAgMSAzLTNoNmEzIDMgMCAwIDEgMSAuMTcyIiAvPgogIDxwYXRoIGQ9Ik0yMiAxOWgtNiIgLz4KICA8Y2lyY2xlIGN4PSIxNiIgY3k9IjUiIHI9IjMiIC8+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjExIiByPSIzIiAvPgo8L3N2Zz4K)
+  ///
+  /// Description:
+  /// - The [users_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:users, $group:plus, follow, subscribe, invite, invitation, team.
+  /// - It belongs to the categories: $extends:users
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:users](https://github.com/$extends:users)
+  static const IconData users_plus = IconData(
+    0xe8f7,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
   /// Represents the [users_round] icon from the Lucide icon set.
   ///
-  /// ![users_round](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTggMjFhOCA4IDAgMCAwLTE2IDAiIC8+CiAgPGNpcmNsZSBjeD0iMTAiIGN5PSI4IiByPSI1IiAvPgogIDxwYXRoIGQ9Ik0yMiAyMGMwLTMuMzctMi02LjUtNC04YTUgNSAwIDAgMC0uNDUtOC4zIiAvPgo8L3N2Zz4K)
+  /// ![users_round](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTQgMjFhNiA2IDAgMCAwLTEyIDAiIC8+CiAgPHBhdGggZD0iTTIyIDE3YTYgNiAwIDAgMC02LTYgNCA0IDAgMSAwLTMuMi02LjQiIC8+CiAgPGNpcmNsZSBjeD0iOCIgY3k9IjExIiByPSI0IiAvPgo8L3N2Zz4K)
   ///
   /// Description:
   /// - The [users_round] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:users.
@@ -33934,13 +33966,29 @@ abstract final class LucideIcons {
   /// ![users_round_collaboration](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMjAuNDUzIDguOTExYTkgOSAwIDAgMC02LjY5Ni01LjczOCIgLz4KICA8cGF0aCBkPSJNMjEgMjJhNCA0IDAgMCAwLTggMCIgLz4KICA8cGF0aCBkPSJNMyAxMmE0IDQgMCAwIDEgNy45NjMtLjU0MyIgLz4KICA8cGF0aCBkPSJNMy44ODkgMTUuOWE5IDkgMCAwIDAgNS4yNDcgNC42MzIiIC8+CiAgPGNpcmNsZSBjeD0iMTciIGN5PSIxNSIgcj0iMyIgLz4KICA8Y2lyY2xlIGN4PSI3IiBjeT0iNSIgcj0iMyIgLz4KPC9zdmc+Cg==)
   ///
   /// Description:
-  /// - The [users_round_collaboration] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:users-round, collaboration, team, communication, cooperative, workspace, peer-to-peer, p2p, shared, delegation, handoff, coauthor.
-  /// - It belongs to the categories: $extends:users-round, social
+  /// - The [users_round_collaboration] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:users-collaboration.
+  /// - It belongs to the categories: $extends:users-collaboration
   ///
   /// Acknowledgements:
   /// - Contributors: [https://github.com/rrod497](https://github.com/rrod497), [https://github.com/karsa-mistmere](https://github.com/karsa-mistmere)
   static const IconData users_round_collaboration = IconData(
     0xe7b0,
+    fontFamily: _fontFamily,
+    fontPackage: _fontPackage,
+  );
+
+  /// Represents the [users_round_plus] icon from the Lucide icon set.
+  ///
+  /// ![users_round_plus](data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiCiAgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIgogIHdpZHRoPSI0OCIKICBoZWlnaHQ9IjQ4IgogIHZpZXdCb3g9IjAgMCAyNCAyNCIKICBmaWxsPSJub25lIgogIHN0cm9rZT0iI2ViMWQyNSIKICBzdHJva2Utd2lkdGg9IjIiCiAgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIgogIHN0cm9rZS1saW5lam9pbj0icm91bmQiCj4KICA8cGF0aCBkPSJNMTIuOCA0LjZBNCA0IDAgMSAxIDE2IDExYTYgNiAwIDAgMSAzLjMzOCAxLjAxNCIgLz4KICA8cGF0aCBkPSJNMTkgMTZ2NiIgLz4KICA8cGF0aCBkPSJNMiAyMWE2IDYgMCAwIDEgMTAuNTExLTMuOTU2IiAvPgogIDxwYXRoIGQ9Ik0yMiAxOWgtNiIgLz4KICA8Y2lyY2xlIGN4PSI4IiBjeT0iMTEiIHI9IjQiIC8+Cjwvc3ZnPgo=)
+  ///
+  /// Description:
+  /// - The [users_round_plus] icon is a graphical symbol that conveys a specific idea or functionality related to $extends:users-plus.
+  /// - It belongs to the categories: $extends:users-plus
+  ///
+  /// Acknowledgements:
+  /// - Contributors: [https://github.com/$extends:users-round](https://github.com/$extends:users-round), [https://github.com/b-at-neu](https://github.com/b-at-neu)
+  static const IconData users_round_plus = IconData(
+    0xe8f8,
     fontFamily: _fontFamily,
     fontPackage: _fontPackage,
   );

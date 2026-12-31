@@ -1,6 +1,6 @@
 # Lucide Icons Reference
 
-All **2212** icons available in `flutter_lucide`. Search by name, tag, or category.
+All **2215** icons available in `flutter_lucide`. Search by name, tag, or category.
 
 > Dart usage: replace `-` with `_` in the icon name — e.g. `pin-x` → `LucideIcons.pin_x`
 >
@@ -778,7 +778,7 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `fence` | picket, panels, woodwork, diy, materials, suburban, garden, property, territory | home, buildings |
 | `ferris-wheel` | big wheel, daisy wheel, observation, attraction, entertainment, amusement park, theme park, funfair | navigation, travel |
 | `file` | document | files |
-| `file-archive` | $extends:file, zip, package, archive | $extends:file |
+| `file-archive` | $extends:file, $group:archive | $extends:file |
 | `file-axis-3d` | $extends:file, $extends:axis-3d, 3d, axis | $extends:file, design |
 | `file-badge` | $extends:file, award, achievement, badge, rosette, prize, winner | $extends:file |
 | `file-box` | $extends:file, page, sheet, cube, box, 3d, model, asset, object, geometry, mesh, ar, augmented reality, cad, design, blueprint, draft, package, scene | $extends:file, design, development |
@@ -791,8 +791,8 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `file-check` | $extends:file, $group:check | $extends:file |
 | `file-check-corner` | $extends:file-check | $extends:file-check |
 | `file-clock` | $extends:file, $group:clock, log | $extends:file, time |
-| `file-code` | $extends:file, $group:code, script, gist, html, xml, property list, plist | $extends:file, development |
-| `file-code-corner` | $extends:file-code, $extends:code | $extends:file-code |
+| `file-code` | $extends:file, $group:code, script, gist, html, xml, property list, plist, source | $extends:file, development |
+| `file-code-corner` | $extends:file-code | $extends:file-code |
 | `file-cog` | $extends:file, $group:cog, executable | $extends:file |
 | `file-database` | $extends:file, $extends:database | $extends:file, development |
 | `file-diff` | $extends:file, diff, patch | $extends:file, development |
@@ -802,24 +802,24 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `file-headphone` | $extends:file, $extends:headphones, headphones | $extends:file, multimedia |
 | `file-heart` | $extends:file, $group:heart, bookmark, quick link | $extends:file |
 | `file-image` | $extends:file, image, graphics, photo, picture | $extends:file, photography |
-| `file-input` | $extends:file | $extends:file |
+| `file-input` | $extends:file, $group:enter | $extends:file |
 | `file-key` | $extends:file, $group:key | $extends:file, security |
 | `file-lock` | $extends:file, $group:lock | $extends:file, security |
 | `file-minus` | $extends:file, $group:minus, discard | $extends:file |
 | `file-minus-corner` | $extends:file-minus | $extends:file-minus |
 | `file-music` | $extends:file, audio, sound, noise, track, digital, recording, playback, piano, keyboard, keys, notes, chord, midi, octave | $extends:file, multimedia |
-| `file-output` | $extends:file | $extends:file |
+| `file-output` | $extends:file, $group:exit | $extends:file |
 | `file-pen` | $extends:file, $group:pen, signature | $extends:file |
-| `file-pen-line` | $extends:file-pen, $group:pen | $extends:file-pen |
-| `file-play` | $extends:file, $group:play, movie, video, film | $extends:file |
+| `file-pen-line` | $extends:file-pen | $extends:file-pen |
+| `file-play` | $extends:file, $group:play, movie, video, film | $extends:file, multimedia |
 | `file-plus` | $extends:file, $group:plus | $extends:file |
 | `file-plus-corner` | $extends:file-plus | $extends:file-plus |
 | `file-question-mark` | $extends:file, $group:question-mark, readme, 404, not found, page not found | $extends:file |
 | `file-scan` | $extends:file, $extends:scan, scan, code | $extends:file |
 | `file-search` | $extends:file, $group:search, lost, browser | $extends:file |
-| `file-search-corner` | $extends:file-search, $group:search | $extends:file-search |
+| `file-search-corner` | $extends:file-search | $extends:file-search |
 | `file-signal` | $extends:file, audio, music, volume | $extends:file, multimedia |
-| `file-sliders` | $extends:file, $extends:sliders-horizontal, cogged, gear, mechanical, machinery, configuration, preferences, system, admin, edit, executable | $extends:file, development |
+| `file-sliders` | $extends:file, $extends:sliders-horizontal, configuration, preferences, system, admin, edit | $extends:file, development |
 | `file-spreadsheet` | $extends:file, spreadsheet, sheet, table, csv, xls, xlsx, excel | $extends:file |
 | `file-stack` | $extends:file, $extends:files, versions, revisions, version control, history | $extends:file, development |
 | `file-symlink` | $extends:file, symlink, symbolic, link | $extends:file |
@@ -833,7 +833,7 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `file-video-camera` | $extends:file, $extends:video, video | $extends:file, multimedia |
 | `file-volume` | $extends:file, $extends:volume, audio, volume | $extends:file, multimedia |
 | `file-x` | $extends:file, $group:x, lost, 404, not found, page not found | $extends:file |
-| `file-x-corner` | $extends:file-x, $group:x | $extends:file-x |
+| `file-x-corner` | $extends:file-x | $extends:file-x |
 | `files` | multiple, copy, documents | files |
 | `film` | movie, video, reel, camera, cinema, entertainment | photography, multimedia |
 | `fingerprint-pattern` | 2fa, authentication, biometric, identity, security | account, security |
@@ -858,7 +858,7 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `flower-2` | $extends:flower | nature, sustainability |
 | `focus` | camera, lens, photo, dashed | photography |
 | `folder` | directory | files |
-| `folder-archive` | $extends:folder, archive, zip, package | $extends:folder |
+| `folder-archive` | $extends:folder, $group:archive | $extends:folder |
 | `folder-bookmark` | $extends:folder, folder, bookmark, file, mark, storage, archive, project, favorite, favourite, save, read later | $extends:folder |
 | `folder-box` | $extends:folder, cube, 3d, model, asset, object, package, archive, isometric, cad, blueprint | $extends:folder, design, development |
 | `folder-check` | $extends:folder, $group:check | $extends:folder |
@@ -871,7 +871,7 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `folder-git` | $extends:folder, root, project, git, repo | $extends:folder, development |
 | `folder-git-2` | $extends:folder-git | $extends:folder-git |
 | `folder-heart` | $extends:folder, $group:heart, bookmark, quick link | $extends:folder |
-| `folder-input` | $extends:folder, import, export | $extends:folder |
+| `folder-input` | $extends:folder, $group:enter | $extends:folder |
 | `folder-kanban` | $extends:folder, projects, manage, overview, board, tickets, issues, roadmap, plan, intentions, productivity, work, agile, code, coding, project, root | $extends:folder, charts, development |
 | `folder-key` | $extends:folder, $group:key | $extends:folder, security |
 | `folder-lock` | $extends:folder, $group:lock | $extends:folder, security |
@@ -879,7 +879,7 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `folder-network` | $extends:folder, network, ftp, sftp, file transfer, file transfer protocol, shared folder, file sharing, network drive, network storage, remote, server, nas, smb, nfs | $extends:folder, connectivity, development |
 | `folder-open` | $extends:folder | $extends:folder |
 | `folder-open-dot` | $extends:folder-open, $group:dot, root, project, pinned | $extends:folder-open, development |
-| `folder-output` | $extends:folder, import, export | $extends:folder |
+| `folder-output` | $extends:folder, $group:exit | $extends:folder |
 | `folder-pen` | $extends:folder, $group:pen | $extends:folder |
 | `folder-plus` | $extends:folder, $group:plus | $extends:folder |
 | `folder-plus-corner` | $extends:folder, $group:plus | $extends:folder |
@@ -1215,26 +1215,26 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `lock-keyhole` | $extends:lock | $extends:lock |
 | `lock-keyhole-open` | $extends:lock-keyhole | $extends:lock-keyhole |
 | `lock-open` | $extends:lock | $extends:lock |
-| `log-in` | sign in, arrow, enter, auth | arrows, account |
-| `log-out` | sign out, arrow, exit, auth, quit | arrows, account |
+| `log-in` | sign in, sign-in, signin, login, arrow, enter, auth, authentication, authenticate, credentials | arrows, account |
+| `log-out` | sign out, sign-out, signout, logout, arrow, exit, auth, quit | arrows, account |
 | `logs` | $group:text, options, list, menu, order, queue, tasks, logs | text, development |
 | `lollipop` | lolly, candy, sugar, food, sweet, dessert, spiral | food-beverage |
 | `luggage` | baggage, luggage, travel, suitcase | travel, transportation |
 | `magnet` | horseshoe, lock, science, snap | design, science |
 | `mail` | email, message, letter, unread | mail |
-| `mail-badge` | $extends:mail, certified, registered, seal, stamp, verified, envelope, rosette, signed, official, delivery | mail, communication, security |
-| `mail-check` | $extends:mail, $group:check, subscribe, delivered, read | mail |
+| `mail-badge` | $extends:mail, certified, registered, seal, stamp, verified, envelope, rosette, signed, official, delivery | $extends:mail, communication, security |
+| `mail-check` | $extends:mail, $group:check, subscribe, delivered, read | $extends:mail |
 | `mail-clock` | $extends:mail, $group:clock, scheduled, send later, delivery, reminder, outgoing | $extends:mail, time, notifications, communication |
 | `mail-dot` | $extends:mail, $group:dot, mail, envelope, communication, post, send, address | $extends:mail, notifications |
-| `mail-exclamation-point` | $extends:mail, $group:exclamation-mark, delivery error | mail, notifications |
-| `mail-minus` | $extends:mail, $group:minus | mail |
-| `mail-open` | $extends:mail, read | mail |
-| `mail-pen` | $extends:mail, $group:pen, reply | mail |
-| `mail-plus` | $extends:mail, $group:plus, compose, invite, invitation | mail |
-| `mail-question-mark` | $extends:mail, $group:question-mark, delivery, undelivered | mail |
-| `mail-search` | $extends:mail, $group:search | mail |
-| `mail-send` | $extends:mail, send, resend, retry, invite, invitation, outgoing, outbox, submit, delivery, dispatch | mail, communication |
-| `mail-x` | $extends:mail, $group:x | mail |
+| `mail-exclamation-point` | $extends:mail, $group:exclamation-mark, delivery error | $extends:mail, notifications |
+| `mail-minus` | $extends:mail, $group:minus | $extends:mail |
+| `mail-open` | $extends:mail, read | $extends:mail |
+| `mail-pen` | $extends:mail, $group:pen, reply | $extends:mail |
+| `mail-plus` | $extends:mail, $group:plus, compose, invite, invitation | $extends:mail |
+| `mail-question-mark` | $extends:mail, $group:question-mark, delivery, undelivered | $extends:mail |
+| `mail-search` | $extends:mail, $group:search | $extends:mail |
+| `mail-send` | $extends:mail, send, resend, retry, invite, invitation, outgoing, outbox, submit, delivery, dispatch | $extends:mail, communication |
+| `mail-x` | $extends:mail, $group:x | $extends:mail |
 | `mailbox` | emails, messages, letters, mailing list, newsletter | mail |
 | `mails` | emails, messages, letters, multiple, mailing list, newsletter, copy | mail |
 | `mango` | fruit, food, tropical, summer, exotic, healthy, ripe, yellow, juice, smoothie, snack, produce | food-beverage |
@@ -1483,14 +1483,14 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `persons-holding-hands` | $group:person, together, pair, couple, relationship, friendship, companionship, partnership, family, community, support, unity, connection, solidarity, togetherness, bond, cooperation | people, social |
 | `phi` | $group:letter, math, golden-ratio, symbol, greek, letter, constant, flux, magnetic-flux | letters-digits, math, science |
 | `philippine-peso` | $group:currency, peso, php | finance |
-| `phone` | call | connectivity, devices, communication |
-| `phone-call` | ring | connectivity, devices, communication |
-| `phone-forwarded` | $extends:phone | connectivity, devices, communication |
-| `phone-incoming` | $extends:phone | connectivity, devices, communication |
-| `phone-log` | $extends:phone, telephone, communication, mobile, device, contact, history, data, information | $extends:phone |
-| `phone-missed` | $extends:phone | connectivity, devices, communication |
-| `phone-off` | $extends:phone, $group:off, mute | connectivity, devices, communication |
-| `phone-outgoing` | $extends:phone | connectivity, devices, communication |
+| `phone` | call, telephone | connectivity, devices, communication |
+| `phone-call` | ring | $extends:phone |
+| `phone-forwarded` | $extends:phone | $extends:phone |
+| `phone-incoming` | $extends:phone | $extends:phone |
+| `phone-log` | $extends:phone, communication, mobile, device, contact, history, data, information | $extends:phone |
+| `phone-missed` | $extends:phone | $extends:phone |
+| `phone-off` | $extends:phone, $group:off, mute | $extends:phone |
+| `phone-outgoing` | $extends:phone | $extends:phone |
 | `pi` | $group:letter, constant, code, coding, programming, symbol, trigonometry, geometry, formula | letters-digits, development, math |
 | `piano` | music, audio, sound, noise, notes, chord, keys, octave, acoustic, instrument, play, pianist, performance, concert | multimedia, devices |
 | `pickaxe` | mining, mine, land worker, extraction, labor, construction, progress, advancement, crafting, building, creation | tools, gaming |
@@ -1689,22 +1689,22 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `shelving-unit` | ledge, rack, storage, inventory, furniture, sill, shelves, shelf, organize, display, store, arrange, unit, cabinet, fixture, retail, warehouse | home |
 | `shield` | $group:shield, armored, armoured, block, threat, antivirus, vigilance, vigilant, detection, scan, find, strength, strong, tough, invincible, invincibility, invulnerable, undamaged, audit, admin, verification, crest, bravery, knight, foot soldier, infantry, trooper, pawn, battle, war, military, army, cadet, scout | account, security, development, gaming |
 | `shield-arrow-right-enter` | $group:shield, $group:enter, private endpoint, private link, secure access, zero trust, inbound, firewall, sign in | security, connectivity, account |
-| `shield-ban` | $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, stopped, intercepted, interception, saved, thwarted, unprevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, uncertified, error, attacked, damaged, injured, hit, expired, eliminated | account, security, development, gaming |
-| `shield-check` | $extends:shield, $group:check, secured, guarded, defended, blocked, prevented, active, activated, scanned, found, audited, certification, certified, tested, passed, qualified, cleared, cleaned, disinfected, uninfected, checked, insurance, guarantee, warranty | account, security, development, gaming |
+| `shield-ban` | $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, stopped, intercepted, interception, saved, thwarted, unprevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, uncertified, error, attacked, damaged, injured, hit, expired, eliminated | $extends:shield |
+| `shield-check` | $extends:shield, $group:check, secured, guarded, defended, blocked, prevented, active, activated, scanned, found, audited, certification, certified, tested, passed, qualified, cleared, cleaned, disinfected, uninfected, checked, insurance, guarantee, warranty | $extends:shield |
 | `shield-cog` | $extends:shield, $group:cog | $extends:shield |
 | `shield-cog-corner` | $extends:shield-cog, shield cog | $extends:shield-cog |
-| `shield-ellipsis` | $extends:shield, securing, protecting, guarding, armoring, armouring, defending, blocking, preventing, detecting, scanning, finding, auditing, verifying, upgrading, loader, loading, throbber, progress, dots, more, etc, ..., … | account, security, development, gaming |
+| `shield-ellipsis` | $extends:shield, securing, protecting, guarding, armoring, armouring, defending, blocking, preventing, detecting, scanning, finding, auditing, verifying, upgrading, loader, loading, throbber, progress, dots, more, etc, ..., … | $extends:shield |
 | `shield-exclamation-point` | $extends:shield, $group:exclamation-mark, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, blocked, stopped, intercepted, interception, saved, thwarted, unprevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, uncertified, emergency, attention, alarm, attacked, damaged, injured, hit, expired, disabled, inactive | account, security, development, notifications, gaming |
-| `shield-half` | $extends:shield, logo, sigil, flag, team, faction, fraternity, university, college, academy, school, education, uniform, ranking | account, security, development, gaming |
+| `shield-half` | $extends:shield, logo, sigil, flag, team, faction, fraternity, university, college, academy, school, education, uniform, ranking | $extends:shield |
 | `shield-house` | $extends:shield, property, household, connectivity, building, residence | security, development, home, connectivity |
 | `shield-keyhole` | $extends:shield | account, security, development |
 | `shield-lock` | $extends:shield, $group:lock, authentication, credentials, data protection, encryption, login, ssl, tls, two-factor authentication, vpn | security, account |
-| `shield-minus` | $extends:shield, $group:minus, unshield, unsecure, unguard, unblock, clean, disinfect, patch, fix, stop, relax, weakened, damaged, hit, unarm, disable, deactivate, decommission, downgraded, minimum | account, security, development, gaming |
-| `shield-off` | $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, interception, unprevented, undetected, exploit, vulnerability, vulnerable, weakness, infected, infection, compromised, data leak, unaudited, unverified, error, damaged, injured, hit, expired, eliminated | account, security, development, gaming |
+| `shield-minus` | $extends:shield, $group:minus, unshield, unsecure, unguard, unblock, clean, disinfect, patch, fix, stop, relax, weakened, damaged, hit, unarm, disable, deactivate, decommission, downgraded, minimum | $extends:shield |
+| `shield-off` | $extends:shield, $group:off, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, interception, unprevented, undetected, exploit, vulnerability, vulnerable, weakness, infected, infection, compromised, data leak, unaudited, unverified, error, damaged, injured, hit, expired, eliminated | $extends:shield |
 | `shield-plus` | $extends:shield, $group:plus, professional, enterprise, full, maximum, upgraded, ultra, activate, enable, medic | account, security, development, gaming, medical |
-| `shield-question-mark` | $extends:shield, $group:question-mark, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, unprevented, undetected, exploit, vulnerability, vulnerable, weakness, infection, compromised, data leak, unverified, uncertified, inactive | account, security, development, gaming |
+| `shield-question-mark` | $extends:shield, $group:question-mark, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, unprevented, undetected, exploit, vulnerability, vulnerable, weakness, infection, compromised, data leak, unverified, uncertified, inactive | $extends:shield |
 | `shield-user` | $extends:shield, $group:user | account, security, development |
-| `shield-x` | $extends:shield, $group:x, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, blocked, stopped, intercepted, interception, saved, thwarted, prevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, inactive, wrong, false, attacked, damaged, injured, hit, dead, deceased, expired, eliminated, exterminated | account, security, development, gaming |
+| `shield-x` | $extends:shield, $group:x, unshielded, insecure, unsecured, unsafe, unprotected, unguarded, unarmored, unarmoured, defenseless, defenceless, undefended, blocked, stopped, intercepted, interception, saved, thwarted, prevented, detected, scanned, found, exploit, vulnerability, vulnerable, weakness, infection, infected, compromised, data leak, audited, unverified, inactive, wrong, false, attacked, damaged, injured, hit, dead, deceased, expired, eliminated, exterminated | $extends:shield |
 | `ship` | boat, knots, nautical mile, maritime, sailing, yacht, cruise, ocean liner, tanker, vessel, navy, trip, releases | transportation, navigation, travel |
 | `ship-cargo` | $extends:ship, cargo, container, freighter, freight, shipping, port, harbor, dock, logistics, import, export | $extends:ship, logistics |
 | `ship-wheel` | $extends:ship, steering, rudder | $extends:ship |
@@ -2056,6 +2056,7 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `trash` | $group:minus, empty, deletion, cleanup, junk, garbage, bin, waste, recycle, discard, rubbish | files, mail |
 | `trash-leaf` | $extends:trash, compost, organic, biodegradable, eco, green, environment, sustainability, composting, food waste, garden waste, yard waste | $extends:trash, sustainability |
 | `trash-off` | $extends:trash, $group:minus, $group:off, trash, prevent, locked, protected | $extends:trash |
+| `trash-rotate-ccw` | $extends:trash, restore, undelete, recover, retrieve, undo | $extends:trash |
 | `tree-deciduous` | tree, forest, park, nature | nature, sustainability |
 | `tree-palm` | vacation, leisure, island | nature, sustainability, travel |
 | `tree-pine` | tree, pine, forest, park, nature | nature, sustainability |
@@ -2106,29 +2107,31 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `user-question-mark` | $extends:user, $group:question-mark, anonymous, unverified, verification | $extends:user |
 | `user-round` | $extends:user | $extends:user |
 | `user-round-arrow-left` | $extends:user-round, $group:direction-left, assign, move, give, setup, self, me, myself, avatar, incoming, recipient, assignee, inbound | $extends:user-round, people |
-| `user-round-check` | $extends:user-round, $group:check, followed, subscribed | $extends:user-round |
+| `user-round-check` | $extends:user-check | $extends:user-check |
 | `user-round-clock` | $extends:user-round, $group:clock, log, recent, activity, session, avatar, badge, reminder, audit | $extends:user-round, time, people |
-| `user-round-cog` | $extends:user-round, $group:cog | $extends:user-round |
-| `user-round-exclamation-point` | $extends:user-round, $extends:user-exclamation-point | $extends:user-round |
-| `user-round-group` | $extends:user-round, group, team, community, membership, collaboration, organization, directory, staff, family, ancestry, ancestors, lineage, parents | $extends:user-round, people, social |
-| `user-round-key` | $extends:user-round, $group:key, login, roles, permissions | $extends:user-round, security |
-| `user-round-minus` | $extends:user-round, $group:minus, unfollow, unsubscribe | $extends:user-round |
-| `user-round-pen` | $extends:user-round, $group:pen | $extends:user-round |
-| `user-round-plus` | $extends:user-round, $group:plus, follow, subscribe, invite, invitation | $extends:user-round |
+| `user-round-cog` | $extends:user-cog | $extends:user-cog |
+| `user-round-exclamation-point` | $extends:user-exclamation-point | $extends:user-exclamation-point |
+| `user-round-group` | $extends:user-group | $extends:user-group |
+| `user-round-key` | $extends:user-key | $extends:user-key |
+| `user-round-minus` | $extends:user-minus | $extends:user-minus |
+| `user-round-pen` | $extends:user-pen | $extends:user-pen |
+| `user-round-plus` | $extends:user-plus | $extends:user-plus |
 | `user-round-question-mark` | $extends:user-question-mark | $extends:user-question-mark |
-| `user-round-search` | $extends:user-round, $group:search | $extends:user-round, social |
-| `user-round-shield` | security, protection, admin, guard, privacy, account, role, permissions, profile, identity, trusted | account, security |
-| `user-round-star` | $extends:user-round, $group:star, admin, avatar, moderator, verified, badge, champion | $extends:user-round |
+| `user-round-search` | $extends:user-search | $extends:user-search |
+| `user-round-shield` | $extends:user-shield | $extends:user-shield |
+| `user-round-star` | $extends:user-star | $extends:user-star |
 | `user-round-stethoscope` | $extends:user-round, doctor, physician, clinician, practitioner, healthcare, medical, medicine, hospital, clinic, stethoscope, health, consultation, examination, diagnosis, care provider, medical staff | $extends:user-round, medical |
-| `user-round-x` | $extends:user-round, $group:x, unfollow, unsubscribe | $extends:user-round |
+| `user-round-x` | $extends:user-x | $extends:user-x |
 | `user-search` | $extends:user, $group:search | $extends:user, social |
-| `user-shield` | $extends:user, $group:shield, permissions, role | $extends:user, security, people |
-| `user-star` | $extends:user, $group:star, admin | $extends:user |
+| `user-shield` | $extends:user, $group:shield, permissions, role, admin, trusted | $extends:user, security, people |
+| `user-star` | $extends:user, $group:star, admin, moderator, verified, badge, champion, avatar | $extends:user |
 | `user-x` | $extends:user, $group:x, unfollow, unsubscribe | $extends:user |
-| `users` | $group:user, group | account, people |
+| `users` | $group:user, group, members, membership, community, audience, collection | account, people |
 | `users-collaboration` | $extends:users, collaboration, team, communication, cooperative, workspace, peer-to-peer, p2p, shared, delegation, handoff, coauthor | $extends:users, social |
+| `users-plus` | $extends:users, $group:plus, follow, subscribe, invite, invitation, team | $extends:users |
 | `users-round` | $extends:users | $extends:users |
-| `users-round-collaboration` | $extends:users-round, collaboration, team, communication, cooperative, workspace, peer-to-peer, p2p, shared, delegation, handoff, coauthor | $extends:users-round, social |
+| `users-round-collaboration` | $extends:users-collaboration | $extends:users-collaboration |
+| `users-round-plus` | $extends:users-plus | $extends:users-plus |
 | `utensils` | fork, knife, cutlery, flatware, tableware, silverware, food, restaurant, meal, breakfast, dinner, supper | food-beverage, travel, navigation |
 | `utensils-crossed` | $extends:utensils | $extends:utensils |
 | `utility-pole` | electricity, energy, transmission line, telegraph pole, power lines, phone | buildings, home, sustainability |
@@ -2223,4 +2226,4 @@ All **2212** icons available in `flutter_lucide`. Search by name, tag, or catego
 | `zoom-in` | $group:plus, magnifying glass | accessibility, layout, design, photography |
 | `zoom-out` | $group:minus, magnifying glass | accessibility, layout, design, photography |
 
-*Total: 2212 icons*
+*Total: 2215 icons*

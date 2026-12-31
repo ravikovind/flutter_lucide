@@ -14039,6 +14039,12 @@
     "className": "icon-trash-off",
     "unicode": "&#59235;"
   },
+  "trash-rotate-ccw": {
+    "encodedCode": "\\e8f6",
+    "prefix": "icon",
+    "className": "icon-trash-rotate-ccw",
+    "unicode": "&#59638;"
+  },
   "trash": {
     "encodedCode": "\\e18d",
     "prefix": "icon",
@@ -14597,11 +14603,23 @@
     "className": "icon-users-collaboration",
     "unicode": "&#59311;"
   },
+  "users-plus": {
+    "encodedCode": "\\e8f7",
+    "prefix": "icon",
+    "className": "icon-users-plus",
+    "unicode": "&#59639;"
+  },
   "users-round-collaboration": {
     "encodedCode": "\\e7b0",
     "prefix": "icon",
     "className": "icon-users-round-collaboration",
     "unicode": "&#59312;"
+  },
+  "users-round-plus": {
+    "encodedCode": "\\e8f8",
+    "prefix": "icon",
+    "className": "icon-users-round-plus",
+    "unicode": "&#59640;"
   },
   "users-round": {
     "encodedCode": "\\e46e",
