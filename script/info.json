@@ -899,6 +899,12 @@
     "className": "icon-arrows-from-axis-vertical",
     "unicode": "&#59480;"
   },
+  "arrows-out-vertical-in-horizontal": {
+    "encodedCode": "\\e8f9",
+    "prefix": "icon",
+    "className": "icon-arrows-out-vertical-in-horizontal",
+    "unicode": "&#59641;"
+  },
   "arrows-to-axis-dashed-horizontal": {
     "encodedCode": "\\e43c",
     "prefix": "icon",
@@ -1216,6 +1222,12 @@
     "prefix": "icon",
     "className": "icon-bangladeshi-taka",
     "unicode": "&#59277;"
+  },
+  "banknote-arrow-bend-up-left": {
+    "encodedCode": "\\e8fa",
+    "prefix": "icon",
+    "className": "icon-banknote-arrow-bend-up-left",
+    "unicode": "&#59642;"
   },
   "banknote-arrow-down": {
     "encodedCode": "\\e64c",
@@ -3971,6 +3983,12 @@
     "className": "icon-closed-caption",
     "unicode": "&#59018;"
   },
+  "clothes-iron": {
+    "encodedCode": "\\e8fb",
+    "prefix": "icon",
+    "className": "icon-clothes-iron",
+    "unicode": "&#59643;"
+  },
   "cloud-alert": {
     "encodedCode": "\\e633",
     "prefix": "icon",
@@ -6064,6 +6082,12 @@
     "prefix": "icon",
     "className": "icon-folder-network",
     "unicode": "&#59518;"
+  },
+  "folder-off": {
+    "encodedCode": "\\e8fc",
+    "prefix": "icon",
+    "className": "icon-folder-off",
+    "unicode": "&#59644;"
   },
   "folder-open-dot": {
     "encodedCode": "\\e4c7",
@@ -8686,6 +8710,18 @@
     "prefix": "icon",
     "className": "icon-martini",
     "unicode": "&#58083;"
+  },
+  "material-roll-off": {
+    "encodedCode": "\\e8fd",
+    "prefix": "icon",
+    "className": "icon-material-roll-off",
+    "unicode": "&#59645;"
+  },
+  "material-roll": {
+    "encodedCode": "\\e8fe",
+    "prefix": "icon",
+    "className": "icon-material-roll",
+    "unicode": "&#59646;"
   },
   "maximize-2": {
     "encodedCode": "\\e113",
@@ -11993,6 +12029,12 @@
     "className": "icon-smartphone-charging",
     "unicode": "&#57902;"
   },
+  "smartphone-music": {
+    "encodedCode": "\\e8ff",
+    "prefix": "icon",
+    "className": "icon-smartphone-music",
+    "unicode": "&#59647;"
+  },
   "smartphone-nfc": {
     "encodedCode": "\\e3c4",
     "prefix": "icon",
@@ -13709,6 +13751,12 @@
     "className": "icon-text-initial",
     "unicode": "&#58885;"
   },
+  "text-margins": {
+    "encodedCode": "\\e900",
+    "prefix": "icon",
+    "className": "icon-text-margins",
+    "unicode": "&#59648;"
+  },
   "text-pen": {
     "encodedCode": "\\e853",
     "prefix": "icon",
@@ -14866,6 +14914,36 @@
     "prefix": "icon",
     "className": "icon-wardrobe",
     "unicode": "&#59622;"
+  },
+  "warehouse-arrow-down": {
+    "encodedCode": "\\e901",
+    "prefix": "icon",
+    "className": "icon-warehouse-arrow-down",
+    "unicode": "&#59649;"
+  },
+  "warehouse-arrow-up": {
+    "encodedCode": "\\e902",
+    "prefix": "icon",
+    "className": "icon-warehouse-arrow-up",
+    "unicode": "&#59650;"
+  },
+  "warehouse-lock": {
+    "encodedCode": "\\e903",
+    "prefix": "icon",
+    "className": "icon-warehouse-lock",
+    "unicode": "&#59651;"
+  },
+  "warehouse-opened": {
+    "encodedCode": "\\e904",
+    "prefix": "icon",
+    "className": "icon-warehouse-opened",
+    "unicode": "&#59652;"
+  },
+  "warehouse-plug": {
+    "encodedCode": "\\e905",
+    "prefix": "icon",
+    "className": "icon-warehouse-plug",
+    "unicode": "&#59653;"
   },
   "warehouse-waves": {
     "encodedCode": "\\e878",
